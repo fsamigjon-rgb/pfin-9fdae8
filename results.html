@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PennyFinance — signal natijalari</title>
+<style>
+:root{--bg:#0b1020;--card:#141b2f;--line:#24304d;--tx:#e8ecf6;--mut:#8b96b3;--g:#16c784;--r:#ea3943;--a:#6c7cff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 -apple-system,Segoe UI,Roboto,sans-serif}
+.w{max-width:760px;margin:0 auto;padding:18px 14px 40px}h1{font-size:22px;margin:4px 0 2px}.mut{color:var(--mut);font-size:13px}
+.kp{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:16px 0}@media(min-width:620px){.kp{grid-template-columns:repeat(4,1fr)}}
+.k{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}.k b{display:block;font-size:22px;margin-top:2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0}h2{font-size:16px;margin:0 0 10px}
+table{width:100%;border-collapse:collapse;font-size:13.5px}th,td{padding:7px 6px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--mut);font-weight:600}
+td.n,th.n{text-align:right}.up{color:var(--g)}.dn{color:var(--r)}svg{width:100%;height:auto;display:block}
+.cta{display:block;text-align:center;background:var(--a);color:#fff;text-decoration:none;border-radius:12px;padding:13px;font-weight:700;margin:16px 0}
+.disc{font-size:12px;color:var(--mut);margin-top:18px}
+</style></head><body><div class="w">
+<h1>📈 PennyFinance — signal natijalari</h1>
+<div class="mut" id="upd">Yuklanmoqda…</div>
+<div class="kp" id="kp"></div>
+<div class="card"><h2>Jamlangan natija (har bir signal teng ulushda, %)</h2><div id="cv"></div><div class="mut">Barcha yopilgan signallar foizlari ketma-ket qo'shilgan. Komissiya va sirpanish hisobga olinmagan.</div></div>
+<div class="card"><h2>Strategiyalar bo'yicha</h2><table id="kt"></table></div>
+<div class="card"><h2>Oxirgi yopilgan signallar</h2><table id="lt"></table></div>
+<a class="cta" id="cta" href="#">🤖 Signallarni real vaqtda olish</a>
+<div class="disc">Faqat yopilgan signallar ko'rsatiladi — foydali ham, zararli ham, hech biri yashirilmaydi. O'tgan natijalar kelajakdagi foydani kafolatlamaydi. Bu investitsiya maslahati emas.</div>
+</div><script>
+const $=i=>document.getElementById(i),f=v=>(v>0?"+":"")+v.toFixed(1)+"%",c=v=>v>0?"up":v<0?"dn":"";
+fetch("results.json?t="+Date.now()).then(r=>r.json()).then(D=>{
+ const S=D.summary;$("upd").textContent="Yangilangan: "+D.updated+" · yopilgan signallar: "+S.n;
+ $("kp").innerHTML=[["G'alaba ulushi",S.wr.toFixed(0)+"%",""],["O'rtacha natija",f(S.avg),c(S.avg)],["Profit factor",S.pf==null?"∞":S.pf.toFixed(2),""],["Oxirgi 30 kun",S.n30?f(S.avg30)+" · "+S.n30+" ta":"—",c(S.avg30||0)]]
+  .map(x=>`<div class="k"><span class="mut">${x[0]}</span><b class="${x[2]}">${x[1]}</b></div>`).join("");
+ const cv=D.curve||[];if(cv.length>1){const W=700,H=260,p=30,mn=Math.min(0,...cv),mx=Math.max(0,...cv),sx=i=>p+i*(W-2*p)/(cv.length-1),sy=v=>H-p-(v-mn)*(H-2*p)/((mx-mn)||1);
+  const pts=cv.map((v,i)=>sx(i).toFixed(1)+","+sy(v).toFixed(1)).join(" ");const last=cv[cv.length-1];
+  $("cv").innerHTML=`<svg viewBox="0 0 ${W} ${H}"><line x1="${p}" x2="${W-p}" y1="${sy(0)}" y2="${sy(0)}" stroke="#3a4668" stroke-dasharray="4 4"/><polyline fill="none" stroke="${last>=0?"#16c784":"#ea3943"}" stroke-width="2.5" points="${pts}"/><text x="${W-p}" y="${sy(last)-8}" fill="#e8ecf6" font-size="24" font-weight="700" text-anchor="end">${f(last)}</text><text x="${p}" y="${sy(0)-6}" fill="#8b96b3" font-size="20">0%</text></svg>`}else $("cv").innerHTML='<div class="mut">Hali yetarli ma\'lumot yo\'q.</div>';
+ $("kt").innerHTML="<tr><th>Strategiya</th><th class=n>Soni</th><th class=n>G'alaba</th><th class=n>O'rtacha</th></tr>"+(D.kinds||[]).map(k=>`<tr><td>${k.k}</td><td class=n>${k.n}</td><td class=n>${k.wr.toFixed(0)}%</td><td class="n ${c(k.avg)}">${f(k.avg)}</td></tr>`).join("");
+ $("lt").innerHTML="<tr><th>Yopildi</th><th>Tiker</th><th>Strategiya</th><th>Natija</th><th class=n>%</th></tr>"+(D.list||[]).map(x=>`<tr><td>${x.d.slice(5)}</td><td><b>${x.t}</b></td><td>${x.k}</td><td>${x.s}</td><td class="n ${c(x.p)}">${f(x.p)}</td></tr>`).join("");
+ if(D.bot)$("cta").href="https://t.me/"+D.bot;
+}).catch(()=>{$("upd").textContent="Ma'lumot hali yuklanmagan."});
+</script></body></html>
