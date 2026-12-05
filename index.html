@@ -358,6 +358,25 @@ function lockScreen(){document.querySelector("nav").style.display="none";const s
   clearTimeout(window._lkT);window._lkT=setTimeout(async()=>{D=null;await load();if(!document.querySelector("#lkb")){document.querySelector("nav").style.display="";const sb=document.querySelector(".search");if(sb)sb.style.display=""}},30000)}
 function mstate(){if(!D)return;const ic={open:"🟢",pre:"🌅",post:"🌙",closed:"🌙"}[D.market_state]||"";
   $("#mstate").innerHTML=`<span class="notr" style="color:var(--tx);font-weight:700">${esc(T("um"))}</span> <span class="notr">· ${ic} ${esc(T(D.market_state)||"")}</span>`}
+// ===================== 🎞 LENTA: kartalar sikl bo'ylab o'zi aylanib turadi =====================
+// Barmoq bilan surish ishlaydi; tegilganda / sichqoncha ustida turganda to'xtaydi, 3 soniyadan keyin davom etadi.
+const MQ=new Set();let MQT=0,MQRUN=false;
+function marquee(el,speed){if(!el)return;try{if(matchMedia("(prefers-reduced-motion: reduce)").matches)return}catch(e){}
+  el.querySelectorAll("[data-mqc]").forEach(x=>x.remove());const kids=[...el.children];if(kids.length<3)return;
+  el._mqSpeed=speed||28;
+  if(!el._mqBound){el._mqBound=1;const pause=ms=>{el._mqPause=Date.now()+(ms||3000)};
+    el.addEventListener("pointerdown",()=>pause(4000),{passive:true});el.addEventListener("touchstart",()=>pause(4000),{passive:true});
+    el.addEventListener("wheel",()=>pause(3000),{passive:true});el.addEventListener("mouseenter",()=>{el._mqHover=1});el.addEventListener("mouseleave",()=>{el._mqHover=0});
+    el.addEventListener("scroll",()=>{if(Math.abs(el.scrollLeft-(el._mqSet||0))>2){el._mqPos=el.scrollLeft;pause(3000)}},{passive:true})}
+  requestAnimationFrame(()=>{if(!el.isConnected||el.scrollWidth<=el.clientWidth+24)return;
+    kids.forEach(k=>{const c=k.cloneNode(true);c.dataset.mqc="1";c.setAttribute("aria-hidden","true");c.addEventListener("click",ev=>{ev.stopPropagation();ev.preventDefault();k.click()});el.appendChild(c)});
+    if(el._mqPos==null)el._mqPos=el.scrollLeft||0;MQ.add(el);if(!MQRUN){MQRUN=true;MQT=performance.now();requestAnimationFrame(mqTick)}})}
+function mqTick(t){const dt=Math.min(0.1,(t-MQT)/1000);MQT=t;
+  for(const el of MQ){if(!el.isConnected){MQ.delete(el);continue}
+    if(document.hidden||el._mqHover||(el._mqPause&&Date.now()<el._mqPause))continue;
+    const fc=el.querySelector("[data-mqc]"),f0=el.firstElementChild;if(!fc||!f0)continue;const half=fc.offsetLeft-f0.offsetLeft;if(half<=0)continue;
+    let pos=(el._mqPos||0)+el._mqSpeed*dt;if(pos>=half)pos-=half;if(pos<0)pos+=half;el._mqPos=pos;el._mqSet=Math.round(pos);el.scrollLeft=pos}
+  if(MQ.size)requestAnimationFrame(mqTick);else MQRUN=false}
 function strip(){
   const fmt=v=>v==null?"—":v.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:v<10?4:2});
   const src=(D.markets&&D.markets.length)?D.markets:(D.index||[]).map(x=>({n:x.t,p:x.p,c:x.c}));
@@ -366,6 +385,7 @@ function strip(){
   $("#strip").innerHTML=it.join("");
   document.querySelectorAll("[data-mk]").forEach(e=>e.onclick=()=>openMarket(e.dataset.mk,e.dataset.mn));
   document.querySelectorAll("#strip [data-vix]").forEach(e=>e.onclick=openVix);
+  marquee($("#strip"),26);
 }
 function sigCard(s){
   const p=s.price||s.entry,lo=s.stop,hi=s.target,pos=Math.max(0,Math.min(100,(p-lo)/(hi-lo)*100));
@@ -1948,6 +1968,7 @@ function bind(){
   document.querySelectorAll("[data-gl]").forEach(e=>e.onclick=()=>{GL=e.dataset.gl;render()});
   document.querySelectorAll("#main [data-vix]").forEach(e=>e.onclick=openVix);
   document.querySelectorAll("#main [data-tool]").forEach(e=>e.onclick=ev=>{ev.stopPropagation();openTool(e.dataset.tool)});
+  try{document.querySelectorAll("#main .hmv .cgrid").forEach(g=>marquee(g,22))}catch(e){}
   document.querySelectorAll("#main [data-calc]").forEach(e=>e.onclick=ev=>{ev.stopPropagation();openCalc((D.signals||[]).find(x=>x.t===e.dataset.calc&&x.status==="open"))});
   document.querySelectorAll("#main [data-ptq]").forEach(e=>e.onclick=ev=>{ev.stopPropagation();paperQuick(e.dataset.ptq,e.dataset.k)});
   document.querySelectorAll("#main [data-mk]").forEach(e=>e.onclick=()=>openMarket(e.dataset.mk,e.dataset.mn));
