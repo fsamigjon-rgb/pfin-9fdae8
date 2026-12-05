@@ -708,6 +708,7 @@ function stCard(q){return `<div class="mkc big" data-t="${esc(q.t)}"><div class=
 function movers(){const all=(D.quotes||[]).filter(x=>x.c!=null&&x.p!=null);return {g:all.slice().sort((a,b)=>b.c-a.c).slice(0,12),l:all.slice().sort((a,b)=>a.c-b.c).slice(0,12)}}
 function mktOverview(){let h="";const M=D.markets||[];
   if(M.length)h+=`<h2>Indekslar va bozorlar</h2><div class="cgrid">${M.map(x=>mkCard(x,true)).join("")}</div>`;
+  if(D.kr&&D.kr.q&&D.kr.q.length)h+=`<button class="card krbtn" data-tool="kr" style="display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:10px 0;cursor:pointer">${ico("kr",40)}<div style="flex:1"><b>🇰🇷 Koreya bozori</b><div class="mut" style="font-size:12px">KOSPI, KOSDAQ va ${D.kr.q.length} ta yirik aksiya · ${D.kr.st==="open"?"🟢 ochiq":"⚪️ yopiq"}</div></div><span class="mut">›</span></button>`;
   const mv=movers();if(mv.g.length)h+=`<h2>Aksiyalar</h2><div class="seg"><button data-gl="g" class="${GL==="g"?"on":""}">📈 Eng ko'p o'sganlar</button><button data-gl="l" class="${GL==="l"?"on":""}">📉 Eng ko'p tushganlar</button></div><div class="cgrid">${(GL==="g"?mv.g:mv.l).map(stCard).join("")}</div>`;
   return h}
 // ===================== 😨 VIX — QO'RQUV INDEKSI =====================
@@ -818,7 +819,7 @@ function wlRender(){const w=document.querySelector(".wlv");if(!w)return;const fl
   const del=w.querySelector("#wldel");if(del)del.onclick=()=>{const L=wlCur();askText("«"+L.name+"» ro'yxati o'chirilsinmi?",null,()=>{WL.lists=WL.lists.filter(x=>x!==L);WL.cur=WL.lists[0].id;wlSave();wlRender()},true)};
   const qi=w.querySelector("#wlq"),sg=w.querySelector("#wlsg");
   const add=v=>{v=String(v||"").toUpperCase().replace(/^\$/,"").trim();if(!/^[A-Z0-9.\-=^]{1,12}$/.test(v))return;let L=wlCur();if(!L){WL.cur=WL.lists[0].id;L=WL.lists[0]}if(!L.items.includes(v))L.items.push(v);qi.value="";sg.innerHTML="";wlSave();wlRender();wlFetch()};
-  qi.oninput=()=>{const v=qi.value.trim();if(!v){sg.innerHTML="";return}if(!SYMS)loadSyms().then(()=>qi.oninput());let L=symMatch(v.replace(/^\$/,""),6);const u=v.toUpperCase();if(/^[A-Z^][A-Z0-9.\-=^]{0,11}$/.test(u)&&!L.some(x=>x[0]===u))L.unshift([u,""]);
+  qi.oninput=()=>{const v=qi.value.trim();if(!v){sg.innerHTML="";return}if(!SYMS)loadSyms().then(()=>qi.oninput());let L=symMatch(v.replace(/^\$/,""),6);const u=v.toUpperCase();if(/^[A-Z0-9^][A-Z0-9.\-=^]{0,11}$/.test(u)&&!L.some(x=>x[0]===u))L.unshift([u,""]);
     sg.innerHTML=L.map(x=>`<div class="sg" data-g="${esc(x[0])}"><div class="sgi">${esc(x[0][0])}</div><div style="flex:1;min-width:0"><div class="sgt">${esc(x[0])}</div><div class="sgn">${esc(x[1]||"")}</div></div><b style="color:var(--acc)">＋</b></div>`).join("");sg.querySelectorAll("[data-g]").forEach(e=>e.onclick=()=>add(e.dataset.g))};
   qi.onkeydown=e=>{if(e.key==="Enter"){const f=sg.querySelector("[data-g]");add(f?f.dataset.g:qi.value)}};
   wlRows()}
@@ -852,7 +853,7 @@ function bigN(v){if(v==null)return "—";const a=Math.abs(v);return a>=1e12?(v/1
 function page(title,sub){return detailShell(title,sub||"")}
 const MENU=[["scan","🌅","Skaner","Premarket va kun yetakchilari"],["cal","📅","Kalendar","Hisobotlar va IPO"],["sec","⚠️","SEC ogohlantirish","Offering, reverse split"],["paper","🏆","Musobaqa","Virtual savdo va reyting"],
   ["calc","🧮","Kalkulyator","So'mda lot hisoblash"],["jr","📒","Savdo kundaligi","Xatolaringizni toping"],["learn","🎓","O'quv markazi","Darslar va testlar"],["ref","🎁","Do'st taklif qilish","+7 kun bepul"],
-  ["wl","⭐","Watchlist","Mening ro'yxatlarim"],["vix","😨","VIX","Qo'rquv indeksi"],["look","🎨","Ko'rinish","Tema va shrift"]];
+  ["wl","⭐","Watchlist","Mening ro'yxatlarim"],["kr","🇰🇷","Koreya bozori","KOSPI, KOSDAQ, aksiyalar"],["vix","😨","VIX","Qo'rquv indeksi"],["look","🎨","Ko'rinish","Tema va shrift"]];
 // ---- professional ikonlar (emoji o'rniga): gradient fon + oq chiziqli belgi ----
 const ICO={
  scan:["#ff8a00","#e52e71",'<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/><circle cx="12" cy="12" r="1.2" fill="#fff"/>'],
@@ -865,15 +866,37 @@ const ICO={
  ref:["#ee0979","#ff6a00",'<rect x="3.5" y="8.5" width="17" height="4" rx="1"/><path d="M5 12.5v8h14v-8M12 8.5v12"/><path d="M12 8.5c-1.5-3.5-5.5-4-5.5-1.5S10 8.5 12 8.5zM12 8.5c1.5-3.5 5.5-4 5.5-1.5S14 8.5 12 8.5z"/>'],
  wl:["#f9d423","#f83600",'<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9L12 3.5z"/>'],
  vix:["#00c6ff","#0072ff",'<path d="M4 16a8 8 0 0 1 16 0"/><path d="M12 16l4-5"/><circle cx="12" cy="16" r="1.4" fill="#fff"/><path d="M6.5 16h1M16.5 16h1M12 9v1"/>'],
+ kr:["#cd2e3a","#0047a0",'<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12a4.25 4.25 0 0 1 8.5 0a4.25 4.25 0 0 0 8.5 0"/><path d="M4.5 4.8l1.6 1.2M19.5 4.8l-1.6 1.2M4.5 19.2l1.6-1.2M19.5 19.2l-1.6-1.2"/>'],
  look:["#606c88","#3f4c6b",'<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 0 0 17z" fill="#fff" fill-opacity=".9"/>']};
 function ico(k,sz){const I=ICO[k];if(!I)return "";const id="ig"+k+(sz||44);sz=sz||44;
   return `<svg class="ico" width="${sz}" height="${sz}" viewBox="0 0 48 48"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${I[0]}"/><stop offset="1" stop-color="${I[1]}"/></linearGradient></defs><rect width="48" height="48" rx="14" fill="url(#${id})"/><rect width="48" height="24" rx="14" fill="#fff" fill-opacity=".10"/><g transform="translate(9.6 9.6) scale(1.2)" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${I[2]}</g></svg>`}
-function openTool(k){({scan:openScan,cal:openCal,sec:openSec,paper:openPaper,calc:()=>openCalc(),jr:openJournal,learn:openLearn,ref:openRef,wl:openWatchlist,vix:openVix,look:openLook}[k]||(()=>{}))()}
+function openTool(k){({scan:openScan,cal:openCal,sec:openSec,paper:openPaper,calc:()=>openCalc(),jr:openJournal,learn:openLearn,ref:openRef,wl:openWatchlist,kr:openKorea,vix:openVix,look:openLook}[k]||(()=>{}))()}
 function openMenu(){const b=page("☰ Menyu","Barcha bo'limlar");const w=document.createElement("div");
   w.innerHTML=`<div class="mgrid">${MENU.map(m=>`<button class="mtile" data-tool="${m[0]}">${ico(m[0],46)}<b>${m[2]}</b><span class="mut">${m[3]}</span></button>`).join("")}</div>
   <div class="disc">PennyFinance — AQSh aksiyalari bo'yicha signal va tahlil. ⚠️ Daromad kafolati emas.</div>`;b.appendChild(w);
   w.querySelectorAll("[data-tool]").forEach(e=>e.onclick=()=>openTool(e.dataset.tool))}
 function homeTiles(){const K=["scan","cal","paper","calc","sec","jr","learn","ref"];return `<div class="htiles">${K.map(k=>{const m=MENU.find(x=>x[0]===k);return `<button class="htile" data-tool="${k}">${ico(k,42)}<span class="htl">${m[2]}</span></button>`}).join("")}</div>`}
+// ===================== 🇰🇷 KOREYA BOZORI =====================
+let KRSEG="all";
+function krP(v){return v==null?"—":"₩"+(Math.abs(v)>=1000?Math.round(v).toLocaleString("en-US"):(+v).toFixed(2))}
+function krBig(v){return v==null?"—":v>=1e12?(v/1e12).toFixed(1)+" trln ₩":v>=1e9?(v/1e9).toFixed(0)+" mlrd ₩":fmtBig(v)}
+function openKorea(){const K=D.kr;const st=K?({open:"🟢 Bozor ochiq · 09:00–15:30 KST",pre:"🟡 Ochilishiga oz qoldi · 09:00 KST"}[K.st]||"⚪️ Bozor yopiq · 09:00–15:30 KST"):"";
+  const b=page("🇰🇷 Koreya bozori",st);const w=document.createElement("div");b.appendChild(w);
+  if(!K||!(K.q||[]).length){w.innerHTML=`<div class="card" style="text-align:center"><div style="font-size:30px">⏳</div><div style="margin-top:6px">Koreya bozori ma'lumoti hali yuklanmagan.</div><div class="mut" style="font-size:12px;margin-top:4px">Bot bir necha daqiqada yuklaydi.</div></div>`;return}
+  if(!document.getElementById("krcss")){const c=document.createElement("style");c.id="krcss";c.textContent=`.krr{display:flex;align-items:center;gap:10px;padding:11px 4px;border-bottom:1px solid var(--line,#ffffff14);cursor:pointer}.krr:last-child{border-bottom:0}.krn{flex:1;min-width:0}.krn b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.krn span{font-size:12px}.krv{text-align:right;min-width:92px}.krv b{display:block}.krq{width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--line,#ffffff22);background:transparent;color:inherit;font-size:15px;margin:4px 0 8px}`;document.head.appendChild(c)}
+  const draw=()=>{const qv=(w.querySelector("#krq")||{}).value||"";const ql=qv.trim().toLowerCase();
+    let L=(K.q||[]).filter(x=>!ql||x.n.toLowerCase().includes(ql)||(x.k||"").includes(qv.trim())||x.s.toLowerCase().includes(ql));
+    if(KRSEG==="g")L=L.filter(x=>x.c!=null).sort((a,b)=>b.c-a.c);else if(KRSEG==="l")L=L.filter(x=>x.c!=null).sort((a,b)=>a.c-b.c);else L=L.slice().sort((a,b)=>(b.mc||0)-(a.mc||0));
+    w.querySelector("#krl").innerHTML=L.length?L.map(x=>`<div class="krr" data-krs="${esc(x.s)}" data-krn="${esc(x.n)}"><div class="krn"><b class="notr">${esc(x.n)}</b><span class="mut notr">${esc(x.k||"")} · ${esc(x.s.split(".")[0])} · ${esc(x.x)}${x.mc?" · "+krBig(x.mc):""}</span></div>${spark(x.sp,64,26,x.pc)}<div class="krv"><b class="notr">${krP(x.p)}</b><b class="${cls(x.c)} notr" style="font-size:13px">${pct(x.c)}</b></div></div>`).join(""):`<div class="mut" style="padding:12px;text-align:center">Topilmadi</div>`;
+    w.querySelectorAll("[data-krs]").forEach(e=>e.onclick=()=>openMarket(e.dataset.krs,e.dataset.krn))};
+  w.innerHTML=`<div class="cgrid">${(K.idx||[]).map(x=>mkCard(x,true)).join("")}</div>
+  <div class="seg" style="margin-top:12px"><button data-ks="all" class="${KRSEG==="all"?"on":""}">🏢 Yiriklar</button><button data-ks="g" class="${KRSEG==="g"?"on":""}">📈 O'sganlar</button><button data-ks="l" class="${KRSEG==="l"?"on":""}">📉 Tushganlar</button></div>
+  <input id="krq" class="krq" placeholder="🔎 Qidirish: Samsung, 삼성, 005930…" autocomplete="off">
+  <div class="card" id="krl" style="padding:4px 12px"></div>
+  <div class="disc">Yangilangan: ${esc(K.upd||"")} · narxlar 15–20 daqiqa kechikishi mumkin. Koreya bozorida kunlik narx o'zgarishi ±30% bilan cheklangan. Aksiyani bossangiz — grafik va ⭐ watchlist. ⚠️ Bu ma'lumot, investitsiya maslahati emas.</div>`;
+  w.querySelectorAll("[data-mk]").forEach(e=>e.onclick=()=>openMarket(e.dataset.mk,e.dataset.mn));
+  w.querySelectorAll("[data-ks]").forEach(e=>e.onclick=()=>{KRSEG=e.dataset.ks;w.querySelectorAll("[data-ks]").forEach(x=>x.classList.toggle("on",x===e));draw()});
+  w.querySelector("#krq").oninput=draw;draw()}
 // ---------- 🎨 Ko'rinish: tema va shrift ----------
 function applyLook(){let th="auto",fz=1;try{th=localStorage.getItem("pf_theme")||"auto";fz=+localStorage.getItem("pf_fz")||1}catch(e){}
   const el=document.documentElement;if(th==="auto"){if(tg&&tg.colorScheme==="light")el.dataset.theme="light";else delete el.dataset.theme}else if(th==="light")el.dataset.theme="light";else delete el.dataset.theme;
@@ -1077,7 +1100,7 @@ function chartTab(m){
   const qi=m.querySelector("#cq"),sg=m.querySelector("#csg");
   const go=v=>{v=String(v||"").toUpperCase().replace(/^\$/,"").trim();if(!v)return;qi.value="";sg.innerHTML="";qi.blur();mountChart(v)};
   qi.oninput=()=>{const v=qi.value.trim();if(!v){sg.innerHTML="";return}if(!SYMS)loadSyms().then(()=>qi.oninput());let L=symMatch(v.replace(/^\$/,""),6);const u=v.toUpperCase();
-    if(/^[A-Z^][A-Z0-9.\-=^]{0,9}$/.test(u)&&!L.some(x=>x[0]===u))L.unshift([u,""]);
+    if(/^[A-Z0-9^][A-Z0-9.\-=^]{0,11}$/.test(u)&&!L.some(x=>x[0]===u))L.unshift([u,""]);
     sg.innerHTML=L.map(x=>`<div class="sg" data-g="${esc(x[0])}"><div class="sgi">${esc(x[0][0])}</div><div style="flex:1;min-width:0"><div class="sgt">${esc(x[0])}</div><div class="sgn">${esc(x[1]||"")}</div></div></div>`).join("");
     sg.querySelectorAll("[data-g]").forEach(e=>e.onclick=()=>go(e.dataset.g))};
   qi.onkeydown=e=>{if(e.key==="Enter"){const f=sg.querySelector("[data-g]");go(f?f.dataset.g:qi.value)}};
@@ -1100,7 +1123,7 @@ function loadSyms(){if(SYMS)return Promise.resolve(SYMS);if(SYMP)return SYMP;
   try{const x=JSON.parse(localStorage.getItem("pf_syms")||"null");if(x&&Date.now()-x.t<3*86400e3){SYMS=x.l;return Promise.resolve(SYMS)}}catch(e){}
   SYMP=fetch((RAWB||"")+"symbols.txt?t="+Math.floor(Date.now()/864e5)).then(r=>r.ok?r.text():"").then(tx=>{SYMS=tx?tx.split("\n").map(l=>l.split("|")):[];
     try{localStorage.setItem("pf_syms",JSON.stringify({t:Date.now(),l:SYMS}))}catch(e){}return SYMS}).catch(()=>{SYMS=[];return SYMS});return SYMP}
-function symMatch(q,n){q=q.toUpperCase();const ql=q.toLowerCase();const a=[],b=[];const L=(SYMS||[]).concat((D.quotes||[]).map(x=>[x.t,""]));const seen=new Set();
+function symMatch(q,n){q=q.toUpperCase();const ql=q.toLowerCase();const a=[],b=[];const L=((D.kr&&D.kr.q)||[]).map(x=>[x.s,x.n+" · "+(x.k||"")+" 🇰🇷"]).concat(SYMS||[],(D.quotes||[]).map(x=>[x.t,""]));const seen=new Set();
   for(const [t,nm] of L){if(seen.has(t))continue;if(t===q||t.startsWith(q)){seen.add(t);a.push([t,nm])}else if(q.length>1&&nm&&nm.toLowerCase().includes(ql)){seen.add(t);b.push([t,nm])}if(a.length>=n&&b.length>=n)break}
   a.sort((x,y)=>x[0].length-y[0].length);return a.concat(b).slice(0,n)}
 let PFT=null;function prefetch(t){clearTimeout(PFT);PFT=setTimeout(()=>{if(!(D.hist&&D.hist[t]))yhist(t);getFund()},250)}
