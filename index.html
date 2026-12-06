@@ -136,7 +136,7 @@ svg.curve{width:100%;height:120px;display:block}
 .pfc-li{display:inline-flex;gap:6px;align-items:center;background:color-mix(in srgb,var(--card) 80%,transparent);border-radius:6px;padding:0 6px;margin:1px 0;pointer-events:auto;cursor:pointer;color:var(--mut)}
 .pfc-li i{font-style:normal;font-weight:700}.pfc-li button{background:none;border:0;color:var(--mut);font-size:12px;padding:0 2px;cursor:pointer}
 .pfc-pl{position:absolute;left:0}
-.pfc-msg{display:none;position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:13px;max-width:80%;text-align:center}
+.pfc-msg{display:none;position:absolute;left:50%;top:8px;transform:translateX(-50%);pointer-events:none;z-index:4;box-shadow:0 6px 18px rgba(0,0,0,.3);background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:13px;max-width:80%;text-align:center}
 .pfc-home{display:none;position:absolute;right:70px;bottom:30px;background:var(--card2);border:1px solid var(--line);color:var(--tx);border-radius:50%;width:34px;height:34px;font-size:16px;cursor:pointer}
 .pfc-full{position:fixed!important;inset:0;z-index:60;margin:0!important;border-radius:0!important;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top)}
 .pfc-full .pfc-stage{flex:1;height:auto!important;touch-action:none}
@@ -154,6 +154,40 @@ body.pfc-lock{overflow:hidden}
 .pfc-code{width:100%;min-height:220px;background:#0b0d12;color:#d7e3ff;border:1px solid var(--line);border-radius:12px;padding:10px;font:13px/1.5 ui-monospace,Menlo,Consolas,monospace;resize:vertical;tab-size:2}
 .pfc-help pre{white-space:pre-wrap;font-size:12px;color:var(--mut);background:var(--card2);padding:10px;border-radius:10px}.pfc-help summary{cursor:pointer;margin:8px 0;font-size:13px}
 .pfc-err{font-size:13px;margin-top:8px;min-height:18px}
+.pfc-bar .pfc-gb{display:inline-flex;align-items:center;gap:2px}.pfc-gb i{font-style:normal;font-size:9px;opacity:.6}
+#pfc-pop{position:fixed;z-index:90;background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 40px rgba(0,0,0,.45);padding:6px;overflow:auto}
+#pfc-pop .pfc-pg{font-size:11px;font-weight:800;color:var(--mut);letter-spacing:.6px;padding:8px 10px 4px;text-transform:uppercase}#pfc-pop .pfc-pg span{opacity:.6;font-weight:600}
+#pfc-pop button{display:flex;align-items:center;gap:10px;width:100%;background:none;border:0;color:var(--tx);font:inherit;font-size:14.5px;text-align:left;padding:10px;border-radius:9px;cursor:pointer}
+#pfc-pop button:hover,#pfc-pop button.on{background:var(--card2)}#pfc-pop button.on{color:var(--acc2);font-weight:700}#pfc-pop button i{font-style:normal;width:24px;text-align:center;font-size:16px}
+.pfc-sel{display:none;position:absolute;left:50%;top:8px;transform:translateX(-50%);z-index:5;align-items:center;gap:5px;background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:5px 7px;box-shadow:0 6px 20px rgba(0,0,0,.35);max-width:96%;overflow-x:auto;scrollbar-width:none}
+.pfc-sel::-webkit-scrollbar{display:none}.pfc-sn{font-size:12px;font-weight:700;white-space:nowrap;margin-right:3px;color:var(--mut)}
+.pfc-sel button{background:none;border:1px solid transparent;color:var(--tx);border-radius:8px;min-width:28px;height:28px;font-size:14px;cursor:pointer;flex:0 0 auto}.pfc-sel button:hover{background:var(--card)}
+.pfc-sel .pfc-sw{min-width:20px;width:20px;height:20px;border-radius:50%;border:2px solid transparent}.pfc-sel .pfc-sw.on{border-color:#fff;box-shadow:0 0 0 2px #2962ff}
+.pfc-done{display:none;position:absolute;left:50%;bottom:34px;transform:translateX(-50%);z-index:5;background:#2962ff;color:#fff;border:0;border-radius:12px;padding:9px 18px;font-weight:800;font-size:14px;cursor:pointer;box-shadow:0 6px 18px rgba(41,98,255,.45)}
+.pfc-bs{display:flex;align-items:stretch;gap:4px;margin:4px 0 2px;pointer-events:auto;width:max-content}
+.pfc-bs button{border:0;border-radius:7px;padding:3px 10px;cursor:pointer;color:#fff;line-height:1.15;text-align:center;font-family:inherit}.pfc-bs b{display:block;font-size:13px}.pfc-bs span{font-size:10px;font-weight:700;opacity:.9}
+.pfc-sell{background:#ea3943}.pfc-buy{background:#2962ff}.pfc-bs em{font-style:normal;font-size:11px;color:var(--mut);align-self:center;padding:0 2px}
+.pfc-ot{display:none;border-top:1px solid var(--line);padding:12px 14px 14px;background:var(--card)}
+.ot-h{display:flex;align-items:center;gap:8px;margin-bottom:10px}.ot-h b{font-size:17px}.ot-h .mut{flex:1;font-size:11.5px}.ot-x{background:none;border:0;color:var(--tx);font-size:20px;cursor:pointer}
+.ot-sb{display:flex;align-items:center;gap:6px;margin-bottom:10px}.ot-sb button{flex:1;display:flex;flex-direction:column;gap:2px;border:1px solid var(--line);background:var(--card2);color:var(--tx);border-radius:12px;padding:8px 12px;cursor:pointer;font-family:inherit}
+.ot-sb .ot-s{align-items:flex-start}.ot-sb .ot-b{align-items:flex-end}.ot-sb span{font-size:12px;font-weight:700}.ot-sb b{font-size:17px}.ot-sb em{font-style:normal;font-size:11px;color:var(--mut)}
+.ot-s.on{background:#ea3943;border-color:#ea3943;color:#fff}.ot-b.on{background:#2962ff;border-color:#2962ff;color:#fff}
+.ot-ty{display:flex;border-bottom:1px solid var(--line);margin-bottom:10px}.ot-ty button{flex:1;background:none;border:0;border-bottom:3px solid transparent;color:var(--mut);padding:9px 0;font:inherit;font-weight:700;font-size:14px;cursor:pointer}.ot-ty button.on{color:var(--tx);border-bottom-color:var(--tx)}
+.ot-f{display:flex;flex-direction:column;gap:4px;margin:8px 0;position:relative}.ot-f span{font-size:12px;color:var(--mut)}.ot-f input,.ot-f select,.ot-ex input{background:var(--card2);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:15px;font-family:inherit;width:100%;box-sizing:border-box}
+.ot-f em{position:absolute;right:12px;bottom:11px;font-style:normal;font-size:12.5px;color:var(--mut)}.ot-f.dis input{opacity:.55}
+.ot-ch{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 6px}.ot-ch button{background:var(--card2);color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:5px 10px;font:inherit;font-size:12.5px;cursor:pointer}
+.ot-sec{font-weight:800;font-size:14px;margin:14px 0 6px}
+.ot-ex{display:grid;grid-template-columns:auto 1fr;gap:6px 10px;align-items:center;margin:6px 0}.ot-ex em{grid-column:2;font-style:normal;font-size:12px;margin-top:-2px}.ot-ex input:disabled{opacity:.45}
+.ot-tg{display:flex;align-items:center;gap:8px;font-size:13.5px;white-space:nowrap;cursor:pointer}.ot-tg input{display:none}.ot-tg i{width:36px;height:20px;border-radius:20px;background:var(--line);position:relative;transition:.2s}
+.ot-tg i:after{content:"";position:absolute;left:2px;top:2px;width:16px;height:16px;border-radius:50%;background:#fff;transition:.2s}.ot-tg input:checked+i{background:#2962ff}.ot-tg input:checked+i:after{left:18px}
+.ot-cb{display:flex;gap:8px;align-items:center;font-size:13px;margin:8px 0;color:var(--mut)}
+.ot-risk{display:none;font-size:13px;background:var(--card2);border-radius:10px;padding:8px 10px;margin:8px 0}
+.ot-go{width:100%;border:0;border-radius:12px;padding:10px;margin-top:8px;color:#fff;cursor:pointer;display:flex;flex-direction:column;align-items:center;font-family:inherit}.ot-go b{font-size:16px}.ot-go span{font-size:12px;opacity:.9}.ot-go.buy{background:#2962ff}.ot-go.sell{background:#ea3943}.ot-go:disabled{opacity:.5}
+.ot-acc{font-size:12.5px;color:var(--mut);margin-top:10px}.ot-o{display:flex;align-items:center;gap:6px;font-size:13px;padding:7px 0;border-bottom:1px solid var(--line)}.ot-o button{margin-left:auto;background:none;border:0;color:var(--mut);font-size:15px;cursor:pointer}
+.ot-o .up{color:var(--up);font-weight:800}.ot-o .dn{color:var(--dn);font-weight:800}.ot-ex .up{color:var(--up)}.ot-ex .dn{color:var(--dn)}.ot-risk .dn{color:var(--dn)}
+.ot-note{font-size:11.5px;color:var(--mut);margin-top:10px;line-height:1.5}
+.pfc-full .pfc-ot{max-height:52vh;overflow:auto}
+@media(min-width:900px){.pfc-full .pfc-ot{max-height:none;position:absolute;right:0;top:50px;bottom:0;width:330px;overflow:auto;border-top:0;border-left:1px solid var(--line)}.pfc-full.pfc-otn .pfc-stage{margin-right:330px}}
 @media(min-width:900px){.pfc-stage{height:min(72vh,760px)}.pfc-bar button,.pfc-bar select{white-space:nowrap;padding:6px 11px}}
 
 /* ===== DESKTOP (kompyuter) ===== */
@@ -984,11 +1018,11 @@ function krBig(v){return v==null?"—":v>=1e12?(v/1e12).toFixed(1)+" trln ₩":v
 function openKorea(){const K=D.kr;const st=K?({open:"🟢 Bozor ochiq · 09:00–15:30 KST",pre:"🟡 Ochilishiga oz qoldi · 09:00 KST"}[K.st]||"⚪️ Bozor yopiq · 09:00–15:30 KST"):"";
   const b=page("🇰🇷 Koreya bozori",st);const w=document.createElement("div");b.appendChild(w);
   if(!K||!(K.q||[]).length){w.innerHTML=`<div class="card" style="text-align:center"><div style="font-size:30px">⏳</div><div style="margin-top:6px">Koreya bozori ma'lumoti hali yuklanmagan.</div><div class="mut" style="font-size:12px;margin-top:4px">Bot bir necha daqiqada yuklaydi.</div></div>`;return}
-  if(!document.getElementById("krcss")){const c=document.createElement("style");c.id="krcss";c.textContent=`.krr{display:flex;align-items:center;gap:10px;padding:11px 4px;border-bottom:1px solid var(--line,#ffffff14);cursor:pointer}.krr:last-child{border-bottom:0}.krn{flex:1;min-width:0}.krn b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.krn span{font-size:12px}.krv{text-align:right;min-width:92px}.krv b{display:block}.krq{width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--line,#ffffff22);background:transparent;color:inherit;font-size:15px;margin:4px 0 8px}`;document.head.appendChild(c)}
+  if(!document.getElementById("krcss")){const c=document.createElement("style");c.id="krcss";c.textContent=`.krr{display:flex;align-items:center;gap:10px;padding:11px 4px;border-bottom:1px solid var(--line,#ffffff14);cursor:pointer}.krr:last-child{border-bottom:0}.krn{flex:1;min-width:0}.krn b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.krn span{font-size:12px}.krv{text-align:right;min-width:92px}.krv b{display:block}.krh{font-style:normal;font-size:10.5px;font-weight:700;padding:1px 6px;border-radius:6px;margin-right:2px}.krh-ok{background:#19d18e22;color:#19d18e}.krh-no{background:#ff4d5e22;color:#ff4d5e}.krh-md{background:#ffc93c22;color:#e0a800}.krq{width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--line,#ffffff22);background:transparent;color:inherit;font-size:15px;margin:4px 0 8px}`;document.head.appendChild(c)}
   const draw=()=>{const qv=(w.querySelector("#krq")||{}).value||"";const ql=qv.trim().toLowerCase();
     let L=(K.q||[]).filter(x=>!ql||x.n.toLowerCase().includes(ql)||(x.k||"").includes(qv.trim())||x.s.toLowerCase().includes(ql));
-    if(KRSEG==="g")L=L.filter(x=>x.c!=null).sort((a,b)=>b.c-a.c);else if(KRSEG==="l")L=L.filter(x=>x.c!=null).sort((a,b)=>a.c-b.c);else L=L.slice().sort((a,b)=>(b.mc||0)-(a.mc||0));
-    w.querySelector("#krl").innerHTML=L.length?L.map(x=>`<div class="krr" data-krs="${esc(x.s)}" data-krn="${esc(x.n)}"><div class="krn"><b class="notr">${esc(x.n)}</b><span class="mut notr">${esc(x.k||"")} · ${esc(x.s.split(".")[0])} · ${esc(x.x)}${x.mc?" · "+krBig(x.mc):""}</span></div>${spark(x.sp,64,26,x.pc)}<div class="krv"><b class="notr">${krP(x.p)}</b><b class="${cls(x.c)} notr" style="font-size:13px">${pct(x.c)}</b></div></div>`).join(""):`<div class="mut" style="padding:12px;text-align:center">Topilmadi</div>`;
+    if(KRSEG==="h")L=L.filter(x=>x.h==="HALOL").sort((a,b)=>(b.mc||0)-(a.mc||0));else if(KRSEG==="g")L=L.filter(x=>x.c!=null).sort((a,b)=>b.c-a.c);else if(KRSEG==="l")L=L.filter(x=>x.c!=null).sort((a,b)=>a.c-b.c);else L=L.slice().sort((a,b)=>(b.mc||0)-(a.mc||0));
+    w.querySelector("#krl").innerHTML=L.length?L.map(x=>`<div class="krr" data-krs="${esc(x.s)}" data-krn="${esc(x.n)}"><div class="krn"><b class="notr">${esc(x.n)}</b><span class="mut notr">${x.h?`<i class="krh krh-${x.h==="HALOL"?"ok":x.h==="HAROM"?"no":"md"}">${x.h==="HALOL"?"☪️ Halol":x.h==="HAROM"?"Harom":"Shubhali"}</i> `:""}${esc(x.k||"")} · ${esc(x.s.split(".")[0])} · ${esc(x.x)}${x.mc?" · "+krBig(x.mc):""}</span></div>${spark(x.sp,64,26,x.pc)}<div class="krv"><b class="notr">${krP(x.p)}</b><b class="${cls(x.c)} notr" style="font-size:13px">${pct(x.c)}</b></div></div>`).join(""):`<div class="mut" style="padding:12px;text-align:center">Topilmadi</div>`;
     w.querySelectorAll("[data-krs]").forEach(e=>e.onclick=()=>openMarket(e.dataset.krs,e.dataset.krn))};
   const IX=K.ix;const RC={pos:"#19d18e",care:"#ffc93c",risk:"#ff8a3d",panic:"#ff4d5e"};
   const ixHtml=IX?`<div class="card" style="border-radius:20px;padding:16px;margin-bottom:12px;background:linear-gradient(165deg,rgba(255,255,255,.06),rgba(255,255,255,.015))">
@@ -1000,10 +1034,10 @@ function openKorea(){const K=D.kr;const st=K?({open:"🟢 Bozor ochiq · 09:00�
     <div style="display:flex;justify-content:space-between;font-size:10.5px;margin-top:4px" class="mut"><span>Vahima</span><span>Xavfli</span><span>Ehtiyot</span><span>Ijobiy</span></div>
     <div style="margin-top:12px;display:grid;gap:9px">${(IX.comps||[]).map(c=>`<div><div style="display:flex;justify-content:space-between;font-size:12.5px"><b>${esc(c.n)}</b><b class="notr" style="color:${c.v>=60?"#19d18e":c.v>=45?"#ffc93c":c.v>=30?"#ff8a3d":"#ff4d5e"}">${Math.round(c.v)}</b></div><div style="height:5px;border-radius:9px;background:rgba(255,255,255,.08);margin:4px 0 3px;overflow:hidden"><div style="height:100%;width:${c.v}%;border-radius:9px;background:${c.v>=60?"#19d18e":c.v>=45?"#ffc93c":c.v>=30?"#ff8a3d":"#ff4d5e"}"></div></div><div class="mut notr" style="font-size:11.5px">${esc(c.t)}</div></div>`).join("")}</div></div>`:"";
   w.innerHTML=ixHtml+`<div class="cgrid">${(K.idx||[]).map(x=>mkCard(x,true)).join("")}</div>
-  <div class="seg" style="margin-top:12px"><button data-ks="all" class="${KRSEG==="all"?"on":""}">🏢 Yiriklar</button><button data-ks="g" class="${KRSEG==="g"?"on":""}">📈 O'sganlar</button><button data-ks="l" class="${KRSEG==="l"?"on":""}">📉 Tushganlar</button></div>
+  <div class="seg" style="margin-top:12px"><button data-ks="all" class="${KRSEG==="all"?"on":""}">🏢 Yiriklar</button><button data-ks="g" class="${KRSEG==="g"?"on":""}">📈 O'sganlar</button><button data-ks="l" class="${KRSEG==="l"?"on":""}">📉 Tushganlar</button><button data-ks="h" class="${KRSEG==="h"?"on":""}">☪️ Halol</button></div>
   <input id="krq" class="krq" placeholder="🔎 Qidirish: Samsung, 삼성, 005930…" autocomplete="off">
   <div class="card" id="krl" style="padding:4px 12px"></div>
-  <div class="disc">Yangilangan: ${esc(K.upd||"")} · narxlar 15–20 daqiqa kechikishi mumkin. Koreya bozorida kunlik narx o'zgarishi ±30% bilan cheklangan. Aksiyani bossangiz — grafik va ⭐ watchlist. ⚠️ Bu ma'lumot, investitsiya maslahati emas.</div>`;
+  <div class="disc">Yangilangan: ${esc(K.upd||"")} · narxlar 15–20 daqiqa kechikishi mumkin. Koreya bozorida kunlik narx o'zgarishi ±30% bilan cheklangan. ☪️ Halol belgisi: Usmoniy (4 shart) + AAOIFI mezonlari, haftada bir yangilanadi — fatvo emas. Aksiyani bossangiz — grafik va ⭐ watchlist. ⚠️ Bu ma'lumot, investitsiya maslahati emas.</div>`;
   w.querySelectorAll("[data-mk]").forEach(e=>e.onclick=()=>openMarket(e.dataset.mk,e.dataset.mn));
   w.querySelectorAll("[data-ks]").forEach(e=>e.onclick=()=>{KRSEG=e.dataset.ks;w.querySelectorAll("[data-ks]").forEach(x=>x.classList.toggle("on",x===e));draw()});
   w.querySelector("#krq").oninput=draw;draw()}
@@ -1718,9 +1752,8 @@ class PFChart{
  build(){const h=this.host;h.classList.add("pfc-wrap");
   h.innerHTML=`<div class="pfc-bar notr"><div class="pfc-ivs">${PFC_IVS.map(x=>`<button data-iv="${x[0]}">${x[1]}</button>`).join("")}</div>
    <div class="pfc-tools"><select class="pfc-type"><option value="candle">🕯 Sham</option><option value="ha">🕯 Heikin-Ashi</option><option value="bar">┤ Bar</option><option value="line">📈 Chiziq</option><option value="area">⛰ Maydon</option></select>
-   <button class="pfc-ind">ƒx <span class="pfc-cnt"></span></button><button class="pfc-t" data-t="h" title="Gorizontal chiziq">―</button><button class="pfc-t" data-t="tl" title="Trend chizig'i">╱</button>
-   <button class="pfc-t" data-t="fib" title="Fibonachchi darajalari">φ</button><button class="pfc-t" data-t="rect" title="To'rtburchak (zona)">▭</button><button class="pfc-t" data-t="ms" title="O'lchash: % va kunlar">📏</button><button class="pfc-t" data-t="al" title="Narx ogohlantirishi (botga xabar)">🔔</button>
-   <button class="pfc-sg" title="Bot signallari grafikda">📡</button><button class="pfc-cmp" title="Boshqa aksiya bilan taqqoslash">⇄</button><button class="pfc-t" data-t="clr" title="Chizmalarni o'chirish">🧹</button>
+   <button class="pfc-ind">ƒx <span class="pfc-cnt"></span></button><button class="pfc-cur on" title="Kursor: chizmani tanlash va surish">✛</button>${PFG.map(g=>`<button class="pfc-gb" data-pg="${g[0]}" title="${g[2]}"><span>${g[1]}</span><i>▾</i></button>`).join("")}<button class="pfc-mag" title="Magnit: nuqta sham narxiga yopishadi">🧲</button><button class="pfc-undo" title="Orqaga qaytarish (Ctrl+Z)">↶</button><button class="pfc-al2" title="Narx ogohlantirishi (botga xabar)">🔔</button>
+   <button class="pfc-sg" title="Bot signallari grafikda">📡</button><button class="pfc-cmp" title="Boshqa aksiya bilan taqqoslash">⇄</button><button class="pfc-clr2" title="Barcha chizmalarni o'chirish">🧹</button>
    <button class="pfc-log" title="Logarifmik shkala">log</button><button class="pfc-fs" title="To'liq ekran">⛶</button></div></div>
    <div class="pfc-stage"><canvas></canvas><div class="pfc-leg notr"></div><div class="pfc-msg notr"></div><button class="pfc-home notr" title="Oxirgi shamga qaytish">⟫</button></div>`;
   this.cv=h.querySelector("canvas");this.ctx=this.cv.getContext("2d");this.stage=h.querySelector(".pfc-stage");this.leg=h.querySelector(".pfc-leg");this.msg=h.querySelector(".pfc-msg");
@@ -1734,7 +1767,7 @@ class PFChart{
   h.querySelector(".pfc-log").onclick=()=>{this.log=!this.log;this.save();this.syncBar();this.draw()};
   h.querySelector(".pfc-fs").onclick=()=>this.fullscreen();
   h.querySelector(".pfc-home").onclick=()=>{if(!this.D)return;this.end=this.D.c.length-1+3;this.draw()};
-  this.bind();new ResizeObserver(()=>this.draw()).observe(this.stage);this.syncBar()}
+  this.bind();new ResizeObserver(()=>this.draw()).observe(this.stage);this.syncBar();this.build2()}
  syncBar(){const h=this.host;h.querySelectorAll("[data-iv]").forEach(b=>b.classList.toggle("on",b.dataset.iv===this.iv));
   h.querySelectorAll(".pfc-t").forEach(b=>b.classList.toggle("on",b.dataset.t===this.tool));h.querySelector(".pfc-log").classList.toggle("on",this.log);
   const sg=h.querySelector(".pfc-sg");if(sg){sg.classList.toggle("on",!!this.showSig);sg.style.display=this.sigs.length?"":"none"}const cm=h.querySelector(".pfc-cmp");if(cm)cm.classList.toggle("on",!!this.cmp);
@@ -1832,7 +1865,7 @@ class PFChart{
   if(this.showSig&&this.sigs.length)this.sigDraw(x,g,D,fy,T,i0,i1);
   // chizmalar
   this.drawings(x,g,D,fy,T);
-  x.restore();
+  x.restore();if(this.axTags)this.axTags(x,g);
   // oxirgi narx
   const lc=this.D.c[n-1],ly=fy(lc);if(ly>0&&ly<g.mainH){const col=this.D.c[n-1]>=this.D.o[n-1]?T.up:T.dn;x.setLineDash([2,3]);x.strokeStyle=col;x.beginPath();x.moveTo(0,ly);x.lineTo(g.pw,ly);x.stroke();x.setLineDash([]);
     x.fillStyle=col;x.fillRect(g.pw,ly-9,g.AX,18);x.fillStyle="#fff";x.textAlign="left";x.fillText(this.fmt(lc,dec),g.pw+6,ly)}
@@ -1966,6 +1999,319 @@ class PFChart{
    if(activeK!=null&&this.inds[activeK]){this.inds[activeK].src=ta.value;this.inds[activeK].nm=r.name;this.save();this.calc();this.draw();s.style.display="none";return}
    if(this.add({k:"custom",src:ta.value,nm:r.name}))s.style.display="none"}}
 }
+// ===================== PF CHART v2: TradingView uslubidagi asboblar, tanlash/surish, BUY/SELL buyruq paneli =====================
+const PFTL={
+ h:{n:"Gorizontal chiziq",ic:"―",np:1,g:"line",c:"#fab005"},hr:{n:"Gorizontal nur",ic:"⟶",np:1,g:"line",c:"#fab005"},v:{n:"Vertikal chiziq",ic:"│",np:1,g:"line",c:"#8b93a7"},
+ tl:{n:"Trend chizig'i",ic:"╱",np:2,g:"line",c:"#fab005"},ray:{n:"Nur (Ray)",ic:"↗",np:2,g:"line",c:"#fab005"},ext:{n:"Uzaytirilgan chiziq",ic:"⤢",np:2,g:"line",c:"#fab005"},
+ ch:{n:"Parallel kanal",ic:"▱",np:3,g:"line",c:"#4f8cff"},fib:{n:"Fibonachchi darajalari",ic:"φ",np:2,g:"line",c:"#8b93a7"},
+ brush:{n:"Cho'tka (Brush)",ic:"🖌",np:0,g:"brush",c:"#4f8cff"},hl:{n:"Marker (Highlighter)",ic:"🖍",np:0,g:"brush",c:"#fab005"},
+ amk:{n:"Strelka marker (Arrow marker)",ic:"➤",np:2,g:"arrow",c:"#4f8cff"},arrow:{n:"Strelka (Arrow)",ic:"↗",np:2,g:"arrow",c:"#4f8cff"},
+ aup:{n:"Yuqoriga belgi (Arrow mark up)",ic:"⇧",np:1,g:"arrow",c:"#16c784"},adn:{n:"Pastga belgi (Arrow mark down)",ic:"⇩",np:1,g:"arrow",c:"#ea3943"},
+ rect:{n:"To'rtburchak (Rectangle)",ic:"▭",np:2,g:"shape",c:"#4f8cff"},rrect:{n:"Burilgan to'rtburchak",ic:"◇",np:3,g:"shape",c:"#4f8cff"},
+ path:{n:"Yo'l (Path)",ic:"⤳",np:-1,g:"shape",c:"#4f8cff"},circle:{n:"Doira (Circle)",ic:"◯",np:2,g:"shape",c:"#a477ff"},ell:{n:"Ellips (Ellipse)",ic:"⬭",np:2,g:"shape",c:"#a477ff"},
+ poly:{n:"Ko'pburchak (Polyline)",ic:"⬠",np:-1,g:"shape",c:"#00bcd4"},tri:{n:"Uchburchak (Triangle)",ic:"△",np:3,g:"shape",c:"#ff9f43"},
+ arc:{n:"Yoy (Arc)",ic:"◠",np:3,g:"shape",c:"#ff9f43"},curve:{n:"Egri chiziq (Curve)",ic:"∿",np:3,g:"shape",c:"#4f8cff"},dcurve:{n:"Ikki egri (Double curve)",ic:"§",np:2,g:"shape",c:"#4f8cff"},
+ long:{n:"Long pozitsiya",ic:"🟩",np:1,g:"fc"},short:{n:"Short pozitsiya",ic:"🟥",np:1,g:"fc"},pfc:{n:"Pozitsiya bashorati (Position forecast)",ic:"⇗",np:2,g:"fc",c:"#4f8cff"},
+ bars:{n:"Shamlar namunasi (Bars pattern)",ic:"⫼",np:3,g:"fc",c:"#4f8cff"},ghost:{n:"Arvoh shamlar (Ghost feed)",ic:"👻",np:-1,g:"fc",c:"#8b93a7"},sector:{n:"Sektor (Sector)",ic:"◔",np:3,g:"fc",c:"#a477ff"},
+ avwap:{n:"Anchored VWAP",ic:"⚓",np:1,g:"vol",c:"#ff9f43"},frvp:{n:"Oraliq hajm profili (Fixed range VP)",ic:"▤",np:2,g:"vol",c:"#4f8cff"},avp:{n:"Anchored hajm profili",ic:"▥",np:1,g:"vol",c:"#4f8cff"},
+ pr:{n:"Narx oralig'i (Price range)",ic:"↕",np:2,g:"meas",c:"#4f8cff"},dr:{n:"Sana oralig'i (Date range)",ic:"↔",np:2,g:"meas",c:"#4f8cff"},dpr:{n:"Sana va narx oralig'i",ic:"⊞",np:2,g:"meas",c:"#4f8cff"},
+ ms:{n:"Tez o'lchash (vaqtinchalik)",ic:"📏",np:2,g:"meas"}};
+const PFG=[["line","╱","Chiziqlar","LINES"],["brush","🖌","Cho'tkalar","BRUSHES"],["arrow","➚","Strelkalar","ARROWS"],["shape","▭","Shakllar","SHAPES"],["fc","📈","Bashorat","FORECASTING"],["vol","📊","Hajm asosida","VOLUME-BASED"],["meas","📏","O'lchovlar","MEASURERS"]];
+const PFCOL=["#fab005","#4f8cff","#16c784","#ea3943","#a477ff","#ff9f43","#00bcd4","#e6e6e6"];
+const PFBOX=new Set(["rect","pr","dr","dpr"]);
+function pfId(){return Date.now().toString(36)+Math.random().toString(36).slice(2,6)}
+function pfA(c,a){c=String(c||"#4f8cff");if(c.length===4)c="#"+c[1]+c[1]+c[2]+c[2]+c[3]+c[3];return c.slice(0,7)+Math.round(a*255).toString(16).padStart(2,"0")}
+function pfRR(x,X,Y,w,h,r){x.beginPath();x.moveTo(X+r,Y);x.arcTo(X+w,Y,X+w,Y+h,r);x.arcTo(X+w,Y+h,X,Y+h,r);x.arcTo(X,Y+h,X,Y,r);x.arcTo(X,Y,X+w,Y,r);x.closePath()}
+function pfDseg(p,s){const [x1,y1,x2,y2]=s,dx=x2-x1,dy=y2-y1,L=dx*dx+dy*dy;let t=L?((p.x-x1)*dx+(p.y-y1)*dy)/L:0;t=Math.max(0,Math.min(1,t));return Math.hypot(p.x-(x1+t*dx),p.y-(y1+t*dy))}
+function pfIn(p,F){let c=false;for(let i=0,j=F.length-1;i<F.length;j=i++){const a=F[i],b=F[j];if((a[1]>p.y)!==(b[1]>p.y)&&p.x<(b[0]-a[0])*(p.y-a[1])/((b[1]-a[1])||1e-9)+a[0])c=!c}return c}
+function pfQuad(a,c,b,n){const o=[];for(let k=0;k<=n;k++){const t=k/n,u=1-t;o.push([u*u*a[0]+2*u*t*c[0]+t*t*b[0],u*u*a[1]+2*u*t*c[1]+t*t*b[1]])}return o}
+function pfCub(a,c1,c2,b,n){const o=[];for(let k=0;k<=n;k++){const t=k/n,u=1-t;o.push([u*u*u*a[0]+3*u*u*t*c1[0]+3*u*t*t*c2[0]+t*t*t*b[0],u*u*u*a[1]+3*u*u*t*c1[1]+3*u*t*t*c2[1]+t*t*t*b[1]])}return o}
+(function(){const P=PFChart.prototype;
+ P.build2=function(){const h=this.host;this.norm();this.sel=null;this.hist=[];this.mag=pfcLoad("pf_mag",false);this.G=[];this.tk=null;
+  h.querySelector(".pfc-cur").onclick=()=>this.setTool(null);
+  h.querySelectorAll(".pfc-gb").forEach(b=>b.onclick=e=>{e.stopPropagation();this.toolMenu(b)});
+  h.querySelector(".pfc-mag").onclick=()=>{this.mag=!this.mag;pfcSave("pf_mag",this.mag);this.syncBar();toast(this.mag?"🧲 Magnit yoqildi: nuqtalar sham narxiga yopishadi":"Magnit o'chirildi")};
+  h.querySelector(".pfc-undo").onclick=()=>this.undo();
+  h.querySelector(".pfc-al2").onclick=()=>this.setTool(this.tool==="al"?null:"al");
+  h.querySelector(".pfc-clr2").onclick=()=>{if(!this.draws.length&&!this.meas)return;const go=()=>{this.pushHist();this.draws=[];this.meas=null;this.sel=null;this.saveD();this.selUI();this.draw()};if(typeof askText==="function")askText("Barcha chizmalar o'chirilsinmi?",null,go,true);else go()};
+  const st=this.stage;const sel=document.createElement("div");sel.className="pfc-sel notr";st.appendChild(sel);this.selEl=sel;
+  const dn=document.createElement("button");dn.className="pfc-done notr";dn.textContent="✓ Tugatish";dn.onclick=e=>{e.stopPropagation();this.finishMulti()};st.appendChild(dn);this.doneEl=dn;
+  const ot=document.createElement("div");ot.className="pfc-ot";h.appendChild(ot);this.ot=ot;
+  const kd=e=>{if(!h.isConnected){document.removeEventListener("keydown",kd);return}if(/INPUT|TEXTAREA|SELECT/.test((e.target&&e.target.tagName)||""))return;
+   if((e.key==="Delete"||e.key==="Backspace")&&this.sel!=null){this.delSel();e.preventDefault()}else if(e.key==="Escape"){this.setTool(null)}else if((e.ctrlKey||e.metaKey)&&String(e.key).toLowerCase()==="z"){this.undo();e.preventDefault()}};
+  document.addEventListener("keydown",kd);this.syncBar()};
+ P.norm=function(){this.draws=(this.draws||[]).filter(d=>d&&d.k).map(d=>{if(d.P)return d;if(d.k==="h")return {id:pfId(),k:"h",P:[{t:null,p:d.p}],c:d.c};return {id:pfId(),k:d.k,P:[{t:d.t1,p:d.p1},{t:d.t2,p:d.p2}],c:d.c}})};
+ P.saveD=function(){pfcSave("pf_draw_"+this.sym,this.draws)};
+ P.pushHist=function(){this.hist.push(JSON.stringify(this.draws));if(this.hist.length>40)this.hist.shift()};
+ P.undo=function(){if(!this.hist.length){toast("Orqaga qaytariladigan amal yo'q");return}this.draws=JSON.parse(this.hist.pop());this.sel=null;this.saveD();this.selUI();this.draw()};
+ const S0=P.syncBar;P.syncBar=function(){S0.call(this);const h=this.host,t=this.tool;const c=h.querySelector(".pfc-cur");if(!c)return;c.classList.toggle("on",!t);
+  h.querySelectorAll(".pfc-gb").forEach(b=>{const on=!!(t&&PFTL[t]&&PFTL[t].g===b.dataset.pg);b.classList.toggle("on",on);b.firstChild.textContent=on?PFTL[t].ic:PFG.find(g=>g[0]===b.dataset.pg)[1]});
+  h.querySelector(".pfc-mag").classList.toggle("on",!!this.mag);h.querySelector(".pfc-al2").classList.toggle("on",t==="al")};
+ P.toolMenu=function(btn){let m=document.getElementById("pfc-pop");if(m&&m._b===btn){m.remove();return}if(m)m.remove();
+  const gk=btn.dataset.pg,G=PFG.find(g=>g[0]===gk);m=document.createElement("div");m.id="pfc-pop";m._b=btn;
+  m.innerHTML=`<div class="pfc-pg">${G[2]} <span>${G[3]}</span></div>`+Object.entries(PFTL).filter(([k,d])=>d.g===gk).map(([k,d])=>`<button data-pk="${k}" class="${this.tool===k?"on":""}"><i>${d.ic}</i>${d.n}</button>`).join("");
+  document.body.appendChild(m);const r=btn.getBoundingClientRect(),W=Math.min(300,innerWidth-16);m.style.width=W+"px";m.style.left=Math.max(8,Math.min(r.left,innerWidth-W-8))+"px";m.style.top=(r.bottom+6)+"px";m.style.maxHeight=Math.max(160,innerHeight-r.bottom-16)+"px";
+  m.querySelectorAll("[data-pk]").forEach(b=>b.onclick=e=>{e.stopPropagation();m.remove();this.setTool(b.dataset.pk)});
+  setTimeout(()=>{const cl=e=>{if(!m.contains(e.target)){m.remove();document.removeEventListener("pointerdown",cl,true)}};document.addEventListener("pointerdown",cl,true)},0)};
+ P.setTool=function(k){this.tool=k||null;this.pend=null;this.brushT=null;if(k){this.sel=null;this.selUI()}this.syncBar();const d=PFTL[k];
+  const N={0:"✍️ Barmoq yoki sichqoncha bilan chizing",1:"Nuqtani bosing",2:"Ikki nuqtani bosing",3:"Uchta nuqtani bosing","-1":"Nuqtalarni ketma-ket bosing, so'ng ✓ Tugatish"};
+  this.note(!k?"":k==="al"?"🔔 Ogohlantirish narxini bosing":k==="long"||k==="short"?"Kirish (entry) narxini bosing":d?(d.n+": "+N[d.np]):"");
+  this.doneEl.style.display="none";this.touchMode();this.draw()};
+ P.touchMode=function(){this.stage.style.touchAction=this.tool?"none":""};
+ P.bsOK=function(){return /^[A-Z][A-Z0-9.\-]{0,9}$/.test(this.sym||"")&&!/\.(KS|KQ|T|HK|L)$/.test(this.sym)};
+ // ---------- vaqt ↔ indeks ----------
+ P.ti=function(t){const T=this.D.t,n=T.length;if(t==null)return null;if(n<2)return 0;if(t<=T[0])return (t-T[0])/((T[1]-T[0])||1);if(t>=T[n-1])return n-1+(t-T[n-1])/((T[n-1]-T[n-2])||1);let a=0,b=n-1;while(b-a>1){const m=(a+b)>>1;T[m]<=t?a=m:b=m}return a+(t-T[a])/((T[b]-T[a])||1)};
+ P.it=function(i){const T=this.D.t,n=T.length;if(n<2)return T[0];if(i<=0)return Math.round(T[0]+i*(T[1]-T[0]));if(i>=n-1)return Math.round(T[n-1]+(i-n+1)*(T[n-1]-T[n-2]));const a=Math.floor(i);return Math.round(T[a]+(i-a)*(T[a+1]-T[a]))};
+ P.pt=function(p,free){const g=this.g||this.geom(),bw=g.pw/this.nvis;let i=this.end+0.5-(g.pw-p.x)/bw;if(!free)i=Math.round(i);let pr=this.yv(Math.max(2,Math.min(p.y,g.mainH-2)));
+  if(this.mag&&!free){const S=this.series(),j=Math.round(i);if(j>=0&&j<S.c.length){let bd=1e9;[S.o[j],S.h[j],S.l[j],S.c[j]].forEach(v=>{const dd=Math.abs(this.fy(v)-p.y);if(dd<bd){bd=dd;if(dd<34)pr=v}})}}
+  return {t:this.it(i),p:+pr.toPrecision(7)}};
+ P.atr=function(){const D=this.D,n=D.c.length;let s=0,k=0;for(let i=Math.max(1,n-14);i<n;i++){s+=Math.max(D.h[i]-D.l[i],Math.abs(D.h[i]-D.c[i-1]),Math.abs(D.l[i]-D.c[i-1]));k++}return k?s/k:D.c[n-1]*0.03};
+ P.me=function(){try{return (typeof boardRows==="function"?boardRows():[]).find(r=>r.uid===MEID)||null}catch(e){return null}};
+ P.rp=function(v){return +(+v).toFixed(Math.abs(v)>=1?2:4)};
+ // ---------- chizmalar ----------
+ P.drawings=function(x,g,D,fy,T){const n=this.D.t.length,bw=g.pw/this.nvis,X=t=>this.xi(this.ti(t),g),self=this;this.G=[];this._ax=[];
+  const ln=(a,b)=>{x.beginPath();x.moveTo(a[0],a[1]);x.lineTo(b[0],b[1]);x.stroke()};const unit=(a,b)=>{const L=Math.hypot(b[0]-a[0],b[1]-a[1])||1;return [(b[0]-a[0])/L,(b[1]-a[1])/L]};
+  const tag=(s,cx,cy,bg,al,fg)=>{x.font="bold 11px Inter,system-ui";x.textBaseline="middle";const w=x.measureText(s).width+12;const bx=al==="l"?cx:al==="r"?cx-w:cx-w/2;x.fillStyle=bg;pfRR(x,bx,cy-10,w,20,5);x.fill();x.fillStyle=fg||"#fff";x.textAlign="left";x.fillText(s,bx+6,cy);x.font="11px Inter,system-ui,sans-serif";return [bx,cy-10,w,20]};
+  const ax=(p,c,txt)=>this._ax.push([fy(p),c,txt||this.fmt(p,p<10?3:2)]);
+  const poly=(pts,close)=>{x.beginPath();pts.forEach((q,k)=>k?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]));if(close)x.closePath()};
+  const segs=(G,pts,close)=>{for(let k=1;k<pts.length;k++)G.S.push([pts[k-1][0],pts[k-1][1],pts[k][0],pts[k][1]]);if(close&&pts.length>2)G.S.push([pts[pts.length-1][0],pts[pts.length-1][1],pts[0][0],pts[0][1]])};
+  const head=(a,b,sz,c)=>{const u=unit(a,b),nx=-u[1],ny=u[0];x.fillStyle=c;x.beginPath();x.moveTo(b[0],b[1]);x.lineTo(b[0]-u[0]*sz+nx*sz*0.5,b[1]-u[1]*sz+ny*sz*0.5);x.lineTo(b[0]-u[0]*sz-nx*sz*0.5,b[1]-u[1]*sz-ny*sz*0.5);x.closePath();x.fill()};
+  const S=this.series();
+  const ghostC=(xx,o,hh,l,c,al)=>{const up=c>=o,col=pfA(up?T.up:T.dn,al),cw=Math.max(1,bw*0.7);x.strokeStyle=col;x.fillStyle=col;x.lineWidth=1;x.beginPath();x.moveTo(xx,fy(hh));x.lineTo(xx,fy(l));x.stroke();const y1=fy(Math.max(o,c)),y2=fy(Math.min(o,c));x.fillRect(xx-cw/2,y1,cw,Math.max(1,y2-y1))};
+  const prof=(ia,ib)=>{const R=this.D;ia=Math.max(0,Math.min(n-1,ia));ib=Math.max(0,Math.min(n-1,ib));if(ib<ia)[ia,ib]=[ib,ia];let lo=Infinity,hi=-Infinity;for(let j=ia;j<=ib;j++){lo=Math.min(lo,R.l[j]);hi=Math.max(hi,R.h[j])}if(!isFinite(lo)||hi<=lo)return null;
+   const NB=24,st=(hi-lo)/NB,U=new Array(NB).fill(0),Dn=new Array(NB).fill(0);for(let j=ia;j<=ib;j++){const v=R.v[j]||0;if(!v)continue;const up=R.c[j]>=R.o[j],rg=R.h[j]-R.l[j];for(let k=0;k<NB;k++){const b0=lo+k*st,b1=b0+st;let f;if(rg<=0)f=(R.c[j]>=b0&&R.c[j]<b1)?1:0;else f=Math.max(0,Math.min(R.h[j],b1)-Math.max(R.l[j],b0))/rg;if(f>0){if(up)U[k]+=v*f;else Dn[k]+=v*f}}}
+   const tot=U.map((u,k)=>u+Dn[k]),all=tot.reduce((a,b)=>a+b,0);if(!all)return null;let poc=tot.indexOf(Math.max(...tot)),a=poc,b=poc,acc=tot[poc];while(acc<all*0.7&&(a>0||b<NB-1)){const ua=a>0?tot[a-1]:-1,ub=b<NB-1?tot[b+1]:-1;if(ub>=ua){b++;acc+=tot[b]}else{a--;acc+=tot[a]}}
+   return {lo,hi,st,U,Dn,tot,poc,va:[a,b],mx:Math.max(...tot),ia,ib}};
+  const drawProf=(pf,x0,x1,c,G)=>{const W=Math.max(36,Math.min(260,(x1-x0)*0.7));x.fillStyle=pfA(c,.05);x.fillRect(x0,fy(pf.hi),x1-x0,fy(pf.lo)-fy(pf.hi));
+   for(let k=0;k<pf.tot.length;k++){const y0=fy(pf.lo+(k+1)*pf.st),y1=fy(pf.lo+k*pf.st),hh=Math.max(1,y1-y0-1),inva=k>=pf.va[0]&&k<=pf.va[1];const wu=pf.U[k]/pf.mx*W,wd=pf.Dn[k]/pf.mx*W;
+    x.fillStyle=pfA(T.up,inva?.55:.25);x.fillRect(x0,y0,wu,hh);x.fillStyle=pfA(T.dn,inva?.55:.25);x.fillRect(x0+wu,y0,wd,hh)}
+   const py=fy(pf.lo+(pf.poc+0.5)*pf.st);x.strokeStyle="#ea3943";x.lineWidth=1.5;ln([x0,py],[x1,py]);x.setLineDash([4,3]);x.strokeStyle=pfA(c,.8);x.lineWidth=1;[pf.lo+(pf.va[1]+1)*pf.st,pf.lo+pf.va[0]*pf.st].forEach(v=>ln([x0,fy(v)],[x1,fy(v)]));x.setLineDash([]);
+   x.fillStyle="#ea3943";x.textAlign="left";x.font="bold 10px Inter,system-ui";x.fillText("POC "+this.fmt(pf.lo+(pf.poc+0.5)*pf.st,pf.lo<10?3:2),x0+3,py-7);x.font="11px Inter,system-ui,sans-serif";
+   G.F=[[x0,fy(pf.hi)],[x1,fy(pf.hi)],[x1,fy(pf.lo)],[x0,fy(pf.lo)]];return py};
+  const R=(d,G,tmp)=>{const c=d.c||(PFTL[d.k]&&PFTL[d.k].c)||"#4f8cff",Q=d.P.map(q=>[q.t==null?null:X(q.t),fy(q.p)]);x.strokeStyle=c;x.fillStyle=c;x.lineWidth=d.w||1.6;x.setLineDash([]);x.lineCap="round";x.lineJoin="round";const a=Q[0],b=Q[1]||Q[0],e=Q[2]||Q[1]||Q[0];
+   switch(d.k){
+   case"h":{const y=a[1];ln([0,y],[g.pw,y]);G.S.push([0,y,g.pw,y]);G.H.push([a[0]==null?g.pw*0.62:a[0],y]);ax(d.P[0].p,c);break}
+   case"hr":{ln([a[0],a[1]],[g.pw,a[1]]);G.S.push([a[0],a[1],g.pw,a[1]]);G.H.push(a);ax(d.P[0].p,c);break}
+   case"v":{ln([a[0],0],[a[0],g.mainH]);G.S.push([a[0],0,a[0],g.mainH]);G.H.push([a[0],a[1]]);break}
+   case"tl":case"ray":case"ext":{if(Q.length<2){G.H.push(a);break}const u=unit(a,b),A=d.k==="ext"?[a[0]-u[0]*5e3,a[1]-u[1]*5e3]:a,B=d.k==="tl"?b:[b[0]+u[0]*5e3,b[1]+u[1]*5e3];ln(A,B);G.S.push([A[0],A[1],B[0],B[1]]);G.H.push(a,b);break}
+   case"ch":{if(Q.length<2){G.H.push(a);break}const ly=e[1]-(a[1]+(b[1]-a[1])*(e[0]-a[0])/((b[0]-a[0])||1)),a2=[a[0],a[1]+ly],b2=[b[0],b[1]+ly];x.fillStyle=pfA(c,.1);poly([a,b,b2,a2],true);x.fill();ln(a,b);ln(a2,b2);x.setLineDash([4,4]);ln([a[0],a[1]+ly/2],[b[0],b[1]+ly/2]);x.setLineDash([]);
+    G.S.push([a[0],a[1],b[0],b[1]],[a2[0],a2[1],b2[0],b2[1]]);G.H.push(a,b,[(a2[0]+b2[0])/2,(a2[1]+b2[1])/2]);G.F=[a,b,b2,a2];break}
+   case"fib":{if(Q.length<2){G.H.push(a);break}const p1=d.P[0].p,p2=d.P[1].p,xs=Math.min(a[0],b[0]);const LV=[[0,"#8b93a7"],[.236,"#ea3943"],[.382,"#f5a623"],[.5,"#16c784"],[.618,"#4f8cff"],[.786,"#a477ff"],[1,"#8b93a7"]];
+    LV.forEach(([f,cc],k)=>{const v=p2-(p2-p1)*f,y=fy(v);if(k<LV.length-1){const v2=p2-(p2-p1)*LV[k+1][0];x.fillStyle=cc+"14";x.fillRect(xs,Math.min(y,fy(v2)),g.pw-xs,Math.abs(fy(v2)-y))}x.strokeStyle=cc;x.lineWidth=1;ln([xs,y],[g.pw,y]);G.S.push([xs,y,g.pw,y]);x.fillStyle=cc;x.textAlign="left";x.textBaseline="middle";x.fillText(f+" ("+this.fmt(v,v<10?3:2)+")",xs+4,y-7)});
+    x.setLineDash([3,3]);x.strokeStyle=pfA(c,.6);ln(a,b);x.setLineDash([]);G.H.push(a,b);break}
+   case"brush":case"hl":{if(d.k==="hl"){x.strokeStyle=pfA(c,.35);x.lineWidth=d.w||14}else x.lineWidth=d.w||2.2;poly(Q,false);x.stroke();segs(G,Q);break}
+   case"amk":{if(Q.length<2){G.H.push(a);break}const u=unit(a,b),nx=-u[1],ny=u[0],L=Math.hypot(b[0]-a[0],b[1]-a[1]),hl=Math.min(22,L*0.45),sw=4,hw=11,m=[b[0]-u[0]*hl,b[1]-u[1]*hl];
+    const F=[[a[0]+nx*sw,a[1]+ny*sw],[m[0]+nx*sw,m[1]+ny*sw],[m[0]+nx*hw,m[1]+ny*hw],b,[m[0]-nx*hw,m[1]-ny*hw],[m[0]-nx*sw,m[1]-ny*sw],[a[0]-nx*sw,a[1]-ny*sw]];x.fillStyle=c;poly(F,true);x.fill();G.F=F;G.H.push(a,b);break}
+   case"arrow":{if(Q.length<2){G.H.push(a);break}const u=unit(a,b),bb=[b[0]-u[0]*8,b[1]-u[1]*8];ln(a,bb);head(a,b,14,c);G.S.push([a[0],a[1],b[0],b[1]]);G.H.push(a,b);break}
+   case"aup":case"adn":{const s=d.k==="aup"?1:-1,[cx,cy]=a;const F=[[cx,cy],[cx+11,cy+s*12],[cx+4.5,cy+s*12],[cx+4.5,cy+s*26],[cx-4.5,cy+s*26],[cx-4.5,cy+s*12],[cx-11,cy+s*12]];x.fillStyle=c;poly(F,true);x.fill();G.F=F;G.H.push(a);break}
+   case"rect":case"pr":case"dr":case"dpr":{if(Q.length<2){G.H.push(a);break}const x0=Math.min(a[0],b[0]),x1=Math.max(a[0],b[0]),y0=Math.min(a[1],b[1]),y1=Math.max(a[1],b[1]);
+    if(d.k==="rect"){x.fillStyle=pfA(c,.13);x.fillRect(x0,y0,x1-x0,y1-y0);x.strokeRect(x0,y0,x1-x0,y1-y0)}
+    else{const p1=d.P[0].p,p2=d.P[1].p,up=p2>=p1,cc=d.k==="dr"?c:(up?"#4f8cff":"#ea3943");x.fillStyle=pfA(cc,.16);x.fillRect(x0,y0,x1-x0,y1-y0);x.strokeStyle=cc;x.lineWidth=1.4;
+     const mx=(x0+x1)/2,my=(y0+y1)/2;if(d.k!=="dr"){ln([mx,a[1]],[mx,b[1]]);head([mx,a[1]],[mx,b[1]],10,cc)}if(d.k!=="pr"){ln([a[0],my],[b[0],my]);head([a[0],my],[b[0],my],10,cc)}
+     const ia=this.ti(d.P[0].t),ib=this.ti(d.P[1].t),nb=Math.round(ib-ia),dp=p2-p1,pc=(p2/p1-1)*100,sec=Math.abs(d.P[1].t-d.P[0].t);const span=sec>=86400?Math.round(sec/86400)+" kun":Math.round(sec/3600)+" soat";
+     let vol=0;for(let j=Math.max(0,Math.round(Math.min(ia,ib)));j<=Math.min(n-1,Math.round(Math.max(ia,ib)));j++)vol+=this.D.v[j]||0;
+     const L1=`${dp>=0?"+":""}${this.fmt(dp,Math.abs(p1)<10?3:2)} (${pc>=0?"+":""}${pc.toFixed(2)}%)`,L2=`${Math.abs(nb)} sham · ${span}${vol?" · hajm "+this.fmt(vol,0):""}`;
+     const lines=d.k==="pr"?[L1]:d.k==="dr"?[L2]:[L1,L2];const ty=up||d.k==="dr"?y0-14-(lines.length-1)*22:y1+14;lines.forEach((s,k)=>tag(s,mx,ty+k*22,cc))}
+    G.F=[[x0,y0],[x1,y0],[x1,y1],[x0,y1]];G.S.push([x0,y0,x1,y0],[x1,y0,x1,y1],[x1,y1,x0,y1],[x0,y1,x0,y0]);G.H.push(a,b,[a[0],b[1]],[b[0],a[1]]);break}
+   case"rrect":{if(Q.length<2){G.H.push(a);break}const u=unit(a,b),nx=-u[1],ny=u[0],w=Q.length>2?(e[0]-a[0])*nx+(e[1]-a[1])*ny:0,c2=[b[0]+nx*w,b[1]+ny*w],c3=[a[0]+nx*w,a[1]+ny*w],F=[a,b,c2,c3];
+    x.fillStyle=pfA(c,.13);poly(F,true);x.fill();x.stroke();G.F=F;segs(G,F,true);G.H.push(a,b,[(c2[0]+c3[0])/2,(c2[1]+c3[1])/2]);break}
+   case"path":case"poly":case"tri":{const cl=d.k!=="path"&&!tmp;if(cl){x.fillStyle=pfA(c,.15);poly(Q,true);x.fill()}poly(Q,cl);x.stroke();if(d.k==="path"&&Q.length>1)head(Q[Q.length-2],Q[Q.length-1],12,c);segs(G,Q,cl);if(cl)G.F=Q;Q.forEach(q=>G.H.push(q));break}
+   case"circle":{const r=Math.hypot(b[0]-a[0],b[1]-a[1]);x.fillStyle=pfA(c,.13);x.beginPath();x.arc(a[0],a[1],r,0,7);x.fill();x.stroke();G.C=[a[0],a[1],r];G.H.push(a,b);break}
+   case"ell":{const cx=(a[0]+b[0])/2,cy=(a[1]+b[1])/2,rx=Math.abs(b[0]-a[0])/2||1,ry=Math.abs(b[1]-a[1])/2||1;x.fillStyle=pfA(c,.13);x.beginPath();x.ellipse(cx,cy,rx,ry,0,0,7);x.fill();x.stroke();G.E=[cx,cy,rx,ry];G.H.push(a,b);break}
+   case"arc":case"curve":{if(Q.length<2){G.H.push(a);break}const m=Q.length>2?e:[(a[0]+b[0])/2,(a[1]+b[1])/2-30],cp=[2*m[0]-(a[0]+b[0])/2,2*m[1]-(a[1]+b[1])/2],pts=pfQuad(a,cp,b,24);
+    if(d.k==="arc"){x.fillStyle=pfA(c,.13);poly(pts,true);x.fill()}poly(pts,false);x.stroke();segs(G,pts);if(d.k==="arc")G.F=pts;G.H.push(a,b,m);break}
+   case"dcurve":{if(Q.length<2){G.H.push(a);break}const v=[b[0]-a[0],b[1]-a[1]],L=Math.hypot(v[0],v[1]),u=unit(a,b),nx=-u[1],ny=u[0],k=L*0.45,c1=[a[0]+v[0]*.33+nx*k,a[1]+v[1]*.33+ny*k],c2=[a[0]+v[0]*.66-nx*k,a[1]+v[1]*.66-ny*k],pts=pfCub(a,c1,c2,b,32);poly(pts,false);x.stroke();segs(G,pts);G.H.push(a,b);break}
+   case"long":case"short":{if(Q.length<3){G.H.push(a);break}const lg=d.k==="long",en=d.P[0].p,tp=d.P[1].p,sl=d.P[2].p,x0=Math.min(a[0],b[0]),x1=Math.max(a[0],b[0]),ye=a[1],yt=fy(tp),ys=fy(sl);
+    x.fillStyle="rgba(22,199,132,.22)";x.fillRect(x0,Math.min(ye,yt),x1-x0,Math.abs(yt-ye));x.fillStyle="rgba(234,57,67,.22)";x.fillRect(x0,Math.min(ye,ys),x1-x0,Math.abs(ys-ye));
+    x.strokeStyle="#8b93a7";x.lineWidth=1.2;ln([x0,ye],[x1,ye]);
+    // natija: qaysi biri birinchi urildi
+    const ia=Math.max(0,Math.ceil(this.ti(d.P[0].t))),ib=Math.min(n-1,Math.floor(this.ti(d.P[1].t)));let res=null,rj=ib;for(let j=ia;j<=ib;j++){const H=this.D.h[j],Lw=this.D.l[j];if(lg?Lw<=sl:H>=sl){res="sl";rj=j;break}if(lg?H>=tp:Lw<=tp){res="tp";rj=j;break}}
+    if(ia<=ib){const xe=this.xi(rj,g);const lastP=res==="tp"?tp:res==="sl"?sl:this.D.c[rj];x.setLineDash([4,3]);x.strokeStyle=res==="tp"?"#16c784":res==="sl"?"#ea3943":"#8b93a7";ln([Math.max(x0,this.xi(ia,g)),ye],[xe,fy(lastP)]);x.setLineDash([])}
+    const risk=Math.abs(en-sl),rew=Math.abs(tp-en),rr=risk?rew/risk:0,me=this.me(),eq=me?me.eq:10000,qty=risk?Math.floor(eq*0.01/risk):0;
+    const pc=v=>((v/en-1)*100).toFixed(2)+"%";const dec=en<10?3:2;
+    tag(`🎯 Target: ${this.fmt(tp,dec)} (${(lg?"+":"")+pc(tp)})`,(x0+x1)/2,Math.min(yt,ye)-(lg?13:-13)+(lg?0:Math.abs(yt-ye)+0),"#16c784");
+    tag(`🛑 Stop: ${this.fmt(sl,dec)} (${(lg?"":"+")+pc(sl)})`,(x0+x1)/2,lg?Math.max(ys,ye)+13:Math.min(ys,ye)-13,"#ea3943");
+    tag(`${lg?"LONG":"SHORT"} · R:R ${rr.toFixed(2)} · ${qty} dona (1% risk)`+(res?(res==="tp"?" · ✅ TP urildi":" · ❌ SL urildi"):""),(x0+x1)/2,ye+(lg?14:-14),res==="tp"?"#0f9d6b":res==="sl"?"#c62f3a":"#3a4252");
+    G.F=[[x0,Math.min(yt,ys)],[x1,Math.min(yt,ys)],[x1,Math.max(yt,ys)],[x0,Math.max(yt,ys)]];G.H.push([a[0],ye],[x1,ye],[a[0],yt],[a[0],ys]);ax(en,"#8b93a7");break}
+   case"pfc":{if(Q.length<2){G.H.push(a);break}const p1=d.P[0].p,p2=d.P[1].p,up=p2>=p1,cc=up?"#16c784":"#ea3943",x0=Math.min(a[0],b[0]),x1=Math.max(a[0],b[0]);x.fillStyle=pfA(cc,.1);x.fillRect(x0,Math.min(a[1],b[1]),x1-x0,Math.abs(b[1]-a[1]));
+    x.strokeStyle=cc;x.lineWidth=2;const u=unit(a,b);ln(a,[b[0]-u[0]*8,b[1]-u[1]*8]);head(a,b,13,cc);x.beginPath();x.arc(a[0],a[1],4,0,7);x.fillStyle=cc;x.fill();
+    const nb=Math.round(this.ti(d.P[1].t)-this.ti(d.P[0].t)),dt=new Date(d.P[1].t*1000+9*3600e3).toISOString().slice(0,10);tag(`${up?"+":""}${this.fmt(p2-p1,p1<10?3:2)} (${up?"+":""}${((p2/p1-1)*100).toFixed(2)}%)`,b[0],b[1]+(up?-26:26),cc);tag(`${nb} sham · ${dt}`,b[0],b[1]+(up?-4:48),"#3a4252");
+    G.S.push([a[0],a[1],b[0],b[1]]);G.H.push(a,b);break}
+   case"bars":{if(Q.length<2){G.H.push(a);break}let ia=Math.round(this.ti(d.P[0].t)),ib=Math.round(this.ti(d.P[1].t));if(ib<ia)[ia,ib]=[ib,ia];ia=Math.max(0,ia);ib=Math.min(n-1,ib);
+    x.setLineDash([3,3]);x.strokeStyle=pfA(c,.7);[ia,ib].forEach(j=>{const xx=this.xi(j,g);ln([xx,0],[xx,g.mainH])});x.setLineDash([]);G.H.push(a,b);
+    if(Q.length>2&&ib>=ia){const di=this.ti(d.P[2].t)-ia,k=d.P[2].p/S.o[ia];let mnY=1e9,mxY=-1e9;for(let j=ia;j<=ib;j++){const xx=this.xi(j+di,g);ghostC(xx,S.o[j]*k,S.h[j]*k,S.l[j]*k,S.c[j]*k,.5);mnY=Math.min(mnY,fy(S.h[j]*k));mxY=Math.max(mxY,fy(S.l[j]*k))}
+     const xa=this.xi(ia+di,g)-bw/2,xb=this.xi(ib+di,g)+bw/2;x.strokeStyle=pfA(c,.5);x.strokeRect(xa,mnY-3,xb-xa,mxY-mnY+6);G.F=[[xa,mnY],[xb,mnY],[xb,mxY],[xa,mxY]];G.H.push(e)}break}
+   case"ghost":{const ar=this.atr()*0.35,I=d.P.map(q=>[Math.round(this.ti(q.t)),q.p]);x.setLineDash([3,3]);x.strokeStyle=pfA(c,.6);poly(Q,false);x.stroke();x.setLineDash([]);
+    for(let k=1;k<I.length;k++){const [i0,p0]=I[k-1],[i1,p1]=I[k];if(i1<=i0)continue;let prev=p0;for(let j=i0+1;j<=i1;j++){const cl=p0+(p1-p0)*(j-i0)/(i1-i0);ghostC(this.xi(j,g),prev,Math.max(prev,cl)+ar,Math.min(prev,cl)-ar,cl,.55);prev=cl}}
+    segs(G,Q);Q.forEach(q=>G.H.push(q));break}
+   case"sector":{if(Q.length<2){G.H.push(a);break}const r=Math.hypot(b[0]-a[0],b[1]-a[1]),a1=Math.atan2(b[1]-a[1],b[0]-a[0]),a2=Q.length>2?Math.atan2(e[1]-a[1],e[0]-a[0]):a1+0.6;let da=a2-a1;while(da>Math.PI)da-=2*Math.PI;while(da<-Math.PI)da+=2*Math.PI;
+    const pts=[a];for(let k=0;k<=24;k++){const an=a1+da*k/24;pts.push([a[0]+Math.cos(an)*r,a[1]+Math.sin(an)*r])}x.fillStyle=pfA(c,.18);poly(pts,true);x.fill();x.stroke();G.F=pts;segs(G,pts,true);G.H.push(a,b,[a[0]+Math.cos(a2)*r,a[1]+Math.sin(a2)*r]);break}
+   case"avwap":{const R=this.D,ia=Math.max(0,Math.min(n-1,Math.round(this.ti(d.P[0].t))));let pv=0,vv=0,pv2=0;const vw=[],sd=[];for(let j=ia;j<n;j++){const tpx=(R.h[j]+R.l[j]+R.c[j])/3,v=R.v[j]||1;pv+=tpx*v;vv+=v;pv2+=tpx*tpx*v;const m=pv/vv;vw.push(m);sd.push(Math.sqrt(Math.max(0,pv2/vv-m*m)))}
+    const pts=vw.map((m,k)=>[this.xi(ia+k,g),fy(m)]);[1,-1].forEach(s=>{x.strokeStyle=pfA(c,.35);x.lineWidth=1;x.setLineDash([4,4]);poly(vw.map((m,k)=>[this.xi(ia+k,g),fy(m+s*sd[k])]),false);x.stroke()});x.setLineDash([]);
+    x.strokeStyle=c;x.lineWidth=d.w||2;poly(pts,false);x.stroke();segs(G,pts.filter((q,k)=>k%2===0||k===pts.length-1));G.H.push(pts[0]);ax(vw[vw.length-1],c,"VWAP "+this.fmt(vw[vw.length-1],vw[0]<10?3:2));break}
+   case"frvp":case"avp":{const ia=Math.round(this.ti(d.P[0].t)),ib=d.k==="avp"?n-1:Math.round(this.ti((d.P[1]||d.P[0]).t)),pf=prof(Math.min(ia,ib),Math.max(ia,ib));const x0=this.xi(Math.min(ia,ib),g)-bw/2,x1=d.k==="avp"?g.pw:this.xi(Math.max(ia,ib),g)+bw/2;
+    if(pf){const py=drawProf(pf,x0,x1,c,G);x.strokeStyle=pfA(c,.7);x.setLineDash([2,3]);ln([x0,0],[x0,g.mainH]);if(d.k==="frvp")ln([x1,0],[x1,g.mainH]);x.setLineDash([]);const ym=(fy(pf.hi)+fy(pf.lo))/2;G.H.push([x0,ym]);if(d.k==="frvp")G.H.push([x1,ym])}else G.H.push(a);break}
+   default:{G.H.push(a)}}};
+  // saqlangan chizmalar
+  this.draws.forEach((d,i)=>{const G={H:[],S:[],F:null};try{x.save();R(d,G,false);x.restore()}catch(e){x.restore()}this.G[i]=G});
+  // vaqtinchalik (chizilayotgan)
+  const tmp=this.tmpDraw();if(tmp){x.save();x.globalAlpha=.85;try{R(tmp,{H:[],S:[],F:null},true)}catch(e){}x.restore();(this.pend||[]).forEach(q=>{x.fillStyle="#fff";x.strokeStyle="#4f8cff";x.lineWidth=2;x.beginPath();x.arc(X(q.t),fy(q.p),4.5,0,7);x.fill();x.stroke()})}
+  // tanlangan chizma tutqichlari
+  if(this.sel!=null&&this.G[this.sel]){const G=this.G[this.sel];G.H.forEach(h=>{if(!h||h[0]==null)return;x.fillStyle="#fff";x.strokeStyle="#2962ff";x.lineWidth=2;x.beginPath();x.arc(h[0],h[1],5.5,0,7);x.fill();x.stroke()});
+   if(!G.H.length&&G.S.length){let a=1e9,b=1e9,c2=-1e9,d2=-1e9;G.S.forEach(s=>{a=Math.min(a,s[0],s[2]);b=Math.min(b,s[1],s[3]);c2=Math.max(c2,s[0],s[2]);d2=Math.max(d2,s[1],s[3])});x.setLineDash([4,3]);x.strokeStyle="#2962ff";x.lineWidth=1;x.strokeRect(a-4,b-4,c2-a+8,d2-b+8);x.setLineDash([])}}
+  // narx ogohlantirishlari
+  (this.alerts||[]).forEach(al=>{const y=fy(al.p);if(y<0||y>g.mainH)return;x.strokeStyle="#ff9f43";x.lineWidth=1;x.setLineDash([2,4]);ln([0,y],[g.pw,y]);x.setLineDash([]);this._ax.push([y,"#ff9f43","🔔"+this.fmt(al.p,al.p<10?3:2)])});
+  // tez o'lchash
+  if(this.meas){const m=this.meas,x1=X(m.t1),x2=X(m.t2),y1=fy(m.p1),y2=fy(m.p2),up=m.p2>=m.p1;x.fillStyle=up?"rgba(22,199,132,.16)":"rgba(234,57,67,.16)";x.fillRect(Math.min(x1,x2),Math.min(y1,y2),Math.abs(x2-x1),Math.abs(y2-y1));
+   const pc=(m.p2/m.p1-1)*100,bars=Math.round(this.ti(m.t2)-this.ti(m.t1));tag(`${up?"+":""}${(m.p2-m.p1).toFixed(m.p1<10?3:2)} (${up?"+":""}${pc.toFixed(2)}%) · ${Math.abs(bars)} sham`,(x1+x2)/2,Math.max(14,Math.min(y1,y2)-16),up?"#16c784":"#ea3943")}
+  // pozitsiya va buyruq chiziqlari
+  this.orderLines(x,g,fy,tag,ln)};
+ P.axTags=function(x,g){(this._ax||[]).forEach(([y,c,s])=>{if(y<0||y>g.mainH)return;x.font="11px Inter,system-ui,sans-serif";x.textBaseline="middle";const w=Math.max(g.AX,x.measureText(s).width+10);x.fillStyle=c;x.fillRect(g.pw,y-9,w,18);x.fillStyle=c==="#e6e6e6"||c==="#fab005"?"#111":"#fff";x.textAlign="left";x.fillText(s,g.pw+4,y)})};
+ P.tmpDraw=function(){const t=this.tool;if(!t||!PFTL[t])return null;if(this.brushT)return this.brushT;if(!this.pend||!this.pend.length||t==="ms")return null;const pts=this.pend.slice();if(this.cross&&this.cross.y<this.g.mainH)pts.push(this.pt(this.cross));return {k:t,P:pts}};
+ // ---------- yaratish ----------
+ P.mk=function(k,pts){const d={id:pfId(),k,P:pts.map(q=>({t:q.t,p:q.p}))};
+  if(k==="long"||k==="short"){const e=pts[0].p,r=Math.max(this.atr()*1.5,e*0.01),t2=this.it(this.ti(pts[0].t)+Math.max(12,Math.round(this.nvis*0.18))),s=k==="long"?1:-1;d.P=[{t:pts[0].t,p:e},{t:t2,p:this.rp(e+s*2*r)},{t:t2,p:this.rp(e-s*r)}]}
+  if(k==="frvp"&&d.P[1])d.P[1].p=d.P[0].p;
+  this.pushHist();this.draws.push(d);this.saveD();this.tool=null;this.pend=null;this.brushT=null;this.sel=this.draws.length-1;this.note("");this.doneEl.style.display="none";this.syncBar();this.selUI();this.touchMode();this.draw()};
+ P.finishMulti=function(){const t=this.tool;if(!t||!this.pend)return;const min=t==="poly"?3:2;if(this.pend.length<min){toast(`Kamida ${min} ta nuqta kerak`);return}this.mk(t,this.pend)};
+ P.tap=function(p,pt){if(!this.D)return;const g=this.geom();
+  if(this.tool&&p.y<g.mainH){const t=this.tool,def=PFTL[t]||{},q=this.pt(p);
+   if(t==="al"){this.tool=null;this.syncBar();this.note("");this.touchMode();this.alertAsk(q.p);return}
+   if(def.np===0)return;
+   if(t==="ms"){if(!this.pend){this.pend=[q];this.cross=p;this.note("Ikkinchi nuqtani bosing");this.draw();return}const a=this.pend[0];this.meas={t1:a.t,p1:a.p,t2:q.t,p2:q.p};this.pend=null;this.tool=null;this.note("");this.syncBar();this.touchMode();this.cross=null;this.draw();return}
+   if(def.np===1){this.mk(t,[q]);return}
+   this.pend=this.pend||[];if(def.np===-1&&this.pend.length>=2){const L=this.pend[this.pend.length-1],F0=this.pend[0],X=tt=>this.xi(this.ti(tt),g);if(Math.hypot(X(L.t)-p.x,this.fy(L.p)-p.y)<14||(t==="poly"&&Math.hypot(X(F0.t)-p.x,this.fy(F0.p)-p.y)<14)){this.finishMulti();return}}
+   this.pend.push(q);if(def.np>1&&this.pend.length>=def.np){this.mk(t,this.pend);return}
+   if(def.np===-1){this.doneEl.style.display=this.pend.length>=2?"block":"none";this.note(`${this.pend.length} ta nuqta · davom eting yoki ✓ Tugatish`)}else this.note(`${this.pend.length}/${def.np} nuqta — keyingisini bosing`);
+   this.cross=pt==="mouse"?p:null;this.draw();return}
+  if(this.sel!=null){this.sel=null;this.selUI();this.touchMode();this.draw();return}
+  if(this.meas){this.meas=null;this.draw();return}
+  if(pt!=="mouse"){this.cross=this.cross?null:p;this.draw()}};
+ // ---------- tanlash / surish ----------
+ P.hit=function(p,tol){const G=this.G||[];const order=[];if(this.sel!=null&&G[this.sel])order.push(this.sel);for(let i=G.length-1;i>=0;i--)if(i!==this.sel)order.push(i);
+  for(const i of order){const g=G[i];if(!g)continue;for(let k=0;k<g.H.length;k++){const h=g.H[k];if(h&&h[0]!=null&&Math.hypot(h[0]-p.x,h[1]-p.y)<=tol+5)return {i,hd:k,on:"h"}}}
+  for(const i of order){const g=G[i];if(!g)continue;for(const s of g.S)if(pfDseg(p,s)<=tol)return {i,hd:null,on:"s"};
+   if(g.C){const dd=Math.hypot(p.x-g.C[0],p.y-g.C[1]);if(Math.abs(dd-g.C[2])<=tol)return {i,hd:null,on:"s"};if(dd<g.C[2])return {i,hd:null,on:"f"}}
+   if(g.E){const v=((p.x-g.E[0])/g.E[2])**2+((p.y-g.E[1])/g.E[3])**2;if(Math.abs(Math.sqrt(v)-1)*Math.min(g.E[2],g.E[3])<=tol)return {i,hd:null,on:"s"};if(v<1)return {i,hd:null,on:"f"}}
+   if(g.F&&pfIn(p,g.F))return {i,hd:null,on:"f"}}return null};
+ P.moveDraw=function(dr,p){const d=this.draws[dr.i];if(!d)return;const g=this.geom(),bw=g.pw/this.nvis,O=dr.orig;
+  if(dr.hd==null){const di=Math.round((p.x-dr.x0)/bw),dy=p.y-dr.y0;d.P=O.map(q=>({t:q.t==null?null:this.it(this.ti(q.t)+di),p:+this.yv(this.fy(q.p)+dy).toPrecision(7)}));return}
+  const q=this.pt(p),k=dr.hd,P2=O.map(o=>Object.assign({},o));
+  if(d.k==="long"||d.k==="short"){if(k===0){P2[0]={t:q.t,p:q.p}}else if(k===1){P2[1].t=q.t;P2[2].t=q.t}else if(k===2){P2[1].p=q.p}else if(k===3){P2[2].p=q.p}}
+  else if(PFBOX.has(d.k)){if(k<2)P2[k]={t:q.t,p:q.p};else if(k===2){P2[0].t=q.t;P2[1].p=q.p}else{P2[1].t=q.t;P2[0].p=q.p}}
+  else if(d.k==="frvp"){P2[k].t=q.t}
+  else if(d.k==="h"){P2[0]={t:q.t,p:q.p}}
+  else if(P2[k])P2[k]={t:q.t,p:q.p};
+  d.P=P2};
+ P.selUI=function(){const el=this.selEl;if(!el)return;if(this.sel==null||!this.draws[this.sel]){el.style.display="none";return}const d=this.draws[this.sel],def=PFTL[d.k]||{};
+  el.innerHTML=`<span class="pfc-sn">${def.ic||"✎"} ${esc((def.n||d.k).split(" (")[0])}</span>`+(d.k==="long"||d.k==="short"?"":PFCOL.map(c=>`<button class="pfc-sw${(d.c||def.c)===c?" on":""}" data-sc="${c}" style="background:${c}"></button>`).join(""))+
+   `<button data-sa="w" title="Qalinlik">≡</button><button data-sa="cp" title="Nusxa">⧉</button><button data-sa="del" title="O'chirish">🗑</button><button data-sa="x" title="Yopish">✕</button>`;
+  el.style.display="flex";
+  el.querySelectorAll("[data-sc]").forEach(b=>b.onclick=e=>{e.stopPropagation();this.pushHist();d.c=b.dataset.sc;this.saveD();this.selUI();this.draw()});
+  el.querySelectorAll("[data-sa]").forEach(b=>b.onclick=e=>{e.stopPropagation();const a=b.dataset.sa;
+   if(a==="del")this.delSel();else if(a==="x"){this.sel=null;this.selUI();this.touchMode();this.draw()}
+   else if(a==="w"){this.pushHist();const W=d.k==="hl"?[8,14,22]:[1.2,1.6,2.6,4];const cur=d.w||(d.k==="hl"?14:d.k==="brush"?2.2:1.6);d.w=W[(W.findIndex(v=>Math.abs(v-cur)<.05)+1)%W.length];this.saveD();this.draw()}
+   else if(a==="cp"){this.pushHist();const c=JSON.parse(JSON.stringify(d));c.id=pfId();c.P=c.P.map(q=>({t:q.t==null?null:this.it(this.ti(q.t)+3),p:+(q.p*0.985).toPrecision(7)}));this.draws.push(c);this.sel=this.draws.length-1;this.saveD();this.selUI();this.draw()}})};
+ P.delSel=function(){if(this.sel==null)return;this.pushHist();this.draws.splice(this.sel,1);this.sel=null;this.saveD();this.selUI();this.touchMode();this.draw();toast("🗑 Chizma o'chirildi · ↶ bilan qaytarish mumkin")};
+ // ---------- boshqaruv (sichqoncha / sensor) ----------
+ P.bind=function(){const cv=this.cv,Pm=new Map();let pan=null,pinch=null,moved=false,downT=0,drag=null;
+  const pos=e=>{const r=cv.getBoundingClientRect();return {x:e.clientX-r.left,y:e.clientY-r.top}};const tol=e=>e.pointerType==="mouse"?6:14;
+  const grabbable=(p,touch)=>{if(!this.D)return null;const g=this.geom();if(p.y>g.mainH||p.x>g.pw)return null;if(this.tool)return {tool:1};const oh=this.ordHit(p,touch?14:6);if(oh)return {ord:oh};const h=this.hit(p,touch?14:6);if(h&&(!touch||h.on!=="f"||this.sel===h.i))return h;return null};
+  cv.addEventListener("touchstart",e=>{if(e.touches.length!==1)return;const r=cv.getBoundingClientRect(),t=e.touches[0];if(grabbable({x:t.clientX-r.left,y:t.clientY-r.top},true))e.preventDefault()},{passive:false});
+  cv.addEventListener("pointerdown",e=>{try{cv.setPointerCapture(e.pointerId)}catch(_){}const p=pos(e);Pm.set(e.pointerId,p);moved=false;downT=Date.now();drag=null;
+   if(Pm.size===1){const g=this.geom();
+    if(this.tool&&PFTL[this.tool]&&PFTL[this.tool].np===0&&p.y<g.mainH){this.brushT={k:this.tool,P:[this.pt(p,true)]};return}
+    if(!this.tool&&this.D){const gb=grabbable(p,e.pointerType!=="mouse");if(gb&&gb.ord){drag={ord:gb.ord};return}
+     if(gb&&gb.i!=null){if(this.sel!==gb.i){this.sel=gb.i;this.selUI();this.touchMode()}drag={i:gb.i,hd:gb.hd,x0:p.x,y0:p.y,orig:JSON.parse(JSON.stringify(this.draws[gb.i].P))};this.pushHist();this.cross=null;this.draw();return}}
+    pan={x:p.x,y:p.y,end:this.end}}
+   else if(Pm.size===2){const [a,b]=[...Pm.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y),n:this.nvis,cx:(a.x+b.x)/2,end:this.end};pan=null;drag=null;this.brushT=null}});
+  cv.addEventListener("pointermove",e=>{const p=pos(e);
+   if(!Pm.has(e.pointerId)){if(e.pointerType==="mouse"&&this.D){this.cross=p;if(!this.tool){const g=this.geom(),oh=p.y<g.mainH&&p.x<g.pw?this.ordHit(p,6):null,h=oh?null:(p.y<g.mainH&&p.x<g.pw?this.hit(p,6):null);cv.style.cursor=oh?"ns-resize":h?(h.on==="h"?"pointer":"move"):"crosshair"}else cv.style.cursor="crosshair";this.draw()}return}
+   Pm.set(e.pointerId,p);
+   if(pinch&&Pm.size>=2){const [a,b]=[...Pm.values()];const d=Math.hypot(a.x-b.x,a.y-b.y);if(d>10){const g=this.geom();const ni=Math.max(8,Math.min(this.D.c.length+20,pinch.n*pinch.d/d));const anchor=pinch.end+0.5-(g.pw-pinch.cx)/(g.pw/pinch.n);this.nvis=ni;this.end=anchor-0.5+(g.pw-pinch.cx)/(g.pw/ni);moved=true;this.draw()}return}
+   if(this.brushT){const L=this.brushT.P[this.brushT.P.length-1],g=this.geom();if(Math.hypot(this.xi(this.ti(L.t),g)-p.x,this.fy(L.p)-p.y)>=3){this.brushT.P.push(this.pt(p,true));moved=true;this.draw()}return}
+   if(drag){if(Math.abs(p.x-(drag.x0??p.x))>2||Math.abs(p.y-(drag.y0??p.y))>2)moved=true;if(drag.ord){moved=true;this.ordDrag(drag.ord,p)}else{this.moveDraw(drag,p);this.selUI0()}this.draw();return}
+   if(pan){const dx=p.x-pan.x;if(Math.abs(dx)>4||Math.abs(p.y-pan.y)>4)moved=true;if(moved&&!this.tool){if(this.cross&&e.pointerType!=="mouse"){this.cross=p;this.draw();return}const g=this.geom();this.end=pan.end-dx/(g.pw/this.nvis);this.draw()}
+    if(e.pointerType==="mouse"||(this.tool&&this.pend)){this.cross=p;this.draw()}}});
+  const up=e=>{const p=Pm.get(e.pointerId);Pm.delete(e.pointerId);if(Pm.size<2)pinch=null;if(Pm.size!==0)return;
+   if(this.brushT){const b=this.brushT;this.brushT=null;if(b.P.length>=2)this.mk(b.k,b.P);else this.draw();pan=null;return}
+   if(drag){if(drag.ord){this.ordDragEnd()}else if(moved){this.saveD()}else{this.hist.pop()}drag=null;pan=null;this.draw();return}
+   if(!moved&&p&&Date.now()-downT<600)this.tap(p,e.pointerType);pan=null};
+  cv.addEventListener("pointerup",up);cv.addEventListener("pointercancel",e=>{if(drag&&!drag.ord&&moved)this.saveD();drag=null;this.brushT=null;Pm.delete(e.pointerId);if(Pm.size<2)pinch=null;pan=null});
+  cv.addEventListener("pointerleave",e=>{if(e.pointerType==="mouse"&&!this.tool&&!drag){this.cross=null;this.draw()}});
+  cv.addEventListener("wheel",e=>{if(!this.D)return;e.preventDefault();const g=this.geom(),p=pos(e);if(e.shiftKey||Math.abs(e.deltaX)>Math.abs(e.deltaY)){this.end+=(e.deltaX||e.deltaY)/(g.pw/this.nvis)*0.5;this.draw();return}
+   const k=Math.exp(e.deltaY*0.0015),anchor=this.end+0.5-(g.pw-p.x)/(g.pw/this.nvis);const ni=Math.max(8,Math.min(this.D.c.length+20,this.nvis*k));this.nvis=ni;this.end=anchor-0.5+(g.pw-p.x)/(g.pw/ni);this.draw()},{passive:false});
+  cv.addEventListener("dblclick",()=>{if(!this.D)return;if(this.tool&&this.pend&&PFTL[this.tool]&&PFTL[this.tool].np===-1){this.finishMulti();return}if(this.tool||this.sel!=null)return;this.nvis=Math.min(this.D.c.length,130);this.end=this.D.c.length-1+3;this.draw()})};
+ P.selUI0=function(){};
+ // ---------- 💼 BUY / SELL buyruq paneli (virtual savdo) ----------
+ const L0=P.legend;P.legend=function(D,i1){L0.call(this,D,i1);if(!this.bsOK()||!this.D)return;const c=this.D.c[this.D.c.length-1],f=this.fmt(c,c<10?3:2);const r=document.createElement("div");r.className="pfc-bs";
+  r.innerHTML=`<button class="pfc-sell"><b>${f}</b><span>SELL</span></button><em>0.00</em><button class="pfc-buy"><b>${f}</b><span>BUY</span></button>`;
+  r.querySelector(".pfc-sell").onclick=e=>{e.stopPropagation();this.openTicket("S")};r.querySelector(".pfc-buy").onclick=e=>{e.stopPropagation();this.openTicket("B")};this.leg.insertBefore(r,this.leg.children[1]||null)};
+ P.locOrd=function(){let L=[];try{L=JSON.parse(localStorage.getItem("pf_lord")||"[]").filter(o=>Date.now()-o.ts<12*60e3)}catch(e){}return L};
+ P.ords=function(){const me=this.me(),B=((me&&me.ord)||[]).filter(o=>o.s===this.sym),L=this.locOrd().filter(o=>o.s===this.sym&&!B.some(b=>b.sd===o.sd&&b.ty===o.ty&&Math.abs(b.px-o.px)<1e-6&&b.q===o.q));return B.concat(L)};
+ P.openTicket=function(side){if(typeof canWrite==="function"&&!canWrite()){alertBox("💼 Virtual savdo (BUY/SELL) obunachilar uchun");return}
+  if(!this.D)return;if(typeof C!=="undefined"&&!C&&typeof loadC==="function")loadC().then(()=>{if(this.tk)this.renderTicket()});
+  const last=this.D.c[this.D.c.length-1],me=this.me(),pos=me&&me.pos&&me.pos[this.sym],a=this.atr();
+  const prev=this.tk;this.tk={side,type:prev?prev.type:"lmt",px:this.rp(last),qty:side==="S"&&pos?pos[0]:Math.max(1,Math.floor(1000/last)),tpOn:prev?prev.tpOn:false,slOn:prev?prev.slOn:false,tif:prev?prev.tif:"day",ext:false};
+  this.tkDef(a);this.renderTicket();this.ot.style.display="block";this.host.classList.add("pfc-otn");this.touchMode();setTimeout(()=>{this.draw();if(!this.host.classList.contains("pfc-full"))this.ot.scrollIntoView({behavior:"smooth",block:"nearest"})},40)};
+ P.tkDef=function(a){const t=this.tk,s=t.side==="B"?1:-1,base=t.type==="mkt"?this.D.c[this.D.c.length-1]:t.px;a=a||this.atr();t.tp=this.rp(base+s*Math.max(a*2,base*0.02));t.sl=this.rp(base-s*Math.max(a,base*0.01))};
+ P.closeTicket=function(){this.tk=null;this.ot.style.display="none";this.ot.innerHTML="";this.host.classList.remove("pfc-otn");this.touchMode();setTimeout(()=>this.draw(),40)};
+ P.renderTicket=function(){const t=this.tk;if(!t)return;const me=this.me(),pos=me&&me.pos&&me.pos[this.sym],cash=me?me.cash:10000,last=this.D.c[this.D.c.length-1],f=v=>this.fmt(v,v<10?3:2);
+  const O=this.ords();
+  this.ot.innerHTML=`<div class="ot-h"><b class="notr">${esc(this.sym)}</b><span class="mut">Virtual savdo · $10 000 musobaqa hisobi</span><button class="ot-x">✕</button></div>
+   <div class="ot-sb"><button class="ot-s ${t.side==="S"?"on":""}" data-sd="S"><span>Sell</span><b class="notr">${f(last)}</b></button><em class="notr">0.00</em><button class="ot-b ${t.side==="B"?"on":""}" data-sd="B"><span>Buy</span><b class="notr">${f(last)}</b></button></div>
+   <div class="ot-ty">${[["mkt","Market"],["lmt","Limit"],["stp","Stop"]].map(([k,n])=>`<button data-ty="${k}" class="${t.type===k?"on":""}">${n}</button>`).join("")}</div>
+   <label class="ot-f ${t.type==="mkt"?"dis":""}"><span>Narx (Price)</span><input class="notr" data-in="px" inputmode="decimal" value="${t.type==="mkt"?"Bozor narxi":t.px}" ${t.type==="mkt"?"disabled":""}></label>
+   <label class="ot-f"><span>Soni (Shares)</span><input class="notr" data-in="qty" inputmode="numeric" value="${t.qty}"><em class="notr" data-o="usd"></em></label>
+   <div class="ot-ch">${t.side==="B"?[500,1000,2500,5000].map(v=>`<button data-usd="${v}">$${nf(v)}</button>`).join(""):pos?[[.25,"25%"],[.5,"50%"],[1,"Hammasi"]].map(([v,n])=>`<button data-fr="${v}">${n}</button>`).join(""):""}</div>
+   ${t.side==="B"?`<div class="ot-sec">Chiqish (Exits)</div>
+   <div class="ot-ex"><label class="ot-tg"><input type="checkbox" data-tg="tpOn" ${t.tpOn?"checked":""}><i></i>Take profit</label><input class="notr" data-in="tp" inputmode="decimal" value="${t.tp}" ${t.tpOn?"":"disabled"}><em class="notr up" data-o="tp"></em></div>
+   <div class="ot-ex"><label class="ot-tg"><input type="checkbox" data-tg="slOn" ${t.slOn?"checked":""}><i></i>Stop loss</label><input class="notr" data-in="sl" inputmode="decimal" value="${t.sl}" ${t.slOn?"":"disabled"}><em class="notr dn" data-o="sl"></em></div>`:""}
+   <div class="ot-sec">Qo'shimcha (Extra settings)</div>
+   <label class="ot-f"><span>Amal muddati (Time in force)</span><select data-in="tif">${[["day","Kun (Day)"],["week","Hafta (Week)"],["month","Oy (Month)"],["gtc","Bekor qilinguncha (GTC)"]].map(([k,n])=>`<option value="${k}" ${t.tif===k?"selected":""}>${n}</option>`).join("")}</select></label>
+   <label class="ot-cb"><input type="checkbox" data-tg="ext" ${t.ext?"checked":""}> Asosiy sessiyadan tashqarida ham bajarilsin (Fill outside RTH)</label>
+   <div class="ot-risk notr" data-o="risk"></div>
+   <button class="ot-go ${t.side==="B"?"buy":"sell"}"><b>${t.side==="B"?"Buy":"Sell"}</b><span class="notr" data-o="go"></span></button>
+   <div class="ot-acc notr">💵 Bo'sh pul: $${nf(cash,2)}${pos?` · 📦 Pozitsiya: ${nf(pos[0])} ta @ $${pos[1]} (${pct(((pos[2]||last)/pos[1]-1)*100)})`:""}</div>
+   ${O.length?`<div class="ot-sec">Kutilayotgan buyruqlar</div>`+O.map(o=>`<div class="ot-o notr"><span class="${o.sd==="B"?"up":"dn"}">${o.sd==="B"?"BUY":"SELL"}</span> ${({mkt:"MARKET",lmt:"LIMIT",stp:"STOP"})[o.ty]}${o.ex?` (${o.ex.toUpperCase()})`:""} · ${o.q} @ $${o.px}${o.i?`<button data-cx="${esc(o.i)}">✕</button>`:`<i class="mut"> ⏳</i>`}</div>`).join(""):""}
+   <div class="ot-note">☪️ Short sotuv va margin yo'q: <b>Sell</b> faqat bor pozitsiyani sotadi. Chiziqlarni grafikda surib narxni o'zgartirish mumkin. Buyruqlarni bot har daqiqada tekshiradi; narxlar 15 daqiqagacha kechikishi mumkin.</div>`;
+  const W=this.ot;W.querySelector(".ot-x").onclick=()=>this.closeTicket();
+  W.querySelectorAll("[data-sd]").forEach(b=>b.onclick=()=>{const keep=Object.assign({},this.tk);this.openTicket(b.dataset.sd);this.tk.type=keep.type;this.tk.px=keep.px;this.tk.tpOn=keep.tpOn;this.tk.slOn=keep.slOn;this.tkDef();this.renderTicket();this.draw()});
+  W.querySelectorAll("[data-ty]").forEach(b=>b.onclick=()=>{t.type=b.dataset.ty;if(t.type!=="mkt"&&!(t.px>0))t.px=this.rp(last);this.renderTicket();this.draw()});
+  W.querySelectorAll("[data-in]").forEach(i=>{const ev=i.tagName==="SELECT"?"change":"input";i.addEventListener(ev,()=>{const k=i.dataset.in;if(k==="tif"){t.tif=i.value;return}const v=parseFloat(String(i.value).replace(",","."));if(!isFinite(v))return;t[k]=k==="qty"?Math.max(0,Math.floor(v)):v;this.tkSync();this.draw()})});
+  W.querySelectorAll("[data-tg]").forEach(i=>i.onchange=()=>{t[i.dataset.tg]=i.checked;if(i.dataset.tg!=="ext"){const inp=W.querySelector(`[data-in="${i.dataset.tg.slice(0,2)}"]`);if(inp)inp.disabled=!i.checked}this.tkSync();this.draw()});
+  W.querySelectorAll("[data-usd]").forEach(b=>b.onclick=()=>{const px=t.type==="mkt"?last:t.px;t.qty=Math.max(1,Math.floor(+b.dataset.usd/px));W.querySelector('[data-in="qty"]').value=t.qty;this.tkSync();this.draw()});
+  W.querySelectorAll("[data-fr]").forEach(b=>b.onclick=()=>{t.qty=Math.max(1,Math.floor(pos[0]*+b.dataset.fr));W.querySelector('[data-in="qty"]').value=t.qty;this.tkSync();this.draw()});
+  W.querySelectorAll("[data-cx]").forEach(b=>b.onclick=()=>askText("Buyruq bekor qilinsinmi?",null,()=>sendAct({t:"pt",op:"cancel",oid:b.dataset.cx}).then(()=>toast("🗑 Bekor qilish yuborildi — tasdiq botdan keladi")).catch(x=>alertBox("Yuborilmadi: "+x.message)),true));
+  W.querySelector(".ot-go").onclick=()=>this.submitTicket();this.tkSync()};
+ P.tkSync=function(setInputs){const t=this.tk,W=this.ot;if(!t||!W.firstChild)return;const last=this.D.c[this.D.c.length-1],px=t.type==="mkt"?last:t.px,B=t.side==="B",me=this.me(),eq=me?me.eq:10000;
+  if(setInputs)["px","tp","sl"].forEach(k=>{const i=W.querySelector(`[data-in="${k}"]`);if(i&&!(k==="px"&&t.type==="mkt"))i.value=t[k]});
+  const o=k=>W.querySelector(`[data-o="${k}"]`)||{style:{}};o("usd").textContent="$"+nf(t.qty*px,2);
+  const tpv=(t.tp-px)*t.qty*(B?1:-1),slv=(t.sl-px)*t.qty*(B?1:-1);o("tp").textContent=t.tpOn?`${tpv>=0?"+":"−"}$${nf(Math.abs(tpv),2)} (${((t.tp/px-1)*100).toFixed(1)}%)`:"";o("sl").textContent=t.slOn?`${slv>=0?"+":"−"}$${nf(Math.abs(slv),2)} (${((t.sl/px-1)*100).toFixed(1)}%)`:"";
+  const rk=o("risk");if(t.slOn&&t.qty){const loss=Math.abs(slv),rr=t.tpOn&&loss?Math.abs(tpv)/loss:null;rk.innerHTML=`Risk: <b class="dn">$${nf(loss,2)}</b> (hisobning ${(loss/eq*100).toFixed(2)}%)${rr?` · R:R <b>1:${rr.toFixed(2)}</b>`:""}`;rk.style.display="block"}else rk.style.display="none";
+  o("go").textContent=`${t.qty} ${this.sym} @ ${t.type==="mkt"?"MARKET":this.fmt(px,px<10?3:2)+" "+(t.type==="lmt"?"LIMIT":"STOP")}`};
+ P.submitTicket=function(){const t=this.tk,last=this.D.c[this.D.c.length-1];if(!t)return;if(!(t.qty>=1))return alertBox("Soni (shares) kamida 1 bo'lsin");const px=t.type==="mkt"?last:t.px;if(t.type!=="mkt"&&!(px>0))return alertBox("Narxni kiriting");
+  const me=this.me(),pos=me&&me.pos&&me.pos[this.sym];if(t.side==="S"&&!pos)return alertBox("☪️ Short sotuv (qarzga sotish) yo'q. Avval Buy qiling — Sell faqat bor pozitsiyani sotadi.");
+  if(t.side==="B"&&t.tpOn&&t.tp<=px)return alertBox("Take profit narxdan yuqori bo'lishi kerak");if(t.side==="B"&&t.slOn&&t.sl>=px)return alertBox("Stop loss narxdan past bo'lishi kerak");
+  if(t.side==="B"&&me&&t.qty*px>me.cash+0.01)return alertBox(`Mablag' yetarli emas: kerak $${nf(t.qty*px,2)}, bo'sh pul $${nf(me.cash,2)}`);
+  const a={t:"pt",op:"order",sym:this.sym,side:t.side==="B"?"buy":"sell",type:t.type,qty:t.qty,px:t.type==="mkt"?0:t.px,tp:t.side==="B"&&t.tpOn?t.tp:0,sl:t.side==="B"&&t.slOn?t.sl:0,tif:t.tif,ext:t.ext?1:0};
+  const btn=this.ot.querySelector(".ot-go");btn.disabled=true;
+  sendAct(a).then(()=>{const txt=`${t.side==="B"?"BUY":"SELL"} ${t.qty} ${this.sym} @ ${t.type==="mkt"?"MARKET":t.px}`;let pend=[];try{pend=JSON.parse(localStorage.getItem("pf_ppend")||"[]")}catch(e){}pend.push({ts:Date.now(),txt});localStorage.setItem("pf_ppend",JSON.stringify(pend));
+   if(t.type!=="mkt"){const L=this.locOrd();L.push({s:this.sym,sd:t.side,ty:t.type,q:t.qty,px:t.px,ts:Date.now()});localStorage.setItem("pf_lord",JSON.stringify(L))}
+   toast("📝 Buyruq yuborildi — tasdiq botdan keladi");this.closeTicket()}).catch(x=>{btn.disabled=false;alertBox("Yuborilmadi: "+x.message)})};
+ P.orderLines=function(x,g,fy,tag,ln){this.OL=[];const n=this.D.c.length,last=this.D.c[n-1];const me=this.me(),pos=me&&me.pos&&me.pos[this.sym];const R=g.pw-6;
+  const L=(p,col,txt,dash,w)=>{const y=fy(p);if(y<-20||y>g.mainH+20)return y;x.strokeStyle=col;x.lineWidth=w||1.3;x.setLineDash(dash||[]);ln([0,y],[g.pw,y]);x.setLineDash([]);tag(txt,R,y,col,"r");this._ax.push([y,col,this.fmt(p,p<10?3:2)]);return y};
+  if(pos){const pl=(last-pos[1])*pos[0];L(pos[1],"#2962ff",`${nf(pos[0])} | ${pl>=0?"+":""}${nf(pl,2)} USD`,null,1.6)}
+  this.ords().forEach(o=>{const col=o.ex==="tp"||(o.sd==="S"&&o.ty==="lmt")?"#16c784":o.ex==="sl"||(o.sd==="S"&&o.ty==="stp")?"#ff9f43":"#4f8cff";L(o.px,col,`${o.ex?o.ex.toUpperCase():o.sd==="B"?"BUY":"SELL"} ${o.ty==="lmt"?"LMT":o.ty==="stp"?"STP":"MKT"} ${o.q}${o.i?"":" ⏳"}`,[6,4])});
+  const t=this.tk;if(t&&this.ot&&this.ot.style.display==="block"){const B=t.side==="B",px=t.type==="mkt"?last:t.px,col=B?"#2962ff":"#ea3943";
+   const ye=L(px,col,`${t.type==="mkt"?"Market":t.type==="lmt"?"Limit":"Stop"} ${B?"BUY":"SELL"} ${t.qty}`,t.type==="mkt"?[2,3]:null,2);if(t.type!=="mkt")this.OL.push({k:"px",y:ye});
+   if(B&&t.tpOn){const v=(t.tp-px)*t.qty;this.OL.push({k:"tp",y:L(t.tp,"#16c784",`TP ${v>=0?"+":""}${nf(v,2)} USD`,[5,4],1.6)})}
+   if(B&&t.slOn){const v=(t.sl-px)*t.qty;this.OL.push({k:"sl",y:L(t.sl,"#ff9f43",`SL ${nf(v,2)} USD`,[5,4],1.6)})}}};
+ P.ordHit=function(p,tol){if(!this.OL||!this.OL.length)return null;const h=this.OL.find(o=>Math.abs(o.y-p.y)<=tol+2);return h?h.k:null};
+ P.ordDrag=function(k,p){const t=this.tk;if(!t)return;const v=this.rp(this.yv(Math.max(2,Math.min(p.y,this.geom().mainH-2))));const last=this.D.c[this.D.c.length-1],px=t.type==="mkt"?last:t.px;
+  if(k==="px"){const d=v-t.px;t.px=v;if(t.tpOn)t.tp=this.rp(t.tp+d);if(t.slOn)t.sl=this.rp(t.sl+d)}else t[k]=v;this.tkSync(true)};
+ P.ordDragEnd=function(){this.tkSync(true)};
+})();
 function alertBox(t){if(typeof toast==="function")toast(t);else alert(t)}
 
 function closeDetail(){STACK=[];$("#detail").style.display="none";if(tg&&tg.BackButton)tg.BackButton.hide()}
