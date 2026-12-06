@@ -547,7 +547,7 @@ function openArticle(i){
   if(x.ai)h+=`<div class="mut" style="font-size:12px">🤖 Mazmun AI tomonidan o'zbekchaga o'girilib, qisqartirildi.</div>`;
   h+=`<div class="disc"><a href="#" id="src" style="color:var(--mut)">asl maqola ↗</a></div></div>`;
   const d=$("#detail");d.innerHTML=h;d.style.display="block";d.scrollTop=0;
-  d.querySelector(".back").onclick=closeDetail;if(tg&&tg.BackButton){tg.BackButton.show();tg.BackButton.onClick(closeDetail)}
+  d.querySelector(".back").onclick=goBack;if(tg&&tg.BackButton){tg.BackButton.offClick(goBack);tg.BackButton.offClick(closeDetail);tg.BackButton.show();tg.BackButton.onClick(goBack)}
   $("#src").onclick=e=>{e.preventDefault();openLink(x.l)};
   [d.querySelector("#vplay"),d.querySelector("#vbtn")].forEach(b=>{if(b)b.onclick=()=>openLink(x.l)});
   d.querySelectorAll(".tkc[data-tk]").forEach(e=>e.onclick=()=>openDetail(e.dataset.tk));
@@ -1438,8 +1438,8 @@ function bindCom(root){root=root||document;
   const m=root.querySelector("#myav");if(m)m.onclick=()=>MEID?openProfile(MEID):noMe();
 }
 // ---- sahifa stek (orqaga tugmasi) ----
-function goBack(){STACK.pop();if(STACK.length){STACK[STACK.length-1].fn(true)}else{$("#detail").style.display="none";if(tg&&tg.BackButton)tg.BackButton.hide()}}
-function pushPage(fn,com){if($("#detail").style.display!=="block")STACK=[];STACK.push({fn,com});fn(false)}
+function goBack(){STACK.pop();if(STACK.length){const e=STACK[STACK.length-1],d=$("#detail");e.fn(true);if(e.st!=null&&!e.com){const y=e.st;requestAnimationFrame(()=>{d.scrollTop=y;setTimeout(()=>{if(d.scrollTop<y)d.scrollTop=y},350)})}}else{$("#detail").style.display="none";if(tg&&tg.BackButton)tg.BackButton.hide()}}
+function pushPage(fn,com){const d=$("#detail");if(d.style.display!=="block")STACK=[];else if(STACK.length)STACK[STACK.length-1].st=d.scrollTop;STACK.push({fn,com});fn(false)}
 function pageShell(title,keep,right){const d=$("#detail");const st=keep?d.scrollTop:0;
   d.innerHTML=`<div class="top"><button class="back">←</button><div style="flex:1;font-size:20px;font-weight:800">${title}</div>${right||""}</div><div style="padding:0 16px 90px" id="pg"></div>`;
   d.style.display="block";d.querySelector(".back").onclick=goBack;if(tg&&tg.BackButton){tg.BackButton.offClick(goBack);tg.BackButton.show();tg.BackButton.onClick(goBack)}
@@ -1556,6 +1556,8 @@ function openComSearch(){pushPage(()=>{const g=pageShell(CX("srch"));g.innerHTML
 setInterval(()=>{if(TAB==="com"||STACK.some(s=>s.com))loadC()},60000);
 const _openDetail=openDetail,_openMarket=openMarket,_openSymbol=openSymbol;
 openDetail=t=>pushPage(()=>_openDetail(t));openMarket=(a,b)=>pushPage(()=>_openMarket(a,b));openSymbol=(a,b,c)=>pushPage(()=>_openSymbol(a,b,c));
+// Barcha bo'limlar ham orqaga-stekka yoziladi: orqaga tugmasi bir qadam orqaga qaytaradi (asosiy sahifaga sakramaydi)
+["openMenu","openKorea","openVix","openWatchlist","openLook","openScan","openCal","openSec","openCalc","openPaper","openJournal","openLearn","openLesson","openRef","openArticle"].forEach(n=>{const f=window[n];if(typeof f!=="function")return;window[n]=(...a)=>pushPage(()=>f(...a))});
 // ===================== PF INDIKATORLAR + PINE-LITE =====================
 const PFI=(()=>{
 const N=NaN,isn=x=>x==null||Number.isNaN(x);
