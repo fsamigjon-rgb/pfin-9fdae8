@@ -448,7 +448,7 @@ function render(){
     m.innerHTML=h;bind();m.querySelectorAll(".sg[data-sym]").forEach(e=>e.onclick=()=>{$("#q").blur();openDetail(e.dataset.sym)});return}
   if(TAB==="sig"){
     const all=D.signals||[];const L=SF==="open"?all.filter(s=>s.status==="open"):all.filter(s=>s.status!=="open");
-    h+=`<h2>Bot signallari</h2><div class="seg"><button data-sf="open" class="${SF==="open"?"on":""}">Faol (${all.filter(s=>s.status==="open").length})</button><button data-sf="closed" class="${SF==="closed"?"on":""}">Yopilgan</button><button data-sf="res" class="${SF==="res"?"on":""}">🏆 Natijalar</button></div>`;
+    h+=cpHomeCard()+`<h2>Bot signallari</h2><div class="seg"><button data-sf="open" class="${SF==="open"?"on":""}">Faol (${all.filter(s=>s.status==="open").length})</button><button data-sf="closed" class="${SF==="closed"?"on":""}">Yopilgan</button><button data-sf="res" class="${SF==="res"?"on":""}">🏆 Natijalar</button></div>`;
     if(SF==="res")h+=results();
     else h+=L.length?L.map(sigCard).join(""):`<div class="empty">Hozircha ${SF==="open"?"faol":"yopilgan"} signal yo'q</div>`;
   }else if(TAB==="mkt"){
@@ -457,7 +457,7 @@ function render(){
     r.sort((a,b)=>((a[MS.k]??-1e9)>(b[MS.k]??-1e9)?1:-1)*MS.d);
     h+=vixCard()+mktOverview();
     h+=`<h2>Barcha aksiyalar</h2><div class="seg"><button data-mf="all" class="${MF==="all"?"on":""}">Hammasi</button><button data-mf="halal" class="${MF==="halal"?"on":""}">☪️ Halol</button><button data-mf="penny" class="${MF==="penny"?"on":""}">🪙 ≤ $5</button></div>`+quoteTable(r.slice(0,150));
-  }else if(TAB==="home"){h+=vixCard()+homeTiles()+homeMovers()+newsTab()}
+  }else if(TAB==="home"){h+=vixCard()+cpHomeCard()+homeTiles()+homeMovers()+newsTab()}
   else if(TAB==="com"){m.innerHTML=comTab();bindCom(m);return}
 
   else{const L=(D.halal||[]).filter(x=>x.v===HF);
@@ -988,9 +988,10 @@ function bigN(v){if(v==null)return "—";const a=Math.abs(v);return a>=1e12?(v/1
 function page(title,sub){return detailShell(title,sub||"")}
 const MENU=[["scan","🌅","Skaner","Premarket va kun yetakchilari"],["cal","📅","Kalendar","Hisobotlar va IPO"],["sec","⚠️","SEC ogohlantirish","Offering, reverse split"],["paper","🏆","Musobaqa","Virtual savdo va reyting"],
   ["calc","🧮","Kalkulyator","So'mda lot hisoblash"],["jr","📒","Savdo kundaligi","Xatolaringizni toping"],["learn","🎓","O'quv markazi","Darslar va testlar"],["ref","🎁","Do'st taklif qilish","+7 kun bepul"],
-  ["wl","⭐","Watchlist","Mening ro'yxatlarim"],["kr","🇰🇷","Koreya bozori","KOSPI, KOSDAQ, aksiyalar"],["vix","😨","VIX","Qo'rquv indeksi"],["look","🎨","Ko'rinish","Tema va shrift"]];
+  ["cp","🤖","AI Copilot","Lite / Pro / Max signallar"],["wl","⭐","Watchlist","Mening ro'yxatlarim"],["kr","🇰🇷","Koreya bozori","KOSPI, KOSDAQ, aksiyalar"],["vix","😨","VIX","Qo'rquv indeksi"],["look","🎨","Ko'rinish","Tema va shrift"]];
 // ---- professional ikonlar (emoji o'rniga): gradient fon + oq chiziqli belgi ----
 const ICO={
+ cp:["#3b82f6","#8b5cf6",'<rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h0.5M14.5 13h0.5M9.5 16.5h5"/><circle cx="12" cy="3.5" r="1" fill="#fff"/>'],
  scan:["#ff8a00","#e52e71",'<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/><circle cx="12" cy="12" r="1.2" fill="#fff"/>'],
  cal:["#3a7bfd","#5b2be0",'<rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M8 14h2M12 14h2M16 14h0.5M8 17.5h2M12 17.5h2"/>'],
  paper:["#f7b733","#fc4a1a",'<path d="M8 4h8v5a4 4 0 0 1-8 0V4z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4"/><path d="M12 13v4M8.5 20h7M10 17h4"/>'],
@@ -1005,12 +1006,64 @@ const ICO={
  look:["#606c88","#3f4c6b",'<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 0 0 17z" fill="#fff" fill-opacity=".9"/>']};
 function ico(k,sz){const I=ICO[k];if(!I)return "";const id="ig"+k+(sz||44);sz=sz||44;
   return `<svg class="ico" width="${sz}" height="${sz}" viewBox="0 0 48 48"><defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${I[0]}"/><stop offset="1" stop-color="${I[1]}"/></linearGradient></defs><rect width="48" height="48" rx="14" fill="url(#${id})"/><rect width="48" height="24" rx="14" fill="#fff" fill-opacity=".10"/><g transform="translate(9.6 9.6) scale(1.2)" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${I[2]}</g></svg>`}
-function openTool(k){({scan:openScan,cal:openCal,sec:openSec,paper:openPaper,calc:()=>openCalc(),jr:openJournal,learn:openLearn,ref:openRef,wl:openWatchlist,kr:openKorea,vix:openVix,look:openLook}[k]||(()=>{}))()}
+function openTool(k){({scan:openScan,cal:openCal,sec:openSec,paper:openPaper,calc:()=>openCalc(),jr:openJournal,learn:openLearn,ref:openRef,wl:openWatchlist,kr:openKorea,vix:openVix,look:openLook,cp:openCopilot}[k]||(()=>{}))()}
 function openMenu(){const b=page("☰ Menyu","Barcha bo'limlar");const w=document.createElement("div");
   w.innerHTML=`<div class="mgrid">${MENU.map(m=>`<button class="mtile" data-tool="${m[0]}">${ico(m[0],46)}<b>${m[2]}</b><span class="mut">${m[3]}</span></button>`).join("")}</div>
   <div class="disc">PennyFinance — AQSh aksiyalari bo'yicha signal va tahlil. ⚠️ Daromad kafolati emas.</div>`;b.appendChild(w);
   w.querySelectorAll("[data-tool]").forEach(e=>e.onclick=()=>openTool(e.dataset.tool))}
 function homeTiles(){const K=["scan","cal","paper","calc","sec","jr","learn","ref"];return `<div class="htiles">${K.map(k=>{const m=MENU.find(x=>x[0]===k);return `<button class="htile" data-tool="${k}">${ico(k,42)}<span class="htl">${m[2]}</span></button>`}).join("")}</div>`}
+
+// ===================== 🤖 AI TRADE COPILOT (Lite / Pro / Max) =====================
+let CPSEG="us",CPT=null;const CPR={lite:1,pro:2,max:3};
+async function cpTier(){if(CPT!==null)return CPT;CPT="";try{if(typeof CTIER!=="undefined"&&CTIER==="admin"){CPT="max";return CPT}
+  if(MEID&&D.cp&&D.cp.t&&D.acl){const h=(await sha256hex(D.acl.s+":"+MEID)).slice(0,20);CPT=D.cp.t[h]||""}}catch(e){}return CPT}
+function cpHas(n){return !!CPT&&CPR[CPT]>=CPR[n]}
+function cpMoney(x,m){if(x==null)return "—";return m==="kr"?"₩"+Math.round(x).toLocaleString():"$"+(x>=1?(+x).toFixed(2):(+x).toFixed(4))}
+function cpBuy(){const bot=(typeof C!=="undefined"&&C&&C.bot)||"mening_penny_bot";const u=`https://t.me/${bot}?start=copilot`;if(tg&&tg.openTelegramLink)tg.openTelegramLink(u);else window.open(u)}
+function cpLock(need,txt){return `<div class="card cplock"><div style="font-size:26px">🔒</div><b>${esc(txt)}</b><div class="mut" style="font-size:12px;margin:4px 0 10px">${esc(((D.cp.pr||{})[need]||{}).n||need)} paketida ochiladi</div><button class="cpbtn" data-cpbuy="1">Paketlarni ko'rish</button></div>`}
+function cpCard(s){const m=s.mkt,pc=a=>((a/s.entry-1)*100).toFixed(1);const last=s.last||s.entry;const open=s.status==="open";
+  const st=open?`<span class="cpst cpo">● Ochiq</span>`:`<span class="cpst ${s.pnl>0?"cpw":"cpl"}">${s.pnl>0?"+":""}${(+s.pnl).toFixed(1)}% · ${esc(s.why||"")}</span>`;
+  const bar=Array.from({length:s.of},(_,i)=>`<i class="${i<s.score?"on":""}"></i>`).join("");
+  return `<div class="card cpc"><div class="cph"><div style="flex:1;min-width:0"><b class="notr">${m==="kr"?"🇰🇷":"🇺🇸"} ${esc(s.name)} <span class="mut">${esc(s.t)}</span></b><div class="mut" style="font-size:12px">${esc(s.date)} · ball ${s.score}/${s.of}</div></div>${st}</div>
+  <div class="cpbar">${bar}</div>
+  <div class="cplv"><div><span>Kirish</span><b class="notr">${cpMoney(s.entry,m)}</b></div><div><span>🛑 Stop</span><b class="${cls(-1)} notr">${cpMoney(s.stop,m)}</b><em>${pc(s.stop)}%</em></div><div><span>🎯 T1${s.t1hit?" ✅":""}</span><b class="${cls(1)} notr">${cpMoney(s.t1,m)}</b><em>+${pc(s.t1)}%</em></div><div><span>🎯 T2</span><b class="${cls(1)} notr">${cpMoney(s.t2,m)}</b><em>+${pc(s.t2)}%</em></div></div>
+  ${open?`<div class="mut" style="font-size:12px;margin-top:6px">Hozir ${cpMoney(last,m)} (${((last/s.entry-1)*100).toFixed(1)}%)</div>`:""}
+  ${(s.ck||[]).length?`<details class="cpck"><summary>🧠 Nega signal (${(s.ck||[]).filter(x=>x[1]).length}/${s.ck.length} shart)</summary>${s.ck.map(x=>`<div>${x[1]?"✅":"▫️"} ${esc(x[0])}${x[2]?` <span class="mut">— ${esc(x[2])}</span>`:""}</div>`).join("")}</details>`:""}</div>`}
+async function openCopilot(){await cpTier();const P=D.cp;const b=page("🤖 AI Trade Copilot",CPT?"Paket: "+((P&&P.pr&&P.pr[CPT]&&P.pr[CPT].n)||CPT):"Signal paketlari");const w=document.createElement("div");b.appendChild(w);
+  if(!document.getElementById("cpcss")){const c=document.createElement("style");c.id="cpcss";c.textContent=`.cpc{margin:10px 0}.cph{display:flex;align-items:flex-start;gap:8px}.cpst{font-size:11.5px;font-weight:700;padding:3px 8px;border-radius:8px;white-space:nowrap}.cpo{background:#3b82f622;color:#60a5fa}.cpw{background:#19d18e22;color:#19d18e}.cpl{background:#ea394322;color:#ea3943}
+.cpbar{display:flex;gap:3px;margin:8px 0}.cpbar i{flex:1;height:5px;border-radius:3px;background:#ffffff1a}.cpbar i.on{background:linear-gradient(90deg,#19d18e,#3b82f6)}
+.cplv{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.cplv div{background:#ffffff08;border-radius:10px;padding:7px 6px;text-align:center}.cplv span{display:block;font-size:10.5px;opacity:.7}.cplv b{display:block;font-size:13px}.cplv em{font-style:normal;font-size:10.5px;opacity:.7}
+.cpck{margin-top:8px;font-size:12.5px}.cpck summary{cursor:pointer;font-weight:600}.cpck div{padding:3px 0}
+.cplock{text-align:center;padding:22px 14px;margin:10px 0}.cpbtn{background:linear-gradient(90deg,#3b82f6,#8b5cf6);color:#fff;border:0;border-radius:12px;padding:10px 16px;font-weight:700;cursor:pointer}
+.cppk{display:grid;gap:10px;margin:10px 0}.cppk .card{position:relative}.cppk .cur{outline:2px solid #19d18e}.cppk ul{margin:6px 0 0;padding-left:18px;font-size:12.5px}.cppk .pr{font-size:18px;font-weight:800;margin-top:2px}
+.cpstat{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}.cpstat div{background:#ffffff08;border-radius:10px;padding:8px;text-align:center}.cpstat b{display:block;font-size:16px}.cpstat span{font-size:11px;opacity:.7}`;document.head.appendChild(c)}
+  if(!P){w.innerHTML=`<div class="card" style="text-align:center"><div style="font-size:30px">⏳</div><div>Copilot ma'lumoti hali yuklanmagan.</div></div>`;return}
+  const packs=()=>`<div class="cppk">${["lite","pro","max"].map(k=>{const I=P.pr[k];return `<div class="card ${CPT===k?"cur":""}"><b>${esc(I.n)}</b>${CPT===k?' <span class="cpst cpw">Sizniki</span>':""}<div class="pr notr">${esc(I.krw)} <span class="mut" style="font-size:12px;font-weight:400">/ ${esc(I.uzs)} · oyiga</span></div><ul>${I.f.map(f=>`<li>${esc(f)}</li>`).join("")}</ul></div>`}).join("")}</div>
+    ${CPT?"":(P.sale?`<button class="cpbtn" data-cpbuy="1" style="width:100%">🛒 Botda sotib olish</button>`:`<div class="card mut" style="text-align:center">🕒 Sotuv tez orada ochiladi</div>`)}`;
+  const draw=()=>{let h=`<div class="seg">${[["us","🇺🇸 AQSh"],["kr","🇰🇷 Koreya"],["w","👀 WATCH"],["res","📊 Natija"],["hold","⛔ Data"],["pk","💎 Paketlar"]].map(x=>`<button data-cps="${x[0]}" class="${CPSEG===x[0]?"on":""}">${x[1]}</button>`).join("")}</div>`;
+    const S=P.sig||[];
+    if(CPSEG==="pk")h+=packs();
+    else if(!CPT)h+=`<div class="card" style="margin:10px 0"><b>🤖 AI Trade Copilot</b><div class="mut" style="font-size:13px;margin-top:4px">Har kuni AQSh va Koreya bozorini 6–7 shart bo'yicha tekshiradi: trend, RSI, MACD, hajm, breakout${" "}va (Koreyada) chet elliklar oqimi. Har signalda kirish, stop, T1/T2 va «nega» izohi.</div></div>`+packs();
+    else if(CPSEG==="us"){let L=S.filter(s=>s.mkt==="us"&&s.status==="open");if(CPT==="lite")L=L.slice(-3);
+      h+=L.length?L.slice().reverse().map(cpCard).join(""):`<div class="empty">Hozir ochiq AQSh signali yo'q. Skaner: har kuni 06:30 KST</div>`;
+      if(CPT==="lite"&&S.filter(s=>s.mkt==="us"&&s.status==="open").length>3)h+=cpLock("pro","Qolgan AQSh signallari")}
+    else if(CPSEG==="kr"){if(!cpHas("pro"))h+=cpLock("pro","🇰🇷 Koreya signallari (chet elliklar oqimi filtri)");
+      else{const L=S.filter(s=>s.mkt==="kr"&&s.status==="open");const lk=(P.last||{}).kr;
+        if(lk&&lk.ix!=null)h+=`<div class="card mut" style="font-size:12.5px">🇰🇷 Bozor indeksi: <b>${Math.round(lk.ix)}</b> ${esc(lk.lbl||"")} · ${lk.tested} ta aksiya tekshirildi</div>`;
+        h+=L.length?L.slice().reverse().map(cpCard).join(""):`<div class="empty">Hozir ochiq Koreya signali yo'q. Skaner: 16:10 KST</div>`}}
+    else if(CPSEG==="w"){if(!cpHas("pro"))h+=cpLock("pro","WATCH ro'yxati");else{const W=P.w||[];
+      h+=W.length?`<div class="card">${W.map(x=>`<div class="krr"><div class="krn"><b class="notr">${x.mkt==="kr"?"🇰🇷":"🇺🇸"} ${esc(x.n||x.t)} <span class="mut">${esc(x.t)}</span></b><span class="mut">Yetmayapti: ${esc((x.miss||[]).slice(0,2).join(", "))}</span></div><div class="krv"><b>${x.score}/${x.of}</b><span class="mut notr" style="font-size:12px">${cpMoney(x.p,x.mkt)}</span></div></div>`).join("")}</div>`:`<div class="empty">WATCH ro'yxati bo'sh</div>`}}
+    else if(CPSEG==="res"){const one=(k,nm)=>{const s=(P.st||{})[k]||{};if(!s.n)return `<div class="card"><b>${nm}</b><div class="mut">Hali yopilgan signal yo'q</div></div>`;
+        return `<div class="card"><b>${nm}</b><div class="cpstat"><div><b>${s.n}</b><span>yopilgan</span></div><div><b class="${cls(s.win-50)}">${s.win}%</b><span>foydali</span></div><div><b class="${cls(s.avg)}">${s.avg>0?"+":""}${s.avg}%</b><span>o'rtacha / signal</span></div></div><div class="mut" style="font-size:12px">Eng yaxshi ${s.best>0?"+":""}${s.best}% · eng yomon ${s.worst}% · ochiq ${s.open}</div></div>`};
+      h+=one("us","🇺🇸 AQSh")+(cpHas("pro")?one("kr","🇰🇷 Koreya"):"")+`<div class="mut" style="font-size:12px;margin:6px 2px">Natija — har signal uchun o'rtacha foiz (yig'indi emas). O'tgan natija kelajakni kafolatlamaydi.</div>`;
+      const C2=S.filter(s=>s.status!=="open"&&(cpHas("pro")||s.mkt==="us")).slice(-12).reverse();if(C2.length)h+=`<h2 style="font-size:14px">Oxirgi yopilganlar</h2>`+C2.map(cpCard).join("")}
+    else if(CPSEG==="hold"){if(!cpHas("max"))h+=cpLock("max","Ma'lumot yo'q / filtr sabablari");else{const H=P.hold||[];
+      h+=H.length?`<div class="card">${H.map(x=>`<div style="padding:7px 0;border-bottom:1px solid #ffffff10"><b class="notr">${x.mkt==="kr"?"🇰🇷":"🇺🇸"} ${esc(x.n||x.t)}</b><div class="mut" style="font-size:12px">${esc(x.why)}</div></div>`).join("")}</div>`:`<div class="empty">Hammasi joyida — ma'lumot to'liq</div>`}}
+    h+=`<div class="disc" style="white-space:pre-line">${esc(P.disc||"")}\n⏱ ${esc(P.upd||"")}</div>`;
+    w.innerHTML=h;w.querySelectorAll("[data-cps]").forEach(e=>e.onclick=()=>{CPSEG=e.dataset.cps;draw()});w.querySelectorAll("[data-cpbuy]").forEach(e=>e.onclick=cpBuy)};
+  draw()}
+function cpHomeCard(){if(!D.cp)return "";return `<button class="card krbtn" data-tool="cp" style="display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:10px 0;cursor:pointer">${ico("cp",40)}<div style="flex:1"><b>AI Trade Copilot</b><div class="mut" style="font-size:12px">🇺🇸 AQSh + 🇰🇷 Koreya signallari · Lite / Pro / Max</div></div><span class="mut">›</span></button>`}
+
 // ===================== 🇰🇷 KOREYA BOZORI =====================
 let KRSEG="all";
 function krP(v){return v==null?"—":"₩"+(Math.abs(v)>=1000?Math.round(v).toLocaleString("en-US"):(+v).toFixed(2))}
