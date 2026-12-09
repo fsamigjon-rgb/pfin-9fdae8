@@ -449,7 +449,7 @@ function render(){
     m.innerHTML=h;bind();m.querySelectorAll(".sg[data-sym]").forEach(e=>e.onclick=()=>{$("#q").blur();openDetail(e.dataset.sym)});return}
   if(TAB==="sig"){
     const all=D.signals||[];const L=SF==="open"?all.filter(s=>s.status==="open"):all.filter(s=>s.status!=="open");
-    h+=cpHomeCard()+(!SECD&&(D.sec||{}).hidden?`<div class="card mut" style="font-size:12.5px">🔐 ${D.sec.hidden} ta yangi signal shifrlangan kanal orqali yuklanmoqda…</div>`:"")+`<h2>Bot signallari</h2><div class="seg"><button data-sf="open" class="${SF==="open"?"on":""}">Faol (${all.filter(s=>s.status==="open").length})</button><button data-sf="closed" class="${SF==="closed"?"on":""}">Yopilgan</button><button data-sf="res" class="${SF==="res"?"on":""}">🏆 Natijalar</button></div>`;
+    h+=cpHomeCard()+(!SECD&&(D.secx||{}).hidden?`<div class="card mut" style="font-size:12.5px">🔐 ${D.secx.hidden} ta yangi signal shifrlangan kanal orqali yuklanmoqda…</div>`:"")+`<h2>Bot signallari</h2><div class="seg"><button data-sf="open" class="${SF==="open"?"on":""}">Faol (${all.filter(s=>s.status==="open").length})</button><button data-sf="closed" class="${SF==="closed"?"on":""}">Yopilgan</button><button data-sf="res" class="${SF==="res"?"on":""}">🏆 Natijalar</button></div>`;
     if(SF==="res")h+=results();
     else h+=L.length?L.map(sigCard).join(""):`<div class="empty">Hozircha ${SF==="open"?"faol":"yopilgan"} signal yo'q</div>`;
   }else if(TAB==="mkt"){
