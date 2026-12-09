@@ -1016,7 +1016,7 @@ function homeTiles(){const K=["scan","cal","paper","calc","sec","jr","learn","re
 
 // ===================== 🤖 AI TRADE COPILOT (Lite / Pro / Max) =====================
 let CPSEG="us",CPT=null;const CPR={lite:1,pro:2,max:3};
-async function cpTier(){if(SECD){CPT=SECD.cpt||"";return CPT}if(!SECBUSY&&!SECD)secLoad();CPT=CPT||"";return CPT}
+async function cpTier(){if(typeof CTIER!=="undefined"&&CTIER==="admin"){CPT="max";return CPT}if(SECD){CPT=SECD.cpt||"";return CPT}CPT=CPT||"";return CPT}
 function cpHas(n){return !!CPT&&CPR[CPT]>=CPR[n]}
 function cpMoney(x,m){if(x==null)return "—";return m==="kr"?"₩"+Math.round(x).toLocaleString():"$"+(x>=1?(+x).toFixed(2):(+x).toFixed(4))}
 function cpBuy(){const bot=(typeof C!=="undefined"&&C&&C.bot)||"mening_penny_bot";const u=`https://t.me/${bot}?start=copilot`;if(tg&&tg.openTelegramLink)tg.openTelegramLink(u);else window.open(u)}
@@ -1040,9 +1040,10 @@ async function openCopilot(){await cpTier();const P=D.cp;const b=page("🤖 AI T
   if(!P){w.innerHTML=`<div class="card" style="text-align:center"><div style="font-size:30px">⏳</div><div>Copilot ma'lumoti hali yuklanmagan.</div></div>`;return}
   const packs=()=>`<div class="cppk">${["lite","pro","max"].map(k=>{const I=P.pr[k];return `<div class="card ${CPT===k?"cur":""}"><b>${esc(I.n)}</b>${CPT===k?' <span class="cpst cpw">Sizniki</span>':""}<div class="pr notr">${esc(I.krw)} <span class="mut" style="font-size:12px;font-weight:400">/ ${esc(I.uzs)} · oyiga</span></div><ul>${I.f.map(f=>`<li>${esc(f)}</li>`).join("")}</ul></div>`}).join("")}</div>
     ${CPT?"":(P.sale?`<button class="cpbtn" data-cpbuy="1" style="width:100%">🛒 Botda sotib olish</button>`:`<div class="card mut" style="text-align:center">🕒 Sotuv tez orada ochiladi</div>`)}`;
-  const draw=()=>{const X=D.cpx||{};let h=(!SECD?`<div class="card mut" style="font-size:12.5px">🔐 Signallar shifrlangan kanal orqali yuklanmoqda…</div>`:"")+`<div class="seg">${[["us","🇺🇸 AQSh"],["kr","🇰🇷 Koreya"],["w","👀 WATCH"],["res","📊 Natija"],["hold","⛔ Data"],["pk","💎 Paketlar"]].map(x=>`<button data-cps="${x[0]}" class="${CPSEG===x[0]?"on":""}">${x[1]}</button>`).join("")}</div>`;
+  const draw=()=>{const X=D.cpx||{};let h=(!SECD?(SECBUSY?`<div class="card mut" style="font-size:12.5px">🔐 Yangi signallar shifrlangan kanal orqali yuklanmoqda… (10–30 soniya)</div>`:`<div class="card" style="font-size:12.5px">⚠️ Yangi signallar yuklanmadi${SECERR?": "+esc(SECERR):""}. Bot ishlab turganini tekshiring.<br><button class="cpbtn" data-cpre="1" style="margin-top:8px">🔄 Qayta urinish</button></div>`):"")+`<div class="seg">${[["us","🇺🇸 AQSh"],["kr","🇰🇷 Koreya"],["w","👀 WATCH"],["res","📊 Natija"],["hold","⛔ Data"],["pk","💎 Paketlar"]].map(x=>`<button data-cps="${x[0]}" class="${CPSEG===x[0]?"on":""}">${x[1]}</button>`).join("")}</div>`;
     const S=(X.sig||[]).concat((P.sig||[]).filter(c=>!(X.sig||[]).some(o=>o.t===c.t&&o.date===c.date)));
     if(CPSEG==="pk")h+=packs();
+    else if(!CPT&&!SECD){const C3=S.filter(s=>s.status!=="open").slice(-10).reverse();h+=`<h2 style="font-size:14px">📜 Oxirgi yopilgan signallar</h2>`+(C3.length?C3.map(cpCard).join(""):`<div class="empty">Hali yopilgan signal yo'q</div>`)}
     else if(!CPT)h+=`<div class="card" style="margin:10px 0"><b>🤖 AI Trade Copilot</b><div class="mut" style="font-size:13px;margin-top:4px">Har kuni AQSh va Koreya bozorini 6–7 shart bo'yicha tekshiradi: trend, RSI, MACD, hajm, breakout${" "}va (Koreyada) chet elliklar oqimi. Har signalda kirish, stop, T1/T2 va «nega» izohi.</div></div>`+packs();
     else if(CPSEG==="us"){let L=S.filter(s=>s.mkt==="us"&&s.status==="open");if(CPT==="lite")L=L.slice(-3);
       h+=L.length?L.slice().reverse().map(cpCard).join(""):`<div class="empty">Hozir ochiq AQSh signali yo'q. Skaner: har kuni 06:30 KST</div>`;
@@ -1060,8 +1061,9 @@ async function openCopilot(){await cpTier();const P=D.cp;const b=page("🤖 AI T
     else if(CPSEG==="hold"){if(!cpHas("max"))h+=cpLock("max","Ma'lumot yo'q / filtr sabablari");else{const H=X.hold||[];
       h+=H.length?`<div class="card">${H.map(x=>`<div style="padding:7px 0;border-bottom:1px solid #ffffff10"><b class="notr">${x.mkt==="kr"?"🇰🇷":"🇺🇸"} ${esc(x.n||x.t)}</b><div class="mut" style="font-size:12px">${esc(x.why)}</div></div>`).join("")}</div>`:`<div class="empty">Hammasi joyida — ma'lumot to'liq</div>`}}
     h+=`<div class="disc" style="white-space:pre-line">${esc(P.disc||"")}\n⏱ ${esc(P.upd||"")}</div>`;
-    w.innerHTML=h;w.querySelectorAll("[data-cps]").forEach(e=>e.onclick=()=>{CPSEG=e.dataset.cps;draw()});w.querySelectorAll("[data-cpbuy]").forEach(e=>e.onclick=cpBuy)};
-  draw();if(!SECD)secLoad().then(x=>{if(x&&document.body.contains(w))draw()})}
+    w.innerHTML=h;w.querySelectorAll("[data-cps]").forEach(e=>e.onclick=()=>{CPSEG=e.dataset.cps;draw()});w.querySelectorAll("[data-cpbuy]").forEach(e=>e.onclick=cpBuy);
+    w.querySelectorAll("[data-cpre]").forEach(e=>e.onclick=()=>{SECT=0;const p=secLoad();draw();p.then(async()=>{await cpTier();draw()})})};
+  draw();if(!SECD){const p=secLoad();draw();p.then(async()=>{await cpTier();if(document.body.contains(w))draw()})}}
 function cpHomeCard(){if(!D.cp)return "";return `<button class="card krbtn" data-tool="cp" style="display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:10px 0;cursor:pointer">${ico("cp",40)}<div style="flex:1"><b>AI Trade Copilot</b><div class="mut" style="font-size:12px">🇺🇸 AQSh + 🇰🇷 Koreya signallari · Lite / Pro / Max</div></div><span class="mut">›</span></button>`}
 
 // ===================== 🇰🇷 KOREYA BOZORI =====================
@@ -1430,7 +1432,7 @@ async function seal(a){const as=JSON.stringify(a);const h=await sha256hex(as);co
   for(let i=0;i<sec.length;i+=190)k.push(b64(await crypto.subtle.encrypt({name:"RSA-OAEP"},key,sec.slice(i,i+190))));return JSON.stringify({v:1,a:as,k})}
 
 // ===================== 🔐 HIMOYALANGAN KANAL (bir martalik kalit, HMAC-SHA256 CTR+MAC) =====================
-let SECD=null,SECT=0,SECBUSY=null;
+let SECD=null,SECT=0,SECBUSY=null,SECERR="";
 async function sealK(a,K){const as=JSON.stringify(a);const h=await sha256hex(as);const sec=new TextEncoder().encode(JSON.stringify({i:(tg&&tg.initData)||"",h,K:b64(K)}));
   const key=await crypto.subtle.importKey("jwk",JSON.parse(CPUB_S),{name:"RSA-OAEP",hash:"SHA-256"},false,["encrypt"]);const k=[];
   for(let i=0;i<sec.length;i+=190)k.push(b64(await crypto.subtle.encrypt({name:"RSA-OAEP"},key,sec.slice(i,i+190))));return JSON.stringify({v:1,a:as,k})}
@@ -1442,14 +1444,14 @@ async function secOpen(e,K){const b=Uint8Array.from(atob(e),c=>c.charCodeAt(0));
   const nb=Math.ceil(ct.length/32),E=te.encode("enc");const ks=[];
   for(let i=0;i<nb;i+=256){const ch=[];for(let j=i;j<Math.min(nb,i+256);j++)ch.push(crypto.subtle.sign("HMAC",hk,u8cat(E,n,new Uint8Array([j>>>24&255,j>>>16&255,j>>>8&255,j&255]))));ks.push(...(await Promise.all(ch)).map(x=>new Uint8Array(x)))}
   const pt=new Uint8Array(ct.length);for(let i=0;i<ct.length;i++)pt[i]=ct[i]^ks[i>>5][i&31];return pt}
-function secApply(){if(!SECD||!D)return;if(SECD.sig)D.signals=SECD.sig;D.cpx=SECD.cp||null}
+function secApply(){if(!SECD||!D)return;if(SECD.sig){const N=SECD.sig;D.signals=N.concat((D.signals||[]).filter(p=>!N.some(n=>n.t===p.t&&n.entry_date===p.entry_date)))}D.cpx=SECD.cp||null}
 function secLoad(){if(SECBUSY)return SECBUSY;if(!MEID||!(tg&&tg.initData)||typeof CPUB_S==="undefined"||String(CPUB_S).startsWith("__")||CTOPIC.startsWith("__"))return Promise.resolve(null);
   SECBUSY=(async()=>{try{const K=crypto.getRandomValues(new Uint8Array(32));
     const j=await relayFetch("SEC","",{sec:await sealK({k:"sec",ts:Date.now()},K)});
-    if(!j||!j.e)return null;let pt=await secOpen(j.e,K);
+    if(!j||!j.e){SECERR=RELERR||"bot javob bermadi";return null}let pt=await secOpen(j.e,K);
     const txt=j.z?await new Response(new Blob([pt]).stream().pipeThrough(new DecompressionStream("deflate"))).text():new TextDecoder().decode(pt);
-    const x=JSON.parse(txt);if(!x.ok)return null;SECD=x;SECT=Date.now();CPT=x.cpt||"";secApply();window._LSIG=null;
-    if(TAB==="sig"||TAB==="home")render();return x}catch(e){console.log("sec",e);return null}finally{SECBUSY=null}})();return SECBUSY}
+    const x=JSON.parse(txt);if(!x.ok){SECERR="obuna topilmadi";return null}SECERR="";SECD=x;SECT=Date.now();CPT=x.cpt||"";secApply();window._LSIG=null;
+    if(TAB==="sig"||TAB==="home")render();return x}catch(e){SECERR="shifr xatosi: "+String(e).slice(0,40);return null}finally{SECBUSY=null}})();return SECBUSY}
 function noMe(){let sh=$("#sheet");if(!sh){sh=document.createElement("div");sh.id="sheet";document.body.appendChild(sh)}
   sh.innerHTML=`<div class="shbg"></div><div class="sh" style="padding:18px 18px calc(18px + env(safe-area-inset-bottom))"><div style="font-size:18px;font-weight:800;margin-bottom:8px">👤 Profilingizni ochish</div>
   <div style="font-size:15px;line-height:1.5">Telegram pastki klaviatura tugmasidan ochilgan ilovaga ismingizni bermaydi. Profil, g'oya joylash va izohlar uchun ilovani shunday oching:<br><br>
