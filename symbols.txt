@@ -42,7 +42,7 @@ BG|Bunge Global Sa
 BH|Biglari Holdings Inc-B
 BJ|Bj'S Wholesale Club Holdings
 BL|Blackline Inc
-BN|Brookfield Corp
+BN|Brookfield Corp Ltd-Cl A
 BP|Bp Plc-Spons Adr
 BQ|Boqii Holding Ltd - Class A
 BR|Broadridge Financial Solutio
@@ -173,7 +173,7 @@ NA|Nano Labs Ltd-Cl A
 NB|Niocorp Developments Ltd
 NC|Nacco Industries-Cl A
 NE|Noble Corp Plc
-NG|Novagold Resources Inc
+NG|Novagold Corp
 NI|Nisource Inc
 NL|Nli Holdings Inc
 NN|Nextnav Inc
@@ -334,7 +334,6 @@ AEM|Agnico Eagle Mines Ltd
 AEO|American Eagle Outfitters
 AEP|American Electric Power
 AER|Aercap Holdings Nv
-AES|Aes Corp
 AFB|Allianceberstein Ntl Muni
 AFG|American Financial Group Inc
 AFK|Vaneck Africa Index Etf
@@ -351,7 +350,6 @@ AGZ|Ishares Agency Bond Etf
 AHD|Graniteshares Autos Hood Etf
 AHG|Akso Health Group
 AHR|American Healthcare Reit Inc
-AHT|Ashford Hospitality Trust
 AIA|Ishares Asia 50 Etf
 AIB|Aib Data Centers Inc
 AIG|American International Group
@@ -433,7 +431,7 @@ ASA|Asa Gold And Precious Metals
 ASB|Associated Banc-Corp
 ASC|Ardmore Shipping Corp
 ASD|Defiance Autism Impact Etf
-ASG|Liberty All-Star Growth Fd
+ASG|Liberty All-Star Growth Fund
 ASH|Ashland Inc
 ASM|Avino Silver & Gold Mines
 ASO|Academy Sports & Outdoors In
@@ -568,7 +566,6 @@ BNL|Broadstone Net Lease Inc
 BNO|United States Brent Oil Fund
 BNR|Burning Rock Biotech Ltd-Adr
 BNS|Bank Of Nova Scotia
-BNT|Brookfield Wealth Solutions
 BNY|Bank Of New York Mellon Corp
 BOC|Boston Omaha Corp-Cl A
 BOE|Blackrock Enh Glbl Dvd Tr
@@ -1134,6 +1131,7 @@ FHI|Federated Hermes Inc
 FHN|First Horizon Corp
 FID|First Trust S&P Internationa
 FIG|Figma Inc-Cl A
+FII|Rex Fang & Inn Grow & In Etf
 FIP|Ftai Infrastructure Inc
 FIS|Fidelity National Info Serv
 FIW|First Trust Water Etf
@@ -1359,6 +1357,7 @@ HDL|Super Hi International Holdi
 HDV|Ishares Core High Dividend E
 HEI|Heico Corp
 HEQ|John Hancock Divers Inc Fund
+HFA|Naa Allocation Etf
 HGV|Hilton Grand Vacations Inc
 HHH|Howard Hughes Holdings Inc
 HHS|Harte-Hanks Inc
@@ -1427,7 +1426,6 @@ HYP|Golden Eagle Dyc H Grow Etf
 HYS|Pmc 0-5Y Hg Yd Crp Bd Etf-Ui
 HYT|Blackrock Corp Hi Yld
 HZN|Bright Horizon Energy Corp
-HZO|Marinemax Inc
 IAF|Abrdn Australia Equity Fund
 IAG|Iamgold Corp
 IAI|Ishares U.S. Broker-Dealers
@@ -1503,7 +1501,7 @@ ING|Ing Groep N.V.-Sponsored Adr
 INK|Ab Equity Premium Income Etf
 INN|Summit Hotel Properties Inc
 INO|Inovio Pharmaceuticals Inc
-INR|Infinity Natural Resour-Cl A
+INR|Infinity Natural Resources-A
 INT|Corgi Intc 2X Daily Etf
 INV|Innventure Inc
 ION|Proshares S&P Gl Core Bat Mt
@@ -1584,7 +1582,7 @@ JEF|Jefferies Financial Group In
 JEM|707 Cayman Holdings Ltd
 JFR|Nuveen Floating Rate Income
 JFU|9F Inc - Adr
-JGH|Nuveen Global High Income
+JGH|Nuveen Globl Credit Incm Fnd
 JHI|John Hancock Investors Tr
 JHS|John Hancock Income Sec Tr
 JHX|James Hardie Ind Plc
@@ -1878,7 +1876,7 @@ MYX|Maywood Acquisition C2-Cl-A
 MYY|Proshares Short Midcap 400
 MZZ|Proshares Ultshrt Midcap400
 NAC|Nuveen Ca Qlty Muni Inc
-NAD|Nuveen Quality Municipal Inc
+NAD|Nuveen Municipal Income Fund
 NAK|Northern Dynasty Minerals
 NAN|Nuveen Ny Qlty Muni Inc
 NAT|Nordic American Tankers Ltd
@@ -1894,7 +1892,7 @@ NCO|Southern Cross Acquisition I
 NCT|Intercont Cayman Ltd Class A
 NCV|Virtus Convertible & Income
 NCZ|Virtus Convertible & Income
-NEA|Nuveen Amt-Fr Qlty Muni Inc
+NEA|Nuveen Amt-Free Munic Inc Fd
 NEE|Nextera Energy Inc
 NEM|Newmont Corp
 NEO|Neogenomics Inc
@@ -1923,7 +1921,7 @@ NLR|Vaneck Urani & Nuclr Etf-Usd
 NLY|Annaly Capital Management In
 NMB|Simplify National Muni Bnd
 NMG|Nouveau Monde Graphite Inc
-NMI|Nuveen Municipal Income
+NMI|Nuven Mncpl High Incm Fd Inc
 NML|Neuberger Energy Infrastruct
 NMP|Nmp Acquisition Corp - A
 NMR|Nomura Holdings Inc-Spon Adr
@@ -1954,6 +1952,7 @@ NSC|Norfolk Southern Corp
 NSI|Nat Sec Emerg Mark Index Etf
 NSP|Insperity Inc
 NTB|Bank Of N.T. Butterfield&Son
+NTH|Nth Cycle Holdings Inc
 NTR|Nutrien Ltd
 NUE|Nucor Corp
 NUR|Nuran Wireless Inc
@@ -2021,7 +2020,6 @@ OLN|Olin Corp
 OLP|One Liberty Properties Inc
 OMC|Omnicom Group
 OMF|Onemain Holdings Inc
-OMH|Ohmyhome Ltd-A
 ONB|Old National Bancorp
 ONC|Beone Medicines Ltd-Adr
 ONG|Leverage Shares 2X On
@@ -2078,6 +2076,7 @@ PBL|Pgim Portfolio Ballast Etf
 PBM|Psyence Biomedical Ltd
 PBP|Invesco S&P 500 Buywrite Etf
 PBR|Petroleo Brasileiro-Spon Adr
+PBT|Pbt Land And Minerals-Cl A
 PBW|Invesco Wilderhill Clean Ene
 PCB|Pcb Bancorp
 PCF|High Income Securities Fund
@@ -2445,7 +2444,6 @@ SKM|Sk Telecom Co Ltd-Spon Adr
 SKT|Tanger Inc
 SKY|Champion Homes Inc
 SLB|Slb Ltd
-SLE|Super League Enterprise Inc
 SLF|Sun Life Financial Inc
 SLG|Sl Green Realty Corp
 SLI|Standard Lithium Ltd
@@ -2498,7 +2496,6 @@ SSM|Sono Group Nv
 SSO|Proshares Ultra S&P500
 SSP|Ew Scripps Co/The-A
 SSS|Cbr Hrt S&P500 And Sln 75/25
-SST|System1 Inc
 STC|Stewart Information Services
 STE|Steris Plc
 STG|Sunlands Technology- Sp Adr
@@ -2566,7 +2563,6 @@ TFI|Ss Spdr N Ice Muni Bond Etf
 TFX|Teleflex Inc
 TGB|Trekor Metals Ltd
 TGE|Generation Essentials Grou-A
-TGL|Treasure Global Inc
 TGS|Transportador Gas-Adr Sp B
 TGT|Target Corp
 THC|Tenet Healthcare Corp
@@ -2670,7 +2666,6 @@ UCB|United Community Banks/Ga
 UCC|Proshares Ultra Consumer Dis
 UCL|Ucloudlink Group Inc
 UCO|Proshares Ultra Bloomberg Cr
-UDI|Uscf Dividend Income
 UDN|Invesco Db Us Dollar Index B
 UDR|Udr Inc
 UEC|Uranium Energy Corp
@@ -2730,7 +2725,6 @@ UYM|Proshares Ultra Materials
 UZX|Linkage Global Inc
 VAC|Marriott Vacations World
 VAI|Valor Energy Incorporated
-VAL|Valaris Ltd
 VAW|Vanguard Materials Etf
 VBF|Invesco Bond Fund
 VBK|Van Morst Sml-Cap Gro-Usd In
@@ -2933,6 +2927,7 @@ XPH|Ss Spdr S&P Pharma Etf
 XPL|Solitario Resources Corp
 XPO|Xpo Inc
 XPP|Proshares Ultra Ftse China50
+XPU|Kick Cpu Index Etf
 XRN|Chiron Real Estate Inc
 XRP|Bitwise Xrp Etf
 XRT|Ss Spdr S&P Retail Etf
@@ -3086,6 +3081,7 @@ ACBD|Annabidiol Corp
 ACBE|Pacer Mtrs Enhn Cr Inc A Etf
 ACBH|Pacer Metaurus High Inc Etf
 ACBM|Acro Biomedical Co Ltd
+ACBT|American Commercial Bancshar
 ACCH|Accendra Health Inc
 ACCL|Acco Group Holdings Ltd- A
 ACCO|Acco Brands Corp
@@ -3223,6 +3219,7 @@ ADYX|Adynxx Inc
 AEAE|Altenergy Acquisition Corp-A
 AEAQ|Activate Energy Acquisitio-A
 AEBI|Aebi Schmidt Holding Ag
+AECO|Wedbush Analog Economy Etf
 AECX|Acadia Energy Corp
 AEFI|American Ecofuels Inc
 AEGY|Alternative Energy Partners
@@ -3269,7 +3266,6 @@ AFGR|First Trust Active Factor La
 AFIB|Acutus Medical Inc
 AFIF|Anfield Universal Fixed Inco
 AFIX|Allspring Brd Mrkt Core Bnd
-AFJK|Aimei Health Technology Co
 AFLG|First Trust Active Factor La
 AFLR|Algnd Pathwy Florshng Etf-Ui
 AFMC|First Trust Active Factor Mi
@@ -3301,6 +3297,7 @@ AGGM|Ishares 1-10 Year U.S. Aggre
 AGGS|Harbor Disciplined Bond Etf
 AGGY|Wisdomtree Yield Enhanced Us
 AGIG|Abundia Global Impact Group
+AGII|Rex Ai Growth & Income Etf
 AGIN|American Graphite Technologi
 AGIO|Agios Pharmaceuticals Inc
 AGIQ|Sofi Agentic Ai Etf
@@ -3325,10 +3322,10 @@ AGSS|Ameriguard Security Services
 AGTK|Agritek Holdings Inc
 AGTT|Angstrom Technologies Inc
 AGTX|Agentix Corp
+AGXI|Ace Green Holdings Inc
 AGYP|Allied Energy Corp
 AGYS|Agilysys Inc
 AGZD|Wisdomtree Trust Wisdomtree
-AHAG|Alpha Technologies Group Inc
 AHBM|Amplify Top 10 Asia Memory
 AHCD|Archivalcd Inc
 AHCO|Adapthealth Corp
@@ -3341,6 +3338,7 @@ AHLT|American Beacon Ahl Trend
 AHMA|Ambitions Enterprise Manag-A
 AHRO|Authentic Holdings Inc
 AHRT|Ah Realty Trust Inc
+AHTR|Ashford Hospitality Trust
 AHYB|American Century Select Hy
 AHYM|Allspring H/Y Muni Bnd  Etf
 AIAD|Aiadvertising Inc
@@ -3889,7 +3887,6 @@ ATCV|Atc Venture Group Inc
 ATCX|Atlas Critical Minerals Corp
 ATDS|Data443 Risk Mitigation Inc
 ATEC|Alphatec Holdings Inc
-ATEK|Athena Technology Acquisit-A
 ATEN|A10 Networks Inc
 ATER|Aterian Inc
 ATEX|Anterix Inc
@@ -5033,7 +5030,6 @@ CCFE|Conco Cap Focused Equity Etf
 CCFN|Muncy Columbia Financial Cor
 CCGM|China Cgame Inc
 CCGY|China Clean Energy Inc
-CCHH|Cch Holdings Ltd-A
 CCHI|Cambridge Capital Holdings I
 CCHP|Global X China Sc Etf Us
 CCHZ|Career College Holding Co In
@@ -5159,6 +5155,7 @@ CGHY|Cap Group High Yield Bond
 CGIB|Cap Group Intl Bond Hdg
 CGIC|Cap Group Intl Core Eq
 CGIE|Cap Group Intl Equity
+CGII|Rex Crypto Growth & Inc Etf
 CGIP|Celadon Group Inc
 CGLD|Buscar Co
 CGLO|Coro Global Inc
@@ -5497,7 +5494,7 @@ COPJ|Sprott Jr Copper Miners Etf
 COPL|Copley Acquisition Corp-A
 COPP|Sprott Copper Miners Etf
 COPR|Idaho Copper Corp
-COPX|Global X Copper Miners Etf
+COPX|Gbl X Coper Minrs Idx Etf-Ci
 COPY|Tweedy Browne Insdr+Valu Etf
 CORB|Ab Core Bond Etf
 CORC|Cornwall Resources Inc
@@ -5531,13 +5528,13 @@ CPBI|Central Plains Bancshares In
 CPER|United States Copper Index
 CPHC|Canterbury Park Holding Corp
 CPHI|China Pharma Holdings Inc
-CPHY|F/M Cmpndr Hgh Yield Bnd Etf
 CPII|American Beacon Ionic Inflat
 CPIX|Cumberland Pharmaceuticals
 CPKF|Chesapeake Finl Shs Inc
 CPLB|Nylim Mackay Core Plus Bond
 CPLS|Ab Core Plus Bond Etf
 CPMD|Cannapharmarx Inc
+CPMN|Wisdomtree Eff Cpr Pls Cm Fd
 CPMV|Mosaic Immunoengineering Inc
 CPNG|Coupang Inc
 CPNJ|Calamos Nsdq100 Alt Etf
@@ -5545,6 +5542,7 @@ CPNM|Cl Nd 100 St At Pr Etf - Mar
 CPNQ|Cal Nasdaq 100 St Alt Pr
 CPNS|Calamos Nsdq 100 Alt Sept
 CPOP|Pop Culture Group Co Ltd-A
+CPQI|Counterpoint Qua Int Eqt Etf
 CPQL|Counterpoint Qunt Lrg Eq Etf
 CPQQ|China Power Equipment Inc
 CPRA|Clms Rsl 2000 S A P Etf -Apr
@@ -5621,7 +5619,6 @@ CRMG|Leverage Shares 2X Crm
 CRMK|Cermetek Microelectrnics Inc
 CRML|Critical Metals Corp
 CRMN|Skyline Builders Group Hol-A
-CRMT|America'S Car-Mart Inc
 CRMX|Tradr 2X Long Crml Daily Etf
 CRMZ|Creditriskmonitor.Com Inc
 CRNC|Cerence Inc
@@ -5921,6 +5918,7 @@ DDIV|First Trust Dorsey Wright Mo
 DDLS|Wisdmtre Dy Int Smlcap Ef-Us
 DDNQ|Invtr Grt100 Dd Bfr Etf Qrtr
 DDOG|Datadog Inc - Class A
+DDRX|Themes Memory Etf
 DDSQ|Inovtor Eqty Dd Bfr Etf Qrtr
 DDTA|Invtr Eqt Dd 10 Bfr Etf Aprl
 DDTD|Innovat Eq Dd 10 Buf Etf-Dec
@@ -6204,7 +6202,6 @@ DSCO|Doubleline Sec Credit Etf
 DSCR|Discovery Minerals Ltd
 DSEP|Ft Vest U.S. Equity Deep Buf
 DSGN|Design Therapeutics Inc
-DSGR|Distribution Solutions Group
 DSGT|Dsg Global Inc
 DSGX|Descartes Systems Grp/The
 DSMC|Distillate S/M Cash Flow Etf
@@ -6231,7 +6228,7 @@ DTSL|Delivery Technology Solution
 DTSQ|Dt Cloud Star Acquisition Co
 DTSS|Datasea Inc
 DTST|Data Storage Corp
-DUBS|Aptus Lrg Cap Enh Yld Etf
+DUBS|Apt Enh Larg Cap Etf-Usd Inc
 DUHP|Dimensional Us High Relative
 DUKH|Ocean Park High Income Etf
 DUKQ|Ocean Park Domestic Etf
@@ -6432,7 +6429,7 @@ EGTK|Energtek Inc
 EGUS|Ishares Esg Aware Msci Us Gr
 EGYF|Energy Finders Inc
 EHCC|Global X Ethereum Cc Etf
-EHGO|Eshallgo Inc
+EHGO|Eshallgo International Inc
 EHLD|Euro-Holdings Ltd
 EHLS|Even Herd Long Short Etf
 EHOS|Ehouse Global Inc
@@ -6478,6 +6475,7 @@ ELPC|Cia Paranaense De Ener-Adr
 ELPW|Elong Power Holding-A
 ELRA|Elray Resources Inc
 ELRE|Yinfu Gold Corp
+ELRY|Elroy Air Inc
 ELST|Electronic Systems Technolog
 ELTK|Eltek Ltd
 ELTP|Elite Pharmaceuticals Inc
@@ -6828,6 +6826,7 @@ EYEG|Ab Corporate Bond Etf
 EYES|Corgi Data & Surveilance Etf
 EYLD|Cambria Emerg Shrhldr Yield
 EYPT|Eyepoint Inc
+EZAI|Alphadroid Nxtgn Def Mom Etf
 EZBC|Franklin Bitcoin Etf
 EZEN|Ezenia! Inc
 EZES|Easy Environmental Solutions
@@ -6839,6 +6838,7 @@ EZPW|Ezcorp Inc-Cl A
 EZPZ|Franklin Crypto Index Etf
 EZRG|Ezraider Co
 EZRO|Alphadrd Dfncve Sctr Rtn Etf
+EZSX|Alphadroid Swt 16 S&D Ar Etf
 EZTD|Eztd Inc
 FAAA|Fidelity Aaa Clo Etf
 FAAR|First Trust Alt Abs Ret Etf
@@ -6898,6 +6898,7 @@ FCCO|First Community Corp
 FCDH|Forcendra Holding Ltd
 FCEF|First Trust Exchange-Traded
 FCEL|Fuelcell Energy Inc
+FCEX|Tradr 2X Long Fcel Daily Etf
 FCFS|Firstcash Holdings Inc
 FCFY|Ft Sp500 Div Free Cshflw Etf
 FCGD|First Colombia Gold Corp
@@ -6957,6 +6958,7 @@ FDTS|First Trust Developed Market
 FDTX|Fidelity Disrupt Tech Etf
 FDUS|Fidus Investment Corp
 FDVA|Freedom Financial Holdings I
+FDVS|Foodverse Holding Ltd
 FDVV|Fidelity High Dividend Etf
 FDXF|Fedex Freight Holding Co
 FEAC|Fidelity Enh Us All Cap Eq
@@ -7090,7 +7092,6 @@ FISV|Fiserv Inc
 FITB|Fifth Third Bancorp
 FITE|Ss Spdr S&P Kensho Fs Etf
 FITX|Creative Edge Nutrition Inc
-FITY|Fifty 1 Labs Inc
 FITZ|Fitz-Gera Must Have Port Etf
 FIVA|Fidelity Intl Val Fact Etf
 FIVE|Five Below
@@ -7158,7 +7159,7 @@ FLOC|Flowco Holdings Inc-Cl A
 FLOD|Flowery Gold Mines Co/Nev
 FLOT|Ishares Floating Rate Bond E
 FLOW|Global X Us Cf Kings 100 Etf
-FLQL|Franklin Core U.S. Enhanced
+FLQL|Franklin Core Us Enha Eq-Cad
 FLQM|Franklin U.S. Mid Cap Multif
 FLQS|Franklin U.S. Small Cap Mult
 FLRE|Flameret Inc
@@ -7662,6 +7663,7 @@ GHYG|Ishares Us&Intl High Yield C
 GIAX|Nicholas Glbl Eq Inc Etf
 GIBO|Gibo Holdings Ltd-Cl A
 GIBX|Gib Capital Group Inc
+GICP|Guggenheim Core Pls Bnd Etf
 GIEQ|Gs Data Ehcd Intl Eq Etf
 GIFT|Giftify Inc
 GIFX|Gifa Inc
@@ -7939,6 +7941,7 @@ GSCZ|Goldman Sachs Secure Inc Etf
 GSDC|Goldsands Development Co
 GSDT|Gsdt Fintech Group Inc
 GSEE|Goldman Sachs Marketbeta Eme
+GSEF|Guidestone Us Eq Ind Etf
 GSEP|Ft Vest Us Equity Moderate B
 GSEU|Goldman Activebta Eur Eq Etf
 GSEW|Goldman Sachs Eql Wght Large
@@ -8457,6 +8460,7 @@ HYSD|Columbia Shrt Dur Hi Yld Etf
 HYSR|Sunhydrogen Inc
 HYTI|Ft Vst High Yld & Tar In Etf
 HYTR|Counterpoint Hi Yld Etf
+HYUG|Leverage Shares Hyu Gro Etf
 HYUP|Xtrs Hi Beta Hi Yield Etf
 HYWI|Hollywood Intermediate Inc
 HYWS|Hollywood Studios Internatio
@@ -8525,7 +8529,6 @@ IBIT|Ishares Bitcoin Trust Etf
 IBKR|Interactive Brokers Gro-Cl A
 IBLC|Ishares Blockchain & Tech
 IBLY|Ft Ve Eq Ta Inplu 0-3 Mt Etf
-IBMO|Ishares Ibonds Dec 2026 Term
 IBMP|Ishares Ibonds Dec 2027 Term
 IBMQ|Ishares Ibonds Dec 2028 Muni
 IBMR|Ishares Ibonds Dec 2029 M Bd
@@ -8617,7 +8620,7 @@ IDOG|Alps International Sector Di
 IDRV|Ishares Self-Driving Ev&Tech
 IDSE|Corgi Intl Dev Eq 15%-Sep
 IDTA|Identa Corp
-IDUB|Aptus Intl Enhan Yld Etf
+IDUB|Apts Enha Intern Etf-Usd Inc
 IDVO|Amplify Cwp Intl Enh Dvd Inc
 IDVY|Fstr Intl Rsng Div Ach Etf
 IDVZ|Polen International Dividend
@@ -8804,6 +8807,7 @@ INMB|Inmune Bio Inc
 INMD|Inmode Ltd
 INMU|Ishares Intermediate Muni In
 INND|Innerscope Hearing Technolog
+INNI|Innovaro Inc
 INNV|Innovage Holding Corp
 INNX|Infinite Networks Corp
 INOD|Innodata Inc
@@ -8893,7 +8897,6 @@ IPUB|Indiepub Entertainment Inc
 IPVV|Interprivate Investment-Cl A
 IPWG|International Power Group Lt
 IPWR|Ideal Power Inc
-IPXG|Inflection Point Acquisition
 IQDF|Nt Intl Qual Div Etf
 IQDG|Wisdomtree Intl Qlty Dvd Grw
 IQDY|Nt Intl Qual Div Dyn Etf
@@ -9019,7 +9022,6 @@ IVEA|Dan Ives Wedbush Ai Auto Inc
 IVEP|Dan Ives Wdbsh Ai Pwr & Infr
 IVES|Dan Wedbush Ai Rev Etf
 IVFH|Innovative Food Holdings Inc
-IVHI|Invech Holdings Inc
 IVLU|Ishares Msci International V
 IVOG|Vanguard S&P Mid-Cap 400 Gro
 IVOL|Quadratic Int Rte Vol Infl H
@@ -9089,7 +9091,6 @@ JATT|Jatt Ii Acquisition Corp
 JAVA|Jpmorgan Active Value Etf
 JAZZ|Jazz Pharmaceuticals Plc
 JBBB|Janus Henderson B-Bbb Clo Et
-JBDI|Jbdi Holdings Ltd-A
 JBGS|Jbg Smith Properties
 JBHT|Hunt (Jb) Transprt Svcs Inc
 JBIO|Jade Biosciences Inc
@@ -9158,6 +9159,7 @@ JHMU|Jh Dynamic Muni Bond Etf
 JHPI|John Hancock Preferred Incom
 JHSC|John Hancock Multi Small Cap
 JIDE|Jpm Intrnl Dymc Etf
+JIDG|John Hancock Int Dyn Gs Etf
 JIII|Jns Hndrsn Incm Etf
 JILL|J. Jill Inc
 JINT|Janus Hendersn Intnl C A Etf
@@ -9212,7 +9214,7 @@ JPIB|Jpmorgan Intl Bnd Etf
 JPIE|Jpmorgan Income Etf
 JPIN|Jpm Diversified Ret Intl Eq
 JPLD|Jpmorgan Ltd Duration Etf
-JPMB|Jpmorgan Usd Emerging Market
+JPMB|Jpmrg Act Us Em Mk Bd Etf-Ud
 JPME|Jpm Diver Ret Us Mc Equity
 JPND|Microsect -3X Shrt Japn Etns
 JPNU|Microsectors 3X Lng Jp Etn
@@ -10068,7 +10070,7 @@ MEDX|Horizon Kinetics Medical Etf
 MEGH|Mw Investment Holding Group
 MEGI|Nylim Cbre Glbl Infra Mgtrnd
 MEGL|Magic Empire Global Ltd-A
-MEGR|First America Resources Corp
+MEGR|Metech Group Inc
 MEGX|Corgi Us Mega-Cap Grw 2X Dly
 MEHA|Functional Brands Inc
 MEIB|Direxion Meta Defn Boost Etf
@@ -10078,6 +10080,7 @@ MEMA|Man Act Em Alt Etf
 MEME|Roundhill Meme Stock Etf
 MEMI|Miracle Entertainment Inc
 MEMS|Matthews Em Discovery
+MEMT|Tradr Triple Threat 2X Etf
 MEMX|Matthews Em Ex China Active
 MENB|Mendocino Brewing Co Inc
 MENI|Mobilized Entertainment Inc
@@ -10099,7 +10102,6 @@ METW|Roundhill Meta Weeklypay Etf
 MEVO|M Evo Global Acquisitio-Cl A
 MEXX|Direxion Dl Mx Bll 3X Etf-Ui
 MFBI|Monroe Federal Bancorp Inc
-MFBP|M & F Bancorp Inc
 MFCO|Microwave Filter Co Inc
 MFDB|Mutual Federal Bancorp Inc
 MFDX|Pimco Rafi Dynamic Multi-Fac
@@ -10232,6 +10234,7 @@ MLPR|Etracs 150% Alerian Mlp Etn
 MLPX|Global X Mlp & Energy Infras
 MLRG|Ishares Msci Usa Etf-Usd Inc
 MLRT|Metalert  Inc
+MLRX|Ishares Msci Usa Ss Etf
 MLSS|Milestone Scientific Inc
 MLTX|Moonlake Immunotherapeutics
 MLYS|Mineralys Therapeutics Inc
@@ -10373,6 +10376,7 @@ MRTI|Maxus Realty Trust Inc
 MRTN|Marten Transport Ltd
 MRVI|Maravai Lifesciences Hldgs-A
 MRVL|Marvell Technology Inc
+MRVQ|Tradr 2 Short Mrvl Daily Etf
 MRVU|Direxin Dly Mrvl Bull 2X Etf
 MRVX|Corgi Mrvl 2X Daily Etf
 MRZM|Marizyme Inc
@@ -10561,7 +10565,6 @@ MZTI|Marzetti Company/The
 MZYX|Mozayyx Acquisition Cor-Cl A
 NAAS|Naas Technology Inc-Adr
 NABL|N-Able Inc
-NACB|National Cap Bancorp Inc
 NACP|Impact Shares Naacp Minority
 NADA|North American Datacom Inc
 NAGE|Niagen Bioscience Inc
@@ -10647,6 +10650,7 @@ NDBI|Nuclear Diamond Batteries In
 NDEC|In Gro-100 Pwr Buf Etf - Dec
 NDEV|Novus Acquisition & Developm
 NDIA|Global X India Active Etf
+NDII|Rex Nasdaq 100 Grw & Inc Etf
 NDIV|Amp Egy&Nat Re Cov Cal-Usdin
 NDLS|Noodles & Co
 NDMO|Nuveen Dynamic Municipal Opp
@@ -10830,7 +10834,7 @@ NOWX|Corgi Now 2X Daily Etf
 NOXL|Noxel Corp
 NPAC|New Providence Acquisition-A
 NPCE|Neuropace Inc
-NPCT|Nuveen Core Plus Impact
+NPCT|Nuveen Crdt And Impct Bnd Fd
 NPFD|Nuveen Var Rt Pref & Inc
 NPFE|Npf Core Equity Etf
 NPFI|Nuveen Preferred & Income
@@ -10979,7 +10983,7 @@ NVDW|Roundhill Nvda Weeklypay Etf
 NVDX|T-Rex 2X Lng Nvidia Dly Trgt
 NVDY|Yieldmax Nvda Option Inc Etf
 NVEC|Nve Corp
-NVGS|Navigator Holdings Ltd
+NVGS|Navigator Gas Plc/United Kin
 NVGT|Novagant Corp
 NVIB|Direxion Nvda Defind Inc Etf
 NVII|Rex Nvda Enha Gr & In Etf-Ui
@@ -11065,6 +11069,7 @@ OACP|Oneascent Core Plus Bond Etf
 OAEM|Oneascent Emrg Markets Etf
 OAIM|Oneascent Intl Eqty Etf
 OAIW|Openai Lab Ecosystem Etf
+OAKB|Oakmark Bnd Fnd Etf Shr Clss
 OAKC|Oakworth Capital Inc
 OAKG|Oakmark Global Large Cap Etf
 OAKI|Oakmark International Lc Etf
@@ -11229,7 +11234,7 @@ OPEX|Tradr 2X Long Open Daily Etf
 OPFI|Oppfi Inc
 OPGX|Optigenex Inc
 OPHC|Optimumbank Holdings Inc
-OPHI|Collplant Biotechnologies Lt
+OPHI|Optiphi Computing Ltd
 OPLN|Openlane Inc
 OPMG|Options Media Group Holdings
 OPMZ|1Pm Industries Inc
@@ -11237,10 +11242,11 @@ OPNW|Openworld Inc
 OPPE|Wisdomtree European Opport
 OPPG|Wisdomtree Geoalpha Oppt Fd
 OPPJ|Wisdomtree Japan Opportuniti
-OPRA|Opera Ltd-Adr
+OPRA|Opera Ltd
 OPRT|Oportun Financial Corp
 OPRX|Optimizerx Corp
 OPST|Opt-Sciences Corp
+OPTC|Themes Optical Etf
 OPTH|Optimi Health Corp
 OPTI|Optec International Inc
 OPTL|Optimum Interactive (Usa)
@@ -11262,7 +11268,6 @@ ORCS|Drxn Dly Orcl Bear 1X Etf
 ORCU|Direxion Da Orcl Bull 2X Etf
 ORCX|Defince D Trgt 2X L Orcl Etf
 ORCZ|Tradr 2X Short Orcl Daly Etf
-ORGH|Orgharvest Inc
 ORGO|Organogenesis Holdings Inc
 ORGS|Orgenesis Inc
 ORHB|Orhub Inc
@@ -11526,6 +11531,7 @@ PFBC|Preferred Bank/Los Angeles
 PFBN|Pacific Alliance Bank
 PFBX|Peoples Financial Corp/Miss
 PFDE|Pathfinder Disciplined Us Eq
+PFDM|Pathfinder Discipl Mc Eq Etf
 PFEB|Innovator U.S. Equity Power
 PFFA|Virtus Infracap Us Pref Stck
 PFFD|Global X Us Preferred Etf
@@ -11868,7 +11874,6 @@ PRZM|Prism Technologies Group Inc
 PRZO|Parazero Technologies Ltd
 PSAI|Pcr Sp 3Ai Tp 100
 PSBD|Palmer Square Capital Bdc In
-PSBQ|Psb Holdings Inc
 PSCC|Invesco S&P Smallcap Consume
 PSCD|Invesco S&P Smallcap Consume
 PSCE|Invesco S&P Smallcap Energy
@@ -11905,7 +11910,6 @@ PSMJ|Pacer Swan Sos Moderate July
 PSMO|Pacer Swan Sos Mod Oct Etf
 PSMR|Pacer Swan Sos Moderate Apr
 PSMT|Pricesmart Inc
-PSNL|Personalis Inc
 PSNY|Polestar Automotive-Cl A Ads
 PSOX|Tema Mlcc & Powersemi Etf-Ui
 PSPW|3Power Energy Group
@@ -11914,6 +11918,7 @@ PSQA|Plmr Sq Senior Debt Etf
 PSQH|Psq Holdings Inc
 PSQL|Pasqal Holding Sa
 PSQO|Plmr Sq Credit Opp Etf
+PSRU|Valiant Eagle Inc
 PSSR|Passur Aerospace Inc
 PSSS|Puissant Industries Inc
 PSTL|Postal Realty Trust Inc- A
@@ -12187,6 +12192,7 @@ QTWO|Q2 Holdings Inc
 QUAD|Quad Graphics Inc
 QUAL|Ishares Msci Usa Quality Fac
 QUAN|Quantum International Corp
+QUAT|Tradr Triple Thrt 2X Lqd Etf
 QUBT|Quantum Computing Inc
 QUBX|Tradr 2X Long Qubt Daily Etf
 QUCT|Queen City Investments Inc
@@ -12220,6 +12226,7 @@ RACC|Research Alliance Corp Cl A
 RACD|Research Alliance Corp Iv-A
 RACE|Ferrari Nv
 RACK|Vaneck Dta Cntr Sply Chn Etf
+RACV|Research Alliance Corp V
 RADD|Ab Us Research Advanced Etf
 RADR|Radium Resources Corp
 RADX|Radiopharm Theranostics Ltd
@@ -12698,6 +12705,7 @@ SAML|Samsara Luggage Inc
 SAMM|Strategas Macro Momentum Etf
 SAMO|Samos Energy Acquisition C-A
 SAMT|Strategas Macro Them Opps
+SAMU|Leverage Shr Samsung Grp Etf
 SANA|Sana Biotechnology Inc
 SANG|Sangoma Technologies Corp
 SANM|Sanmina Corp
@@ -12757,6 +12765,7 @@ SCDS|Jpmorgan Fundamental Dta Ssc
 SCDV|Bahl & Gaynor Sml Cp Dvd Etf
 SCEC|Sterling Capital Enh Cb Etf
 SCEP|Strling Cptl Hdg Ep Incm Etf
+SCFL|Strlg Cap Lc Vl Fcd Ftr Etf
 SCFR|Security First International
 SCGX|Saxon Capital Group Inc
 SCGY|Scientific Energy Inc
@@ -12796,6 +12805,7 @@ SCMB|Schwab Municipal Bond Etf
 SCMC|Sterling Cap Ms Income Etf
 SCMY|Corgi Us S/C 15% Str Buf-May
 SCNA|Smart Cannabis Corp
+SCNC|Strl Cptl Nrth Ci Txfr Etf
 SCND|Scientific Industries Inc
 SCNG|Sc Holdings Corp
 SCNI|Scinai Immunotherapeutics Lt
@@ -12815,12 +12825,14 @@ SCSB|Sterling Cap Short Db Etf
 SCSC|Scansource Inc
 SCSE|Corgi Us S/C 15% Str Buf-Sep
 SCST|Suncast Solar Energy Inc
+SCSV|Sterling Capt Sml Cp Vlu Etf
 SCTH|Securetech Innovations Inc
 SCTN|Schimatic Cash Transactions
 SCTQ|Spectra Systems Corp
 SCTX|Scribe Therapeutics Inc
 SCUB|Strlng Cptl Ultr Srt Bnd Etf
 SCUS|Schwab Ultra-Short Inc Etf
+SCVA|Sterlng Cptl Vrgn Int Tf Etf
 SCWO|374Water Inc
 SCYB|Schwab High Yield Bond Etf
 SCYT|Security Bancorp Inc / Tenn
@@ -13071,6 +13083,7 @@ SKAS|Saker Aviation Services Inc
 SKDD|Grantshr 2X Shrt Sk Hynx Etf
 SKFG|Stark Focus Group Inc
 SKGO|Skybridge Technology Group I
+SKHH|Leverage Shares Sk Group Etf
 SKHL|Direxion Dly Sk Hynix Bul 2X
 SKHQ|Leverage Shars 2X Short Skhy
 SKHU|Proshares Ultra Sk Hynix
@@ -13172,6 +13185,7 @@ SMCY|Ym Smci Opt Income Strat Etf
 SMCZ|Defiance Dt 2X Shrt Smci Etf
 SMDC|Nomura Small And Mid Cap Etf
 SMDD|Proshares Ultpro Shrt Mc400
+SMDS|Ds Smith Plc-Spon Adr
 SMDV|Proshares S&P Smallcap 600 D
 SMDX|Intech S&P Small-Mc Da Etf
 SMEV|Simulated Environment Concep
@@ -13346,6 +13360,7 @@ SPAI|Safe Pro Group Inc
 SPAL|Grsh 2X Long Spcx Etf
 SPAM|Themes Cybersecurity Etf
 SPAQ|Horizon Kinetics Spac Active
+SPAT|Tradr Trple Thrt 2X Sd Etf
 SPAX|T-Re 2Xl Spcx Dt Etf-Usd Inc
 SPBC|Simplify Us Eqty Pl Bitcoin
 SPBO|Ss Spd Prt Crp Bd Idx Etf-Ui
@@ -13544,6 +13559,7 @@ SSPY|Stratified Largecp Index Etf
 SSRC|Sentisearch Inc
 SSRM|Ssr Mining Inc
 SSTK|Shutterstock Inc
+SSTO|System1 Inc
 SSTT|Sstartrade Tech Inc
 SSTU|Sandy Steele Unlimited Inc
 SSTY|Sure Trace Security Corp
@@ -13668,6 +13684,7 @@ SUNC|Sunococorp Llc
 SUND|Sundance Strategies Inc
 SUNE|Sunation Energy Inc
 SUNS|Sunrise Realty Trust Inc
+SUPA|Superplanet Inc
 SUPN|Supernus Inc
 SUPP|Tcw Transform Supply Chain E
 SUPV|Grupo Supervielle Sa-Sp Adr
@@ -13871,7 +13888,6 @@ TDYT|Thermodynetics Inc
 TEAD|Teads Holding Co
 TEAM|Atlassian Corp-Cl A
 TECB|Ishares Us Tech Breakthrough
-TECH|Bio-Techne Corp
 TECK|Teck Resources Ltd-Cls B
 TECL|Dire Dai Tec Bull 3X Etf-Usd
 TECS|Direxion Dl Tech Br3X Etf-Ui
@@ -13961,7 +13977,6 @@ THMO|Thermogenesis Holdings Inc
 THMR|Thor Adaptiverisk Dynmic Etf
 THMZ|Lazard Equity Megatrends Etf
 THNQ|Robo Global Artificial Intel
-THNR|Amplify Wght Loss Drg & Trm
 THOR|Thornburg Prem Inc Bldr Etf
 THRA|Therma-Med Inc
 THRC|Havana Roasters Coffee Compa
@@ -14270,6 +14285,7 @@ TSEL|Touchstone Sands Sel Gr Etf
 TSEM|Tower Semiconductor Ltd
 TSEP|Ftvestembuffetfsep
 TSES|Truth Scl Amrcn Eng Scrt Etf
+TSGB|Treasure Global Inc
 TSGO|Trade School Go Inc
 TSHA|Taysha Gene Therapies Inc
 TSHO|Tradeshow Marketing Co Ltd
@@ -14343,6 +14359,7 @@ TUSB|Thrivent Ultra Short Bnd Etf
 TUSI|Touchstone Ultra Short Incom
 TUSK|Mammoth Energy Services Inc
 TUTH|Standard Dental Labs Inc
+TUXS|Tuxis Corporation
 TUYA|Tuya Inc
 TVAI|Thayer Ventures Acquis Cl A
 TVAL|T. Rowe Price Value Etf
@@ -14671,7 +14688,6 @@ VAPR|Vaporbrands International In
 VASO|Vaso Corp
 VATE|Innovate Corp
 VAVX|Vaneck Avalanche Etf
-VAXX|Vaxxinity Inc-A
 VAYK|Vaycaychella Inc
 VBCA|Vangrd Trgt Mat 2027 Cb Etf
 VBCB|Vangrd Trgt Mat 2028 Cb Etf
@@ -14817,6 +14833,7 @@ VLAI|Vulcain Corp
 VLBI|Valentine Beauty Inc
 VLNT|Vallant Financial Inc
 VLOS|Velos Acquisition I Corp
+VLOX|Tradr 2X Long Vlo Daily Etf
 VLRS|Controladora Vuela Cia-Adr
 VLTO|Veralto Corp
 VLUE|Ishares Msci Usa Value Facto
@@ -15432,6 +15449,7 @@ XUDV|Franklin Us Dividend Booster
 XUSM|Marketdesk Intl Momentum Etf
 XUSP|Innovator Uncapped Acc Us Eq
 XVAD|Ft Amd & Target Income Etf
+XVAI|Ft Vest Ant & Target Inc Etf
 XVAP|Ft Aapl & Target Income Etf
 XVAZ|Ft Vest Amzn & Trgt In Etf
 XVGL|Ft Vest Gg & Trgt Incme Etf
@@ -15634,6 +15652,7 @@ ZVTK|Zevotek Inc
 ZYBT|Zhengye Biotechnology-A
 ZYLM|Central Asia Lumeichun Biote
 ZYME|Zymeworks Inc
+ZYMX|Jbdi Holdings Ltd-A
 AAAIF|Alternative Investment Trust
 AABVF|Aberdeen International Inc
 AAC.U|Ares Acquisition Corp Iii
@@ -15913,7 +15932,6 @@ AFGYF|H-Power Plc
 AFGZF|Amadeus Fire Ag
 AFHDS|Arrived Homes 4 Llc Ser 500
 AFIIQ|Armstrong Flooring Inc
-AFJKU|Aimei Health Tech Co Ltd
 AFLYY|Air France-Klm-Adr
 AFMDQ|Affimed Nv
 AFMJF|Alphamin Resources Corp
@@ -15976,6 +15994,7 @@ AGSVF|Argentum Silver Corp
 AGTEF|Agtech Holdings Ltd
 AGTFF|Agt Food & Ingredients Inc
 AGVNF|Argo Investments Ltd
+AGXIW|Athena Technology Acq -Cw23
 AGXKF|Anglo Asian Mining Plc
 AGXPF|Silver X Mining Corp
 AGXXF|Agilyx Asa
@@ -16121,6 +16140,7 @@ AHODF|Koninklijke Ahold Delhaize N
 AHOLS|Arrived Homes Llc Ser Oly
 AHOMS|Arrived Homes 3  Ser Bayne
 AHOSS|Arrived Homes Llc Ser Osprey
+AHOZS|Arrived Homes 5 Ser Ozark
 AHPHS|Arrived Homes 3 Ser Phoebe
 AHPLS|Arrived Homes 3 Ser Palmore
 AHPMS|Arrived Homes Llc Ser Palmer
@@ -16310,6 +16330,7 @@ ALCWF|Alchemy Investments Acqui-28
 ALCYF|Alchemy Investments Acquisit
 ALDFF|Aldel Financial Ii Inc
 ALDGS|Arrived Str Llc Ser Lodge
+ALDRF|Drone Volt Saca
 ALDUF|Aldel Financial Ii Inc
 ALDVF|Kiplin Metals Inc
 ALDWF|Aldel Financial Ii Inc - 29
@@ -16387,6 +16408,7 @@ ALTHF|Altech Batteries Ltd
 ALTNF|Alternus Energy Group Plc
 ALTPF|Altiplano Metals Inc
 ALTUF|Altura Energy Corp
+ALUCS|Arrived Homes 5 Ser Lucky
 ALUNF|Alurion Resources Ltd
 ALUNS|Arrived Homes Llc Ser Luna
 ALURW|Allurion Technologies-28
@@ -16467,6 +16489,7 @@ AMSYF|Arcelormittal
 AMTFF|Ameritrust Financial Technol
 AMTLS|Arrived Homes Llc Ser Martel
 AMTTF|Amot Investments Ltd
+AMUFF|Amundi S&P 500 Scr Ucits Acc
 AMUIF|American Uranium Ltd
 AMUTF|Am S&P W Utilities Scr A
 AMVBF|Amv Sgd Inv Gr Co Bd Etf
@@ -16485,6 +16508,7 @@ ANAUF|Bnp Paribas Easy Ii Nasdaq 1
 ANCMF|Ancom Nylex Bhd
 ANCPF|Archion Corp
 ANCTF|Alimentation Couche-Tard Inc
+ANDFF|Andfjord Salmon As
 ANDMD|Andromeda Metals Ltd
 ANDXF|Amundi Msci Em Asia Ucits
 ANFGF|Antofagasta Plc
@@ -16583,6 +16607,7 @@ APPLF|Alphapolis Co Ltd
 APPTF|Automotive Properties Real E
 APRAF|Trailbreaker Resources Ltd
 APRKS|Arrived Homes 5 Ser Parker
+APSTS|Arrived Homes 5 Llc
 APTBS|Arrived Str Ser Pointbreak
 APTFF|Asian Property Deve-Foreign
 APTHF|Apptly Health Technolgoies C
@@ -16636,6 +16661,7 @@ ARDWS|Arrived Homes Llc Ser Amber
 ARDZS|Arrived Homes Llc Ser Aster
 AREBW|American Rebel Holdings -23
 AREVF|Arev Life Sciences Global Co
+ARFRS|Arrived Homes 5 Ser Farinosa
 ARFSF|Arena Reit
 ARGES|Arrived Str Llc  Ser Regal
 ARGGY|Aston Martin Lago - Unsp Adr
@@ -16847,8 +16873,6 @@ ATCMF|Atico Mining Corp
 ATDRF|Autotrader Group Plc
 ATDRY|Autotrader Group Pl-Unsp Adr
 ATEAY|Atea Asa - Unsp Adr
-ATEKU|Athena Technology Acquisitio
-ATEKW|Athena Technology Acq -Cw23
 ATEPF|Astra Exploration Inc
 ATEYY|Advantest Corp- Spon Adr
 ATGFF|Altagas Ltd
@@ -16857,7 +16881,6 @@ ATGRF|Articore Group Ltd
 ATHGF|Auction Technology Group
 ATHHF|Aether Catalyst Solutions In
 ATHNF|Athens International Airport
-ATHOF|Athabasca Oil Corp
 ATHXQ|Athersys Inc
 ATIXF|Analytixinsight Inc
 ATLCY|Atlas Copco Ab-Spon Adr B Sh
@@ -16867,7 +16890,7 @@ ATLMY|Airtel Mobil Com Nv Unsp Adr
 ATLPF|Atlas Copco Ab-A Shs
 ATLQU|Jab Acquisition Corp I
 ATLQW|Jab Acquisition Corp I
-ATMMF|Atomic Minerals Corp
+ATMMD|Atomic Minerals Corp
 ATMQF|Ateam Holdings Co Ltd
 ATMTF|Andrada Mining Ltd
 ATMYF|Antimony Resources Corp
@@ -16946,7 +16969,6 @@ AUUMF|Aumann Ag
 AUVGF|Australian Vintage Ltd
 AUXIF|Auxico Resources Canada Inc
 AUXXF|A2 Gold Corp
-AVACF|Avance Gas Holding Ltd
 AVAGS|Arrived Homes Ser Augusta
 AVBTS|Arrived Homes Llc Ser Butter
 AVBYS|Arrived Homes Ll Ser Bayside
@@ -17403,6 +17425,7 @@ BKFKF|Bakkafrost P/F
 BKFKY|Bakkafrost P/F-Adr Unsponsor
 BKGFF|Berkeley Group Holdings/The
 BKGFY|Berkeley Group-Unspon Adr
+BKGUF|Bank Of Gansu Co Ltd-H
 BKHPF|Bank Hapoalim Bm
 BKHYY|Bank Hapoalim Ltd-Adr
 BKIMF|Bankinter Sa
@@ -17479,12 +17502,9 @@ BLSIF|Britannia Life Sciences Inc
 BLSRF|Blast Resources Inc
 BLSTF|Blackstone Minerals Ltd
 BLSYF|Bellsystem24 Holdings Inc
-BLUAF|Blueriver Acquisition Corp-A
-BLUAW|Blueriver Acquisit A -Cw26
 BLUBF|Blue Ribbon Income Fund
 BLUGF|Bluenergies Ltd
 BLUMY|Blue Moon Group Hol-Unsp Adr
-BLUVF|Blueriver Acquisition Corp
 BLUWU|Blue Water Acquisition Iii
 BLUWW|Blue Water Acquisition-Cw26
 BLVDF|Blok Digital Ltd
@@ -17793,7 +17813,6 @@ BZAIW|Blaize Holdings Inc
 BZDLF|Kincora Copper Ltd
 BZDYF|Bmo Us Dividend Etf
 BZEOF|Bmo Equal Weight Oil & Gas I
-BZFDW|Buzzfeed Inc           -Cw27
 BZLFF|Bunzl Plc
 BZLFY|Bunzl Plc -Spons Adr
 BZLUF|Bmo Low Voltlty Us Eq Etf-Ca
@@ -18205,7 +18224,6 @@ CILJF|China Life Insurance Co-H
 CIMDF|Cimb Group Holdings Bhd
 CIMEF|Cimc Enric Holdings Ltd
 CINGF|Coinsilium Group Ltd
-CINGW|Cingulate -Cw23
 CINSF|China Taiping Insurance Hold
 CISCF|Ciscom Corp
 CITAF|Cosco Shipping Development-H
@@ -18272,6 +18290,7 @@ CLMHF|Calgro M3 Holdings Ltd
 CLMOF|Climeon Ab
 CLMPF|Canadian Premium Sand Inc
 CLNFF|Calian Group Ltd
+CLNMF|Clean Motion Ab
 CLNXF|Cellnex Telecom Sa
 CLOEF|Cloetta Ab-B Shs
 CLPBF|Coloplast-B
@@ -18572,6 +18591,7 @@ CRMIF|Carmila
 CRMLW|Critical Metals Corp-28
 CRMLY|China Resources - Unsp Adr
 CRMNF|Harena Rare Earths Plc
+CRMTQ|America'S Car-Mart Inc
 CRNCY|Capricorn Energy-Unspon Adr
 CRNLF|Capricorn Metals Ltd
 CRNMF|Cornish Metals Plc
@@ -18604,7 +18624,6 @@ CRSTF|Mineral Road Discovery Inc
 CRSXQ|Corsa Coal Corp
 CRTHF|Carsgen Therapeutics Holding
 CRTIF|Cartier Silver Corp
-CRTKF|Cirtek Holdings Ltd
 CRTMF|Critical Metals Plc
 CRTTF|Metalero Mining Corp
 CRUCF|Colibri Resources Corp
@@ -18627,7 +18646,6 @@ CSASF|Credit Saison Co Ltd
 CSBTF|Kuros Biosciences Ag-Reg
 CSCCF|Capstone Copper Corp
 CSCCY|Capstone Copper C Unspon Adr
-CSCDF|Cascade Copper Corp
 CSCFF|Csc Financial Co Ltd-H 06066
 CSCGY|China Shanshui-Uspon Adr
 CSCHF|China Renaissance Holdings L
@@ -18857,7 +18875,7 @@ CYRNQ|Cyren Ltd
 CYRWF|Canyon Resources Ltd
 CYSNF|C-Com Satellite Systems Inc
 CYSXF|Ishares S&P/Tsx Canadian Pre
-CYTOF|Altamira Therapeutics Ltd
+CYTOD|Altamira Therapeutics Ltd
 CYUXF|Bc Moly Ltd
 CYVNY|Ceryvyn Therapeutics-Adr
 CYYHF|China Yongda Automobiles Ser
@@ -19150,7 +19168,6 @@ DRMKY|Dormakaba Holding Ag-Adr
 DRMMF|Dream International Ltd
 DRMTY|Dr. Martens Plc-Unsp Adr
 DROHF|Deutsche Rohstoff Ag
-DROOF|Deliveroo Plc
 DROSY|Droneshield Ltd -Unspon Adr
 DRPRY|Dr Ing Hc F Porsche Ag
 DRRKF|Dormakaba Holding Ag
@@ -19164,7 +19181,7 @@ DRTMF|Dart Mining Nl
 DRTSW|Alpha Tau Medical Ltd -27
 DRTTF|Dirtt Environmental Solution
 DRUNF|Dream Unlimited-Cl A Sub Vot
-DRVYF|Discovery Alaska Ltd
+DRVYF|Discovery Resources Ltd
 DRXGF|Drax Group Plc
 DRXGY|Drax Group Plc-Unspon Adr
 DRYGF|Dryden Gold Corp
@@ -19441,6 +19458,7 @@ ELRNF|Elron Ventures Ltd
 ELROF|Elior Group
 ELRRF|Eloro Resources Ltd
 ELRXF|Electrolux Ab-B
+ELRYW|Inflection Point Acquisition
 ELSSF|Elis Sa
 ELTLF|Elementos Ltd
 ELTTF|Elmos Semiconductor Se
@@ -19461,7 +19479,7 @@ EMCGF|Embrace Change Acquisition C
 EMCHF|Eml Payments Ltd
 EMCMF|Emerge Commerce Ltd
 EMCUF|Embrace Change Acquisition C
-EMETD|Canamera Energy Metals Corp
+EMETF|Canamera Energy Metals Corp
 EMEXF|Emerald Plantation Holdings
 EMFGF|Fluence Corp Ltd
 EMGDF|Eminent Gold Corp
@@ -19483,7 +19501,7 @@ EMSWF|Ish Sto Wor Eqt Mu Uc Et-Usd
 EMTRF|Element 29 Resources Inc
 EMTSF|Emetals Ltd
 EMWPF|Eros Media World Plc
-EMYRF|Emyria Ltd
+EMYRF|Empax Group Ltd
 EMYSF|Easy Technologies Inc
 ENADF|Enad Global 7 Ab
 ENAFF|Enablence Technologies Inc
@@ -19554,6 +19572,7 @@ EQLCF|Ci Invsco S&P 500 Ewi Etf-Ui
 EQLFF|Ci Invsc S&P 500 Ewi Etf-Chu
 EQLUF|Ci Invsc S&P 500 Ewi Etf-Cui
 EQMEF|Equity Metals Corp
+EQQDF|Invesco Nasdaq-100 Swap-Dist
 EQRLF|Eq Resources Ltd
 EQSGF|Invesco Nasdaq-100 Swap Acc
 EQTRF|Altamira Gold Corp
@@ -19605,6 +19624,7 @@ ESLOY|Essilorluxot-Unspon Adr
 ESMYS|Ark 7 Pptys Advan Ser Esmyo
 ESOCF|Enel Spa
 ESTRF|Estre Ambiental Inc
+ESVCF|Elevate Service Group Inc
 ESVIF|Ensign Energy Services Inc
 ESXMF|Optegra Ventures Inc
 ESYJY|Easyjet Plc-Spon Adr
@@ -19730,6 +19750,7 @@ FBDHY|Fbd Holdings Plc-Unspon Adr
 FBGBY|Fabege Ab-Unspon Adr
 FBGGF|Fabege Ab
 FBKIF|First Intl Bank Israel
+FBLLU|Football Manager Spac Inc
 FBOHF|Forbo Holding Ag-Reg
 FBOHY|Forbo Holding Ag-Unsp Adr
 FBRKF|Fbr Ltd
@@ -19837,6 +19858,7 @@ FIRRY|First Tractor Co-Unsp Adr
 FIRTF|Mammoth Minerals Ltd
 FITGF|Fit Hon Teng Ltd
 FITSF|Koios Beverage Corp
+FITYD|Fifty 1 Labs Inc
 FJDIU|Arc Group Securities Acquisi
 FJDIW|Arc Group Securities Acquisi
 FJDYF|Fuji Die Co Ltd
@@ -19969,6 +19991,7 @@ FRDSF|4Ds Memory Ltd
 FRECF|Frequency Exchange Corp
 FREDF|Fredonia Mining Inc
 FREKF|Freee Kk
+FREMF|Fr Em Multi-Fac Eq Ucits Etf
 FRESY|Fresnillo Plc-Unspon Adr
 FREVS|First Real Estate Inv Tr Nj
 FRFAF|The Fresh Factory Bc Ltd
@@ -20291,7 +20314,6 @@ GHYLF|Gold Hydrogen Ltd
 GIBOW|Gibo Holdings Ltd-30
 GIDHF|Gigadevice Semiconductor I-H
 GIFLF|Grifols Sa
-GIGAQ|Giga-Tronics Inc
 GIGDY|Gigadevice Semico Unspon Adr
 GIGGF|Giga Metals Corp
 GIGNF|Genting Singapore Ltd
@@ -20422,7 +20444,7 @@ GOCOF|Go Metals Corp
 GODZF|Goldhills Holding Ltd
 GOEVQ|Canoo Inc
 GOFPY|Allwyn Ag
-GOGAF|Gogo Ai Network Inc
+GOGAD|Gogo Ai Network Inc
 GOICF|Go Inc
 GOMRF|Geomega Resources Inc
 GONYF|Go Residential Real Est
@@ -20463,7 +20485,6 @@ GPTGF|Gpt Group
 GPTRF|Grande Portage
 GPUSF|Alset Ai Ventures Inc
 GQMLF|Ongwe Minerals Inc
-GRABW|Grab Holdings Ltd-Cw 26
 GRAPF|First Canadian Graphite Inc
 GRARF|Great Atlantic Resources Cor
 GRBMF|Grupo Bimbo Sab- Series A
@@ -20784,7 +20805,7 @@ HHULF|Hamburger Hafen Und Logistik
 HHULY|Hamburger Hafen Und-Unsp Adr
 HHUSF|Hua Hong Grace Semiconductor
 HICLF|Hicl Infrastructure Plc
-HIDDD|Quantex Digital Corp
+HIDDF|Quantex Digital Corp
 HIGAW|Hig Acquisition Corp A -Cw25
 HIIDY|Hidili Industry-Unspon Adr
 HINKF|Heineken Nv
@@ -21096,11 +21117,11 @@ HYGRF|Haypp Group Ab
 HYHDF|Sixty Six Capital Inc
 HYHHF|Hygeia Healthcare Holdings C
 HYKUF|Hyakugo Bank Ltd/The
-HYLQF|Hylq Strategy Corp
+HYLQF|Tony G Corp
 HYMCW|Hycroft Mining Holding Corp
 HYMLF|Hyundai Motor Co
 HYNLY|Hydro One Ltd
-HYPAF|Hyper Bit Technologies Ltd
+HYPAF|Hyperscale Technologies Ltd
 HYPMY|Hypera Sa -Spon Adr
 HYPOF|Hypoport Se
 HYPPF|Hypebeast Ltd
@@ -21109,7 +21130,7 @@ HYREQ|Hyrecar Inc
 HYSNF|Hysan Development Co
 HYSNY|Hysan Development Ltd-Sp Adr
 HYTCF|Hydratec Industries Nv
-HYTLD|Hyterra Ltd
+HYTLF|Hyterra Ltd
 HYTNF|Hytn Innovations Inc
 HYUHF|Hankyu Hanshin Holdings Inc
 HZBBF|Betapro S&P/Tsx Capped Finan
@@ -21276,7 +21297,6 @@ IGFFF|Infinito Gold Ltd
 IGFUF|Investa Office Fund
 IGGGF|Igg Inc
 IGGHY|Ig Group Holdings-Spon Adr
-IGGRF|Ig Group Holdings Plc
 IGIFF|Igm Financial Inc
 IGLIF|Ishares Glb Infra Ucits Etf
 IGLTF|Ishrs Uk Gilts 0-5Yr U Etf
@@ -21446,7 +21466,7 @@ INSRF|Instone Real Estate Group Se
 INSSF|Semiconductor Holdings Inc
 INTWF|Sharc International Systems
 INUMF|Infinitum Copper Corp
-INVLW|Learn Spac Holdco Inc-29
+INVLQ|Learn Spac Holdco Inc-29
 INVMF|Invesco S&P 500 Acc
 INVPF|Invesco Us Utilities S&P
 INVRF|Inverite Insights Inc
@@ -21506,8 +21526,6 @@ IPTNF|Credissential Inc
 IPVVU|Interprivate Investment Part
 IPVVW|Interprivate Investment Part
 IPXAF|Impax Asset Management Group
-IPXGU|Columbus Circle Capital Corp
-IPXGW|Inflection Point Acquisition
 IPXHF|Inpex Corp
 IPXHY|Inpex Corp-Unspon Adr
 IPZYF|Ip Group Plc
@@ -21539,6 +21557,7 @@ IRNMF|26 Metals Inc
 IRNRF|Iron Road Ltd
 IRPSY|Irpc Pcl-Unsp Adr
 IRRHF|Interroll Holding Ag-Reg
+IRRMF|Irruptive Metals Corp
 IRRRF|Ishares Core Msci World
 IRSHF|Ishares Core S&P/Tsx Capped
 IRSIF|Ish Fln Angl Hy Corp Usd Acc
@@ -21675,6 +21694,7 @@ ISUZF|Isuzu Motors Ltd
 ISUZY|Isuzu Motors Ltd-Unspon Adr
 ISVAF|Ishares Nasdaq 100 Usd Acc
 ISVBF|Ishares Msci China Usd Acc
+ISVDF|Ishares Ibon Dec 2035 Tc Etf
 ISVFF|Ishares S&P Health Care
 ISVIF|Ishares Usd Tres Bond 7-10Y
 ISVLF|Impact Silver Corp
@@ -21786,6 +21806,7 @@ IVLIF|Ci 1-5Yr Ladred Igcbi Etf-Ci
 IVPAF|Ivanhoe Mines Ltd-Cl A
 IVPEF|Ishares S&P 500 Eur-H
 IVREF|Inovalis Real Estate Investm
+IVRPF|Invesco Var Rate Pref Shrs
 IVSBF|Investor Ab-B Shs
 IVSPF|Ishares S&P500 Communication
 IVSRF|Ish Usd Float Bond Usd Acc
@@ -21802,6 +21823,7 @@ IVVVF|Ishares Usd Short Dur Hy Crp
 IWAIF|Iwaicosmo Holdings Inc
 IWATF|Ishares Global Water
 IWGFF|International Workplace Grou
+IWHHF|Ishares Msci Hlth Care-Usd A
 IWINQ|Irwin Naturals Inc
 IWKCF|Astena Holdings Co Ltd
 IWRAU|Iowa Renewable Ergy Unt Cl A
@@ -21916,7 +21938,7 @@ JLMKF|Jolimark Holdings Ltd
 JLRRF|South Atlantic Gold Inc
 JMATF|Johnson Matthey Plc
 JMBLF|Janus Hen Mbs Usd A
-JMBRF|James Bay Resources Ltd
+JMBRD|James Bay Resources Ltd
 JMDCF|Jmdc Inc
 JMDMF|Japan Medical Dynamic Mkt
 JMHLY|Jardine Matheson Hd-Unsp Adr
@@ -22076,7 +22098,6 @@ KBSTF|Kobe Steel Ltd
 KBSUF|Prime Us Reit
 KBXFF|Kobrea Exploration Corp
 KBYPF|Kobayashi Pharmaceutical Co
-KCA.U|Kensington Capital Acquisiti
 KCCFF|Kutcho Copper Corp
 KCDMF|Kimberly-Clark De Mexico-A
 KCDMY|Kimberly-Clark De Mexico-Adr
@@ -22216,7 +22237,7 @@ KMTUY|Komatsu Ltd -Spons Adr
 KMUXF|Kamux Corp
 KMYGY|Kum Yang Co Ltd
 KNAMF|Konami Group Corp
-KNBGF|Koonenberry Gold Ltd
+KNBGF|Gilmore Metals Ltd
 KNBHF|Knorr-Bremse Ag
 KNBIF|Kane Biotech Inc
 KNBWF|Kirin Holdings Co Ltd
@@ -22504,7 +22525,7 @@ LILAK|Liberty Latin Americ-Cl C
 LILIF|Argentina Lithium & Energy C
 LILMF|Lilium Nv
 LIMAF|Linamar Corp
-LIMFF|Skycap Investment Holdings I
+LIMFD|Stryk Brands Corp
 LIMMS|Arrived Homes 5 Ser Liam
 LIMNW|Liminatus Pharma Inc-Cl A-28
 LINIF|Lindian Resources Ltd
@@ -22629,7 +22650,6 @@ LPZHF|Lopez Holdings Corp
 LQAVF|Liquid Avatar Technologies I
 LQWDF|Lqwd Technologies Corp
 LRAXF|Lara Exploration Ltd
-LRDJD|St James Gold Corp
 LRDSF|Lords & Co Worldwide Holding
 LRKKF|Lark Distilling Co. Ltd
 LRLCF|L'Oreal
@@ -23229,7 +23249,6 @@ MOAEY|Mongolia Energy Co-Unsp Adr
 MOBBW|Mobilicom Ltd -27
 MOBIF|Mobi724 Global Solutions Inc
 MOBNF|Moba Network Ab
-MOBQW|Mobiquity Technologies -Cw26
 MOBVF|Mobvoi Inc
 MOBXW|Chavrant Capital Acq -Cw23
 MODVF|Melcor Developments Ltd
@@ -23251,7 +23270,6 @@ MONTF|Montfort Capital Corp
 MOOIF|Blue Horizon Global Capital
 MOOOF|Bettermood Food Corp
 MOPHY|Monadelphous Group-Unsp Adr
-MOPLF|Molinos Rio De La Plata Sa
 MORIF|Morito Co Ltd
 MOTLY|Metaoptics Ltd-Spon Adr
 MOTNF|Powertap Hydrogen Capital Co
@@ -24023,7 +24041,6 @@ NICFF|Nichias Corp
 NICLF|Class 1 Nickel And Technolog
 NICMF|Nickel Industries Ltd
 NICOF|Nico Resources Ltd
-NICXF|Nicox Sa
 NIFCF|Nifco Inc
 NIFCY|Nifco Inc-Unsponsored Adr
 NIIRF|Nichirin Co Ltd
@@ -24148,7 +24165,6 @@ NORNQ|Noranda Aluminum Holding Cor
 NORSF|Norsk Titanium As
 NOSUF|Nerds On Site Inc
 NOTEW|Fiscalnote Holdings Inc-Cw25
-NOUMF|Noumi Ltd
 NOURF|Northern Minerals Ltd
 NOWVF|Nowvertical Group Inc
 NPACF|Quadient Sa
@@ -24701,7 +24717,6 @@ PARXF|Parex Resources Inc
 PASMF|Premier Miton Group Plc
 PASTF|Opmobility
 PATRF|Panthera Resources Plc
-PAUFF|Shine Minerals Corp
 PAUIF|Premier American Uranium Inc
 PAVLF|Paragon Advanced Labs Inc
 PAXGU|Pine Tree Acquisition Corp
@@ -24778,6 +24793,7 @@ PDNLB|Presidential Rlty New -Cl B
 PDPHF|Egetis Therapeutics Ab
 PDPTF|Pudo Inc
 PDRDF|Pernod Ricard Sa
+PDSMF|Pimco Us Dollar Short Matur
 PDSSF|Paradise Entertainment Ltd
 PEBBF|Pebble Group Plc
 PECEU|Peace Acquisition Corp
@@ -24885,7 +24901,6 @@ PIFMY|Indofood Sukses Mak-Unsp Adr
 PIFYF|Pine Cliff Energy Ltd
 PIGEF|Pigeon Corp
 PIHLF|Sky Blue 11 Company Ltd
-PIIIW|P3 Health Partne      -Cw27
 PIKQF|Indah Kiat Pulp & Paper Tbk
 PILBF|Pls Group Ltd
 PIMLF|Pinnacle Minerals Ltd
@@ -24911,7 +24926,6 @@ PKLBF|Perk Labs Inc
 PKNPF|Bank Ocbc Nisp Tbk Pt
 PKPYY|Pick'N Pay Stores Ltd-Un Adr
 PKRKY|Krakatau Steel Tbk Pt-Up Adr
-PKRSF|Kresna Graha Investama Tbk P
 PKSGY|Parkson Retail-Unspon Adr
 PKSHF|Pksha Technology Inc
 PKTEF|Parkit Enterprise Inc
@@ -25036,7 +25050,7 @@ PORBF|Pola Orbis Holdings Inc
 PORCF|Power One Resources Corp
 POROF|Panoro Minerals Ltd
 POSAF|Posabit Systems Corp
-POTMF|Portmeirion Group Plc
+POTMF|Spode Group Plc
 POTRF|Soperior Fertilizer Corp
 POWMF|Power Metal Resources Plc
 PPAAF|Perusahaan Gas Negara Perser
@@ -25371,6 +25385,7 @@ QPGPF|Q P Group Holdings Ltd
 QPIFF|Quam Plus International Fina
 QPSHF|Qps Holdings Inc
 QPTFF|Quest Pharmatech Inc
+QQAAF|Ubs Nasdaq 100 Etf Usd Acc
 QQCFF|Ci Invsc Nsdq 100 Idx Etf-Ci
 QQCMF|Questcorp Mining Inc
 QQFSF|Qinqin Foodstuffs Group Caym
@@ -25557,7 +25572,6 @@ RECWF|Reconnaissance Energy - 30
 REDFY|Rediff.Com India Limited-Adr
 REDLF|Vault Minerals Ltd
 REDRF|Red Canyon Resources Ltd
-REEAF|Ree Automotive Ltd - Class A
 REECF|Reece Ltd
 REEEF|Rarex Ltd
 REEMF|Rare Element Resources Ltd
@@ -25667,7 +25681,6 @@ RIRBS|Rse Archive Llc Int Ser-1950
 RIRCS|Rse Archive Ser-71Topps 1971
 RIRGS|Rse Archive Llc Int Ser-1996
 RITPF|Rit Capital Partners Plc
-RITRD|Reitar Logtech Holdings Ltd
 RJAWS|Rse Archive Llc Int Ser-
 RJFKS|Rse Archive Llc Int Ser59Jfk
 RJKAF|Rjk Explorations Ltd-Cl A
@@ -26059,7 +26072,6 @@ RVSDF|Riverside Resources Inc
 RVSGF|Riversgold Ltd
 RVSNW|Rail Vision Ltd-Cw27
 RVSTF|Riverstone Energy Ltd
-RVVAS|Rse Collection Llc Ser-Lm002
 RVVBS|Rse Collection Llc Ser-Vr4
 RVVCS|Rse Archive Llc Membership
 RVVDS|Rse Archive Llcser-Lincoln
@@ -26332,7 +26344,7 @@ SEGSF|Sia Engineering Co Ltd
 SEGSY|Sia Engineering Co-Unsp Adr
 SEGXF|Segro Plc
 SEGYY|Spt Energy Group Inc-Uns Adr
-SEHKF|Seahawk Ventures Inc
+SEHKF|Seahawk Gold Corp
 SEHLF|Solargiga Energy Holdings Lt
 SEIBF|Seibu Holdings Inc
 SEIGF|Semperit Ag Holding
@@ -26371,6 +26383,7 @@ SFDMF|Shanghai Fudan Microelect-H
 SFDMY|Shanghai Fudan Microelec-Adr
 SFDSF|S Foods Inc
 SFEGY|Smartfit Escola De Ginastica
+SFERF|Serge Ferrari Group
 SFFFF|Peugeot Invest
 SFFLY|Schaeffler Ag-Unsp Adr
 SFFRF|Sheffield Resources Ltd
@@ -26587,7 +26600,7 @@ SIOLF|Sino-Ocean Group Holding Ltd
 SIOLY|Sino-Ocean Group-Unsp Adr
 SIOMF|Sea1 Offshore Inc
 SIOPF|Shimao Group Holdings Ltd
-SIREF|Sirios Resources Inc
+SIRED|Sirios Mining Inc
 SIRLF|Ishares Ftse 250
 SIRZF|Sir Royalty Income Fund
 SISAF|Sipef Nv
@@ -26657,7 +26670,6 @@ SLCNF|Silicon Metals Corp
 SLCRF|Silver Crown Royalties Inc
 SLCVF|Sitios Latinoamerica Sab De
 SLDFF|Solid Forsakring Ab
-SLDPW|Decarbonization Plus -Cw23
 SLFFF|Future Mobility Solutions Lt
 SLFPF|Aberdeen Group Plc
 SLFPY|Abrdn Group Plc-Unspon Adr
@@ -26845,6 +26857,7 @@ SNVFF|Sonoro Energy Ltd
 SNVIF|Sonovia Ltd
 SNWAF|Sanwa Holdings Corp
 SNWGF|Snowline Gold Corp
+SNXTY|Socionext Inc-Unspon Adr
 SNYNF|Sanofi
 SNYRQ|Synergy Chc Corp
 SNYXF|Vital Energy Inc
@@ -26983,7 +26996,6 @@ SRANF|Sranan Gold Corp
 SRAWY|Srisawad Corp Pcl-Adr
 SRBCF|Sirona Biochem Corp
 SRBEF|Vusion
-SRBGF|Starragtornos Group Ag
 SRBIF|Serabi Gold Plc
 SRBZF|Stratec Se
 SRCGF|Homeland Nickel Inc
@@ -27123,7 +27135,6 @@ STCUF|Star Copper Corp
 STCXF|Mml Acquisition Corp
 STEAF|Sm Entertainment Japan Co Lt
 STECF|Scatec Asa
-STETW|St Energy Transition I-Cw23
 STGAF|Afentra Plc
 STGBS|Startengine Coll-Art Banksyl
 STGDF|Copper Road Resources Inc
@@ -27433,6 +27444,7 @@ TBRIF|Therma Bright Inc
 TBURF|Tobu Railway Co Ltd
 TBVPF|Thai Beverage Pcl
 TBVPY|Thai Beverage Pcl-Unsp Adr
+TBXWF|Tributary Exploration-31
 TBXXF|King Copper Discovery Corp
 TCAPF|Tp Icap Group Plc
 TCBWF|Tc Biopharm Holdings Ltd
@@ -27595,7 +27607,6 @@ TILYS|Arrived Homes 5 Ser Tilly
 TIMNF|Timminco Ltd
 TINLF|Teijin Ltd
 TINLY|Teijin Ltd-Unsponsored Adr
-TINNF|Technovator International Lt
 TIRDF|Talent Infinity Resource Dev
 TIRXF|Tian Ruixiang Holdings Ltd-A
 TISCF|Taisei Corp
@@ -28156,7 +28167,7 @@ UPMMY|Upm-Kymmene Oyj-Unspon Adr
 URAIF|Inturai Ventures Corp
 URANF|International Prospect Ventu
 URCFF|Vanadian Energy Corp
-UREKF|Eureka Metals Corp
+UREKD|Eureka Metals Corp
 UREQF|Devex Resources Ltd
 URGYF|Bedford Metals Corp
 URLOF|Namesilo Technologies Corp
@@ -28214,6 +28225,7 @@ VARNF|Varia Us Properties Ag
 VARRY|Var Energi Asa
 VARXF|Boe Varitronix Ltd
 VAUCF|Viva Gold Corp
+VAXXD|Vaxxinity Inc-A
 VBAMF|Aventis Energy Inc
 VBIZF|Viva Biotech Holdings
 VBREY|Vibra Energia Sa
@@ -28299,6 +28311,7 @@ VGGIF|Boosh Plant-Based Brands Inc
 VGGOF|Greenhawk Resources Inc
 VGLAF|Vanguard Ftse Glb Al-Cap Etf
 VGLIF|Vista Group International Lt
+VGLSF|Vanguard Lifestrategy 80 Inc
 VGMIF|Visible Gold Mines Inc
 VGMXF|Vang Usd 0-1Yr Trbd Mxna
 VGNAF|Virgin Australia Holdings Lt
@@ -28306,6 +28319,7 @@ VGPBF|Vgp
 VGRDF|Vang Ftse Dex Eura
 VGREF|Vaneck Glb Real Estate Etf
 VGRSF|Vang Glbagg Etf Usd H Acc
+VGTCF|Victory Giant Technology H-H
 VGTHY|Victory Gnt Te Hu Unspon Adr
 VGUDF|Vang Ftseapxj Usdd
 VGUSF|Vngd Mgs Us Tmi Etf Cad Hg-A
@@ -28316,7 +28330,7 @@ VHCPU|Vine Hill Capital Investment
 VHCPW|Vine Hill Capital Investment
 VHIBF|Vitalhub Corp
 VHLGF|Valuetronics Holdings Ltd
-VHLUF|Vitasora Health Ltd
+VHLUD|Vitasora Health Ltd
 VHMLF|Vhm Ltd
 VIAAY|Flughafen Wien Ag-Sp Adr
 VIBEF|Vibe Growth Corp
@@ -28381,7 +28395,7 @@ VLRMF|Valereum Plc
 VLSOF|Velesto Energy Bhd
 VLTAF|Voltalia Sa- Regr
 VLTFF|Volta Finance Ltd
-VLTLF|Libertystream Infrastructure
+VLTLD|Libertystream Infrastructure
 VLTMF|Voltage Metals Corp
 VLTRF|Volt Resources Ltd
 VLUTF|Volution Group Plc
@@ -28453,7 +28467,6 @@ VRBCF|Virbac Sa
 VRBFF|Vanadiumcorp Resource Inc
 VRCDF|Verici Dx Plc
 VRCFF|Maverick Gold And Silver Cor
-VRDDF|Veridis Environment Ltd
 VREAF|Var Energi Asa
 VREOF|Vireo Growth Inc
 VRGFF|Vangu Usdtrbd Usda
@@ -28591,6 +28604,7 @@ WDOFF|Wesdome Gold Mines Ltd
 WDPSF|Warehouses De Pauw Nv
 WDSSF|Wisdomtree Us Qly Div Grwth
 WDTRF|Wisdmtre Jpn Eq Ucits E-Usdh
+WEBGF|Amundi Prme All Ctry Wld Acc
 WEBJF|Webbeds Group Ltd
 WEBNF|Westpac Banking Corp
 WECFF|White Energy Co Ltd
@@ -28719,6 +28733,7 @@ WPTGF|White Pearl Technology Group
 WQGRF|Wisdomtree Us Quality Growth
 WRARF|Witr Sm And Re Mine Uc Et-Us
 WRCDF|Wirecard Ag
+WRDAF|Ubs Etf Msci World Usd A-Acc
 WRDEF|Wereldhave Nv
 WRDIF|Weride Inc-Cl A
 WRDLY|Worldline Sa - Unsp Adr
@@ -28732,6 +28747,7 @@ WRRZF|Walker River Resources Corp
 WRTBF|Wartsila Oyj Abp
 WRTBY|Wartsila Oyj-Unspon Adr
 WRXLF|Western Ridge Resources Ltd
+WSAGF|Wisa Group Oyj
 WSCBF|Decimus Oil Corp
 WSDDF|Wisdomtree Us Qty Div Gwth
 WSDMF|Wisdomtree Eur Equity-Usd Hg
@@ -28768,6 +28784,7 @@ WTCCF|Wt Cocoa
 WTCHF|Wisetech Global Ltd
 WTCRF|Global Copper Corp
 WTCZF|Copper Lake Resources Ltd
+WTEMF|Wisdomtree Gl Qty Div Gwth
 WTGUU|Wintergreen Acquisition Corp
 WTHVF|Westhaven Gold Corp
 WTIPF|Witr Us Hig Divd Uci Etf-Usd
@@ -28859,7 +28876,7 @@ XNYEF|Xinyi Electric Storage Holdi
 XNYIF|Xinyi Solar Holdings Ltd
 XPNGF|Xpeng Inc - Class A Shares
 XPPLF|Xp Power Ltd
-XPRCF|Xplore Resources Corp
+XPRCD|Anvil Gold & Copper Inc
 XQUIF|X Portfolio 1C
 XROLF|Xero Ltd
 XRPFF|3Iq Xrp Etf
@@ -28964,6 +28981,7 @@ YLDGY|Yanlord Land Group-Unsp Adr
 YLLWF|Yellow Hat Ltd
 YLLXF|Yellow Cake Plc
 YLWDF|Yellow Pages Ltd/Canada
+YMABF|Yieldmax Bgtch Opt Ucits Etf
 YMADF|Yamada Consulting Group Co L
 YMAIF|Yoma Strategic Hldgs Ltd
 YMATF|Azbil Corp
@@ -29169,7 +29187,6 @@ HYAC.U|Haymaker Acquisition Corp-U
 IRAB.U|Iris Acquisition Corp Ii
 JACS.U|Jackson Acquisition Co Ii
 JENA.U|Jena Acquisition Corp Ii
-KCAC.U|Kensington Capital Acquisiti
 KPET.U|Kpet Ultra Paceline Corp
 KRSP.U|Rice Acquisition Corp 3
 LEGO.U|Legato Merger Corp Iv
@@ -29178,6 +29195,7 @@ MTAL.U|Metals Acquisition Corp Ii
 MTNE.U|Ch4 Natural Solutions Corp
 MZYX.U|Mozayyx Acquisition Corp
 NE.WSA|Noble Corp Plc-28
+NTH.WS|Kensington Capital Acquisiti
 NVA.WS|Nova Minerals -31
 NWAX.U|New America Acquisition I Co
 OCAC.U|Ocean Capital Acquisition Co
